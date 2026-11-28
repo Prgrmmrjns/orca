@@ -1,11 +1,11 @@
 {
   "mode": "paper",
-  "as_of": "2026-11-28T17:47:45Z",
-  "as_of_et": "2026-11-28 12:47 ET",
+  "as_of": "2026-11-28T22:59:51Z",
+  "as_of_et": "2026-11-28 17:59 ET",
   "rolling_hours": 72,
-  "n_items": 339,
+  "n_items": 350,
   "n_actionable": 20,
-  "n_with_ticker": 122,
+  "n_with_ticker": 127,
   "sources": [
     "prnewswire",
     "prnewswire_financial",
@@ -18,6 +18,184 @@
   "errors": [],
   "note": "Paper news feed. Keyword tagging is heuristic. Shorts have no borrow model. RSS/EDGAR can lag minutes\u2013hours.",
   "items": [
+    {
+      "id": "c6a032ec10183259",
+      "source": "prnewswire",
+      "title": "Molecular Diagnostics Market to Reach US$33.9 Bn by 2031 at 9.7% CAGR: Wissen Research",
+      "summary": "SHERIDAN, Wyo, Nov. 28, 2026 /PRNewswire/ -- The global molecular diagnostics market is valued at USD 21.39 billion in 2026 and is projected to reach USD 33.98 billion by 2031, growing at a CAGR of 9.7% over the forecast period (2026\u20132031), according to a new study by Wissen Research. Two...",
+      "url": "https://www.prnewswire.com/news-releases/molecular-diagnostics-market-to-reach-us33-9-bn-by-2031-at-9-7-cagr-wissen-research-302952068.html",
+      "published_at": "2026-11-28T21:06:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "7dc815e14b77b1d1",
+      "source": "prnewswire",
+      "title": "FIRST RESPONDERS CHILDREN'S FOUNDATION HONORS FIRST RESPONDER FAMILIES AT 25TH ANNUAL THANKSGIVING DAY CELEBRATION & PARADE BREAKFAST",
+      "summary": "Marking 25 years since 9/11, First Responders Children's Foundation continues its cornerstone tradition of giving first responder families a front-row seat to the Macy's Thanksgiving Day Parade PHOTOS & B-ROLL: HERE NEW YORK, Nov. 28, 2026 /PRNewswire/ -- Today, First Responders...",
+      "url": "https://www.prnewswire.com/news-releases/first-responders-childrens-foundation-honors-first-responder-families-at-25th-annual-thanksgiving-day-celebration--parade-breakfast-302952062.html",
+      "published_at": "2026-11-28T20:10:00Z",
+      "tickers": [
+        "FIRST"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "20b4ecb8bf2be278",
+      "source": "prnewswire",
+      "title": "Zoomlion pr\u00e4sentiert auf der bauma CHINA 2026 fortschrittliche Elektroger\u00e4te und integrierte Energiel\u00f6sungen",
+      "summary": "SHANGHAI, 28. November 2026 /PRNewswire/ -- Zoomlion Heavy Industry Science & Technology Co., Ltd. (\u201eZoomlion\" oder \u201edas Unternehmen\") stellte auf der bauma CHINA 2026 eine Reihe von Innovationen im Bereich der Elektroausr\u00fcstung vor, darunter den weltweit gr\u00f6\u00dften 300-Tonnen-Raupenkran mit...",
+      "url": "https://www.prnewswire.com/news-releases/zoomlion-prasentiert-auf-der-bauma-china-2026-fortschrittliche-elektrogerate-und-integrierte-energielosungen-302952061.html",
+      "published_at": "2026-11-28T20:07:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "4710947425ad2cd2",
+      "source": "prnewswire",
+      "title": "Zoomlion pr\u00e9sente des \u00e9quipements \u00e9lectriques de pointe et des solutions \u00e9nerg\u00e9tiques int\u00e9gr\u00e9es au salon bauma CHINA 2026",
+      "summary": "SHANGHAI, 28 novembre 2026 /PRNewswire/ -- Zoomlion Heavy Industry Science & Technology Co., Ltd. (\u00ab Zoomlion \u00bb ou \u00ab la Soci\u00e9t\u00e9 \u00bb) a d\u00e9voil\u00e9 une s\u00e9rie d'innovations en mati\u00e8re d'\u00e9quipements \u00e9lectriques \u00e0 l'occasion du salon bauma CHINA 2026, notamment la plus grande grue sur chenilles \u00e0...",
+      "url": "https://www.prnewswire.com/news-releases/zoomlion-presente-des-equipements-electriques-de-pointe-et-des-solutions-energetiques-integrees-au-salon-bauma-china-2026-302952060.html",
+      "published_at": "2026-11-28T19:59:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "2cd4a4cd8b6db8bf",
+      "source": "prnewswire",
+      "title": "GOL lanza el Orange Friday con hasta un 10 % de descuento en vuelos de ida y vuelta desde EE.UU. a Brasil",
+      "summary": "La mayor promoci\u00f3n del a\u00f1o de la aerol\u00ednea ya est\u00e1 en marcha y estar\u00e1 vigente hasta el domingo 29 de noviembre; incluye destinos como R\u00edo de Janeiro, Fortaleza, Brasilia y Bel\u00e9m. NUEVA YORK, 28 de noviembre de 2026 /PRNewswire/ -- GOL Linhas A\u00e9reas, la aerol\u00ednea m\u00e1s puntual de Brasil en...",
+      "url": "https://www.prnewswire.com/news-releases/gol-lanza-el-orange-friday-con-hasta-un-10--de-descuento-en-vuelos-de-ida-y-vuelta-desde-eeuu-a-brasil-302952059.html",
+      "published_at": "2026-11-28T19:54:00Z",
+      "tickers": [
+        "GOL"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "f6e78ea7c22f5ec7",
+      "source": "prnewswire",
+      "title": "PSE&G Restores Power to All Customers Affected by Thanksgiving Storm",
+      "summary": "Nearly 3,000 employees and contractors supported restoration efforts; PSE&amp;G making resources available to assist other New Jersey utilities NEWARK, N.J., Nov. 28, 2026 /PRNewswire/ -- PSE&amp;G has completed restoration of all customers who lost power during the Thanksgiving Day coastal...",
+      "url": "https://www.prnewswire.com/news-releases/pseg-restores-power-to-all-customers-affected-by-thanksgiving-storm-302952055.html",
+      "published_at": "2026-11-28T18:59:00Z",
+      "tickers": [
+        "PSE"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "2fee914faa61aa8a",
+      "source": "prnewswire",
+      "title": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
+      "summary": "Small Business Saturday initiative offers resources with a combined estimated value exceeding $500,000 BOSTON, Nov. 28, 2026 /PRNewswire/ -- The New England Business Growth Collective (NEBGC), also known as The Collective, today launched its Veterans Virtual Business Kit initiative,...",
+      "url": "https://www.prnewswire.com/news-releases/new-england-business-growth-collective-nebgc-launches-free-virtual-business-kits-for-100-veterans-302952054.html",
+      "published_at": "2026-11-28T18:58:00Z",
+      "tickers": [
+        "NEBGC"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "c5e431a50355a1bd",
+      "source": "prnewswire_financial",
+      "title": "New England Business Growth Collective (NEBGC) Launches Free Virtual Business Kits for 100 Veterans",
+      "summary": "Small Business Saturday initiative offers resources with a combined estimated value exceeding $500,000 BOSTON, Nov. 28, 2026 /PRNewswire/ -- The New England Business Growth Collective (NEBGC), also known as The Collective, today launched its Veterans Virtual Business Kit initiative,...",
+      "url": "https://www.prnewswire.com/news-releases/new-england-business-growth-collective-nebgc-launches-free-virtual-business-kits-for-100-veterans-302952054.html",
+      "published_at": "2026-11-28T18:58:00Z",
+      "tickers": [
+        "NEBGC"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "04b11cefdc663313",
+      "source": "prnewswire",
+      "title": "Make Merry at the Capitol Theatre's Yuletide Social in Downtown Chambersburg PA",
+      "summary": "Holidays are merry and bright in Franklin County, PA! CHAMBERSBURG, Pa., Nov. 28, 2026 /PRNewswire/ -- The Franklin County Visitors Bureau invites all to celebrate Christmas 2026 at the Capitol Theatre in downtown Chambersburg. The theatre is set to celebrate 100 years in 2027. Is there...",
+      "url": "https://www.prnewswire.com/news-releases/make-merry-at-the-capitol-theatres-yuletide-social-in-downtown-chambersburg-pa-302952048.html",
+      "published_at": "2026-11-28T18:30:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "6da84adc9e75aa81",
+      "source": "prnewswire",
+      "title": "Bows in the Bottoms Brings Holiday Magic, Music and Shopping to Kansas City's Historic West Bottoms",
+      "summary": "First Friday Weekend, December 4\u20136, Kicks Off a Festive Month of Holiday Weekends, Including a Free Christmas Tree Lighting at 5 PM Friday KANSAS CITY, MO, Nov. 28, 2026 /PRNewswire/ -- Oversized bows, twinkling lights, glowing firepits, and a little holiday mischief are taking over...",
+      "url": "https://www.prnewswire.com/news-releases/bows-in-the-bottoms-brings-holiday-magic-music-and-shopping-to-kansas-citys-historic-west-bottoms-302952052.html",
+      "published_at": "2026-11-28T18:20:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
+    {
+      "id": "f4a9efb013f96ab2",
+      "source": "marketwatch",
+      "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who\u2019s right?",
+      "summary": "\u201cWe have $2.9 million in retirement accounts. That includes some money that we inherited about 10 years ago.\u201d",
+      "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+      "published_at": "2026-11-28T18:15:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:50Z"
+    },
+    {
+      "id": "f92521244ae62e28",
+      "source": "prnewswire",
+      "title": "\"MOBILE SUIT GUNDAM SEED FREEDOM ZERO\" Drops Main Trailer and Key Visual Ahead of February 2027 Theatrical Release, with Takanori Nishikawa and Tetsuya Komuro on the Theme Song",
+      "summary": "LOS ANGELES, Nov. 28, 2026 /PRNewswire/ -- Bandai Namco Filmworks today released the new key visual and main trailer for \"MOBILE SUIT GUNDAM SEED FREEDOM ZERO,\" the latest theatrical installment in the Gundam franchise, which opens in theaters in February 2027. \"MOBILE SUIT GUNDAM SEED...",
+      "url": "https://www.prnewswire.com/news-releases/mobile-suit-gundam-seed-freedom-zero-drops-main-trailer-and-key-visual-ahead-of-february-2027-theatrical-release-with-takanori-nishikawa-and-tetsuya-komuro-on-the-theme-song-302951936.html",
+      "published_at": "2026-11-28T18:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-28T22:59:48Z"
+    },
     {
       "id": "f503eb5a4877e060",
       "source": "prnewswire",
@@ -32,7 +210,7 @@
       "direction": "bearish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "4b173518299277d0",
@@ -48,7 +226,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "d1bacc2a8acf5e61",
@@ -62,7 +240,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "29ae1a928ed7eb31",
@@ -78,7 +256,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "cfae56b6e5c12b4c",
@@ -92,7 +270,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "4976d94146e3890f",
@@ -106,7 +284,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "ca9586bcd96424b0",
@@ -120,7 +298,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "a21eabf2b040f027",
@@ -134,7 +312,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "b3e6f6acd34e7eed",
@@ -148,7 +326,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "72b3b8a4ac7626bc",
@@ -162,7 +340,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "a3cebc864502e102",
@@ -176,7 +354,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "eabc28933767a917",
@@ -192,7 +370,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "4cd0881fc3d4bbd5",
@@ -206,7 +384,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "2459402f06d28efd",
@@ -234,7 +412,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "751af9122b0faa69",
@@ -276,7 +454,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "ad93a2bf7c1e000b",
@@ -388,7 +566,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "8bbc976953d13012",
@@ -416,7 +594,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "7fe1be8ee918a39d",
@@ -444,7 +622,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "7319271fde7c5098",
@@ -636,7 +814,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "e4cba312b8a26b3a",
@@ -652,7 +830,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "c057861897ccb68d",
@@ -708,7 +886,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "3cbe200ec8883f4a",
@@ -768,7 +946,7 @@
       "direction": "bullish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "9482b7750fa3d2b2",
@@ -783,7 +961,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "299689776626e6d3",
@@ -798,7 +976,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "382d13cb421d6917",
@@ -827,7 +1005,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "a968c596d7ed39be",
@@ -842,7 +1020,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "1dc954dc81efe955",
@@ -871,7 +1049,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "fa10006f406ccf38",
@@ -886,7 +1064,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "93a98276bb4b1ace",
@@ -901,7 +1079,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "6d11d52d612773c0",
@@ -916,7 +1094,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "ec41599a38a2aa63",
@@ -931,7 +1109,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "151a666fc9ad84b4",
@@ -946,7 +1124,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "8b2ea6bcb163811f",
@@ -961,7 +1139,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "6f59d1d06bbe186f",
@@ -976,7 +1154,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "c9e8bb987889f218",
@@ -991,7 +1169,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "01a46f7902f9f01f",
@@ -1006,7 +1184,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "f2f4f2a42fa3a2b4",
@@ -1053,7 +1231,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "a43fb35c31710ff3",
@@ -1068,7 +1246,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "4c9450445b69dbe2",
@@ -1083,7 +1261,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "cb7fd17ac9e649a4",
@@ -1098,7 +1276,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "b3a2c3847c13783c",
@@ -1127,7 +1305,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "d587c36637b21f34",
@@ -1142,7 +1320,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "c04eb7444edec9e6",
@@ -1157,7 +1335,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "29df51362b63576f",
@@ -1172,7 +1350,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "4d1b26f76a600552",
@@ -1187,7 +1365,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "15d5850892933c51",
@@ -1202,7 +1380,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "c27ef2d4fc30f91a",
@@ -1217,7 +1395,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "dcf58e46f5046442",
@@ -1232,7 +1410,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "2a21c703519db33b",
@@ -1247,7 +1425,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "b3fe0faf91b39fd2",
@@ -1262,7 +1440,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "f5e429f6fa82b9cb",
@@ -1277,7 +1455,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "b940da5a3bd66c04",
@@ -1292,7 +1470,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "703cb4cd66ca11b4",
@@ -1307,7 +1485,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "2cc30ed783a625c2",
@@ -1339,7 +1517,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "95173eaef9e57c63",
@@ -1354,7 +1532,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "5561b9a2fb17d674",
@@ -1369,7 +1547,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "0e0323e13757ea8c",
@@ -1384,7 +1562,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "702e61ea3cedb1fc",
@@ -1399,7 +1577,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "3d9c20747ed9bb76",
@@ -1414,7 +1592,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "979e001e329157ef",
@@ -1429,7 +1607,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "257eef53a5f75c6f",
@@ -1444,7 +1622,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "435d609f6daea616",
@@ -1459,7 +1637,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "93f006037f430329",
@@ -1474,7 +1652,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:41Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "5c4dc798c5c05204",
@@ -1490,7 +1668,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "aaca0af0684b431a",
@@ -1728,7 +1906,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "9ce0b5b86d37627c",
@@ -2450,7 +2628,7 @@
       "direction": "bearish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "54263f57f9563797",
@@ -2697,7 +2875,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "9a3857be51170fb1",
@@ -2907,7 +3085,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "24203faaece64ac4",
@@ -2923,7 +3101,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "d508aaee876843c9",
@@ -2971,7 +3149,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "2e91b25cae75da4c",
@@ -3000,7 +3178,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "6a5e1d25a35c498b",
@@ -3014,7 +3192,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "eabbe44f8b4f674b",
@@ -3028,7 +3206,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "6be58b998dc75a5c",
@@ -3042,7 +3220,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:42Z"
+      "scanned_at": "2026-11-28T22:59:48Z"
     },
     {
       "id": "9ff6061367efe777",
@@ -3219,7 +3397,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "6075d7308f937c0f",
@@ -3897,7 +4075,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "bb43f8e9e965f41f",
@@ -4035,7 +4213,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-27T08:49:21Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "2007b5d08b5d816d",
@@ -4051,7 +4229,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-27T08:49:21Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "2a0520092c80ec35",
@@ -4211,7 +4389,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T09:29:58Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "2e3e2c482da707ae",
@@ -4281,7 +4459,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "0d71261d28321f54",
@@ -4503,7 +4681,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "748924663447eb33",
@@ -5079,7 +5257,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "b3e23ed255cd0c4c",
@@ -5123,7 +5301,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "4447d51f5c0318db",
@@ -5165,7 +5343,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-28T22:59:50Z"
     },
     {
       "id": "f60876ecbdd6cff5",
@@ -5304,7 +5482,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     },
     {
       "id": "3b3b0706cfcb5ccb",
@@ -5318,21 +5496,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
-    },
-    {
-      "id": "b9b004231cefcf08",
-      "source": "cnbc_business",
-      "title": "Macy's postpones Thanksgiving Day Parade due to severe weather",
-      "summary": "Macy's announced Wednesday that its annual Thanksgiving Day Parade is being postponed to Saturday due to severe weather.",
-      "url": "https://www.cnbc.com/2026/11/25/macys-thanksgiving-day-parade-postponed.html",
-      "published_at": "2026-11-25T22:26:56Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T17:47:43Z"
+      "scanned_at": "2026-11-28T22:59:49Z"
     }
   ]
 }
