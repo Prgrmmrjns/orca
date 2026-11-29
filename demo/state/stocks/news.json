@@ -1,11 +1,11 @@
 {
   "mode": "paper",
-  "as_of": "2026-11-29T03:41:28Z",
-  "as_of_et": "2026-11-28 22:41 ET",
+  "as_of": "2026-11-29T12:43:22Z",
+  "as_of_et": "2026-11-29 07:43 ET",
   "rolling_hours": 72,
-  "n_items": 352,
+  "n_items": 361,
   "n_actionable": 20,
-  "n_with_ticker": 127,
+  "n_with_ticker": 128,
   "sources": [
     "prnewswire",
     "prnewswire_financial",
@@ -19,6 +19,162 @@
   "note": "Paper news feed. Keyword tagging is heuristic. Shorts have no borrow model. RSS/EDGAR can lag minutes\u2013hours.",
   "items": [
     {
+      "id": "5ac2c4687e0d16f4",
+      "source": "marketwatch",
+      "title": "How to spot online shopping scams like \u2018bogus boutiques\u2019 and AI-generated product images",
+      "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season.",
+      "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
+      "published_at": "2026-11-29T12:36:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:21Z"
+    },
+    {
+      "id": "d07d1cd43061531d",
+      "source": "marketwatch",
+      "title": "Salesforce earnings will give a status check on how software stocks are coping with AI turmoil",
+      "summary": "A good quarter from Adobe and Salesforce could show investors that the tech sector is about more than just artificial intelligence, analyst says.",
+      "url": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+      "published_at": "2026-11-29T12:26:00Z",
+      "tickers": [],
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:21Z"
+    },
+    {
+      "id": "86b296a559811e65",
+      "source": "prnewswire",
+      "title": "\"One Person Goes Fast, a Group Goes Far\": EngineAI Wishes to Build a Global Ecosystem on Its Worldwide Developer Conference",
+      "summary": "SHENZHEN, China, Nov. 29, 2026 /PRNewswire/ -- EngineAI, an innovation practitioner in humanoid robotics, hosted its inaugural EngineAI Worldwide Developer Conference in Shenzhen, China, showcasing two robot foundational models alongside a smart inspection solution and the \"Parallel...",
+      "url": "https://www.prnewswire.com/news-releases/one-person-goes-fast-a-group-goes-far-engineai-wishes-to-build-a-global-ecosystem-on-its-worldwide-developer-conference-302952092.html",
+      "published_at": "2026-11-29T12:07:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "5e80856061a56185",
+      "source": "prnewswire",
+      "title": "Bracco Imaging Builds on a Milestone Year to Advance Innovation and Shared Knowledge at RSNA 2026",
+      "summary": "Advances across MRI, CT, CEUS, MI and Digital Health come together with education and scientific exchange to support patient-centered care PRINCETON, N.J., Nov. 29, 2026 /PRNewswire/ -- Bracco, a global leader in diagnostic imaging, will bring a milestone year of progress across Bracco's...",
+      "url": "https://www.prnewswire.com/news-releases/bracco-imaging-builds-on-a-milestone-year-to-advance-innovation-and-shared-knowledge-at-rsna-2026-302950764.html",
+      "published_at": "2026-11-29T11:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "23d80e60e57cb516",
+      "source": "prnewswire",
+      "title": "GAC Accelerates Global Expansion as Overseas Sales Grow Sixfold in Three Years",
+      "summary": "GUANGZHOU, China, Nov. 29, 2026 /PRNewswire/ -- On November 27, the 24th Guangzhou International Automobile Exhibition opened. GAC Group brought together six brands \u2014 GAC, HYPTEC, AION, AISTALAND, GAC Honda and GAC Toyota \u2014 at Hall 2.2, Area A of the Canton Fair Complex. Under the theme...",
+      "url": "https://www.prnewswire.com/news-releases/gac-accelerates-global-expansion-as-overseas-sales-grow-sixfold-in-three-years-302952084.html",
+      "published_at": "2026-11-29T07:00:00Z",
+      "tickers": [
+        "GAC"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "6dcfc6a166cbea5e",
+      "source": "prnewswire",
+      "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+      "summary": "At Binance Blockchain Week 2026, Binance laid out its plans to bring more of a person's financial life in one place ABU DHABI, UAE, Nov. 29, 2026 /PRNewswire/ -- In a keynote address titled 'The Next Chapter: Finance, Evolved,' Binance Co-CEO and Co-Founder Yi He unveiled \"All Finance on...",
+      "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952081.html",
+      "published_at": "2026-11-29T06:19:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "ff964172f6d851d3",
+      "source": "prnewswire_financial",
+      "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+      "summary": "At Binance Blockchain Week 2026, Binance laid out its plans to bring more of a person's financial life in one place ABU DHABI, UAE, Nov. 29, 2026 /PRNewswire/ -- In a keynote address titled 'The Next Chapter: Finance, Evolved,' Binance Co-CEO and Co-Founder Yi He unveiled \"All Finance on...",
+      "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952081.html",
+      "published_at": "2026-11-29T06:19:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "76a1fc64122d48c7",
+      "source": "prnewswire",
+      "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+      "summary": "At Binance Blockchain Week 2026, Binance laid out its plans to bring more of a person's financial life in one place ABU DHABI, UAE, Nov. 29, 2026 /PRNewswire/ -- In a keynote address titled 'The Next Chapter: Finance, Evolved,' Binance Co-CEO and Co-Founder Yi He unveiled \"All Finance on...",
+      "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html",
+      "published_at": "2026-11-29T06:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "098acd1a4c360427",
+      "source": "prnewswire_financial",
+      "title": "Binance Sets Out Evolution into Global Financial Platform with Hong Kong Equities, Expanded AI Tools, Wider Payment Reach and a Broader Creator Ecosystem",
+      "summary": "At Binance Blockchain Week 2026, Binance laid out its plans to bring more of a person's financial life in one place ABU DHABI, UAE, Nov. 29, 2026 /PRNewswire/ -- In a keynote address titled 'The Next Chapter: Finance, Evolved,' Binance Co-CEO and Co-Founder Yi He unveiled \"All Finance on...",
+      "url": "https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html",
+      "published_at": "2026-11-29T06:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "938bbc67392649d9",
+      "source": "prnewswire",
+      "title": "Saab receives order from Ukraine for Giraffe 1X",
+      "summary": "STOCKHOLM, Nov. 29, 2026 /PRNewswire/ -- Saab has signed a contract and received an order from the Ministry of Defence of Ukraine for Giraffe 1X systems for the Ukrainian Armed Forces. The order value amounts to EUR 450 million and deliveries will take place during 2027. \"I am truly proud...",
+      "url": "https://www.prnewswire.com/news-releases/saab-receives-order-from-ukraine-for-giraffe-1x-302952078.html",
+      "published_at": "2026-11-29T05:45:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
+      "id": "91dc8aaf1f7994e7",
+      "source": "prnewswire",
+      "title": "Where Are You, Strategist?",
+      "summary": "GUIYANG, China, Nov. 29, 2026 /PRNewswire/ -- A report from CNS: Liu Bei sets out with Guan Yu and Zhang Fei to find Zhuge Liang, only to find a note that reads: \"He has gone to Pudong.\" Their search across the centuries soon turns into an unexpected startup story. In the AI-generated...",
+      "url": "https://www.prnewswire.com/news-releases/where-are-you-strategist-302952077.html",
+      "published_at": "2026-11-29T05:42:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T12:43:19Z"
+    },
+    {
       "id": "6221a7c725a5c94b",
       "source": "prnewswire",
       "title": "THE ART OF CRUISING BEGINS: MSC CRUISES OFFICIALLY NAMED MSC WORLD ASIA IN LE HAVRE, FRANCE",
@@ -30,7 +186,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "3f17b18d1fdf4aca",
@@ -44,7 +200,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "c6a032ec10183259",
@@ -58,7 +214,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "7dc815e14b77b1d1",
@@ -74,7 +230,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "20b4ecb8bf2be278",
@@ -88,7 +244,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "4710947425ad2cd2",
@@ -102,7 +258,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "2cd4a4cd8b6db8bf",
@@ -118,7 +274,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "f6e78ea7c22f5ec7",
@@ -134,7 +290,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "2fee914faa61aa8a",
@@ -150,7 +306,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "c5e431a50355a1bd",
@@ -166,7 +322,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "04b11cefdc663313",
@@ -180,7 +336,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "6da84adc9e75aa81",
@@ -194,7 +350,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "f4a9efb013f96ab2",
@@ -208,7 +364,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "f92521244ae62e28",
@@ -222,7 +378,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "f503eb5a4877e060",
@@ -238,7 +394,7 @@
       "direction": "bearish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "4b173518299277d0",
@@ -326,7 +482,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "a21eabf2b040f027",
@@ -368,7 +524,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "a3cebc864502e102",
@@ -412,7 +568,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "2459402f06d28efd",
@@ -440,7 +596,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "751af9122b0faa69",
@@ -482,7 +638,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "ad93a2bf7c1e000b",
@@ -594,7 +750,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "8bbc976953d13012",
@@ -622,7 +778,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "7fe1be8ee918a39d",
@@ -650,7 +806,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "7319271fde7c5098",
@@ -842,7 +998,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "e4cba312b8a26b3a",
@@ -858,7 +1014,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "c057861897ccb68d",
@@ -914,7 +1070,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "3cbe200ec8883f4a",
@@ -974,7 +1130,7 @@
       "direction": "bullish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "9482b7750fa3d2b2",
@@ -989,7 +1145,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "299689776626e6d3",
@@ -1004,7 +1160,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "382d13cb421d6917",
@@ -1033,7 +1189,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "a968c596d7ed39be",
@@ -1048,7 +1204,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "1dc954dc81efe955",
@@ -1077,7 +1233,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "fa10006f406ccf38",
@@ -1092,7 +1248,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "93a98276bb4b1ace",
@@ -1107,7 +1263,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "6d11d52d612773c0",
@@ -1122,7 +1278,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "ec41599a38a2aa63",
@@ -1137,7 +1293,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "151a666fc9ad84b4",
@@ -1152,7 +1308,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "8b2ea6bcb163811f",
@@ -1167,7 +1323,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "6f59d1d06bbe186f",
@@ -1182,7 +1338,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "c9e8bb987889f218",
@@ -1197,7 +1353,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "01a46f7902f9f01f",
@@ -1212,7 +1368,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "f2f4f2a42fa3a2b4",
@@ -1259,7 +1415,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "a43fb35c31710ff3",
@@ -1274,7 +1430,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "4c9450445b69dbe2",
@@ -1289,7 +1445,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "cb7fd17ac9e649a4",
@@ -1304,7 +1460,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "b3a2c3847c13783c",
@@ -1333,7 +1489,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "d587c36637b21f34",
@@ -1348,7 +1504,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "c04eb7444edec9e6",
@@ -1363,7 +1519,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "29df51362b63576f",
@@ -1378,7 +1534,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "4d1b26f76a600552",
@@ -1393,7 +1549,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "15d5850892933c51",
@@ -1408,7 +1564,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "c27ef2d4fc30f91a",
@@ -1423,7 +1579,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "dcf58e46f5046442",
@@ -1438,7 +1594,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "2a21c703519db33b",
@@ -1453,7 +1609,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "b3fe0faf91b39fd2",
@@ -1468,7 +1624,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "f5e429f6fa82b9cb",
@@ -1483,7 +1639,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "b940da5a3bd66c04",
@@ -1498,7 +1654,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "703cb4cd66ca11b4",
@@ -1513,7 +1669,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "2cc30ed783a625c2",
@@ -1545,7 +1701,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "95173eaef9e57c63",
@@ -1560,7 +1716,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "5561b9a2fb17d674",
@@ -1575,7 +1731,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "0e0323e13757ea8c",
@@ -1590,7 +1746,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "702e61ea3cedb1fc",
@@ -1605,7 +1761,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "3d9c20747ed9bb76",
@@ -1620,7 +1776,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "979e001e329157ef",
@@ -1635,7 +1791,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "257eef53a5f75c6f",
@@ -1650,7 +1806,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "435d609f6daea616",
@@ -1665,7 +1821,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "93f006037f430329",
@@ -1680,7 +1836,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:24Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "5c4dc798c5c05204",
@@ -1696,7 +1852,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "aaca0af0684b431a",
@@ -1934,7 +2090,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "9ce0b5b86d37627c",
@@ -2656,7 +2812,7 @@
       "direction": "bearish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "54263f57f9563797",
@@ -2903,7 +3059,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "9a3857be51170fb1",
@@ -3113,7 +3269,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "24203faaece64ac4",
@@ -3129,7 +3285,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "d508aaee876843c9",
@@ -3177,7 +3333,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:25Z"
+      "scanned_at": "2026-11-29T12:43:19Z"
     },
     {
       "id": "2e91b25cae75da4c",
@@ -3220,7 +3376,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "eabbe44f8b4f674b",
@@ -3234,7 +3390,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "6be58b998dc75a5c",
@@ -3425,7 +3581,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
+      "scanned_at": "2026-11-29T12:43:20Z"
     },
     {
       "id": "6075d7308f937c0f",
@@ -4241,7 +4397,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "2007b5d08b5d816d",
@@ -4257,7 +4413,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "2a0520092c80ec35",
@@ -4417,7 +4573,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "2e3e2c482da707ae",
@@ -4487,7 +4643,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
+      "scanned_at": "2026-11-29T12:43:20Z"
     },
     {
       "id": "0d71261d28321f54",
@@ -4709,7 +4865,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "748924663447eb33",
@@ -5285,7 +5441,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "b3e23ed255cd0c4c",
@@ -5329,7 +5485,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T12:43:21Z"
     },
     {
       "id": "4447d51f5c0318db",
@@ -5497,34 +5653,6 @@
       "news_side": null,
       "actionable": false,
       "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "2866e959df226d02",
-      "source": "cnbc_finance",
-      "title": "Robots could be doing household chores in just 1-2 years, Chinese EV firm says",
-      "summary": "Xpeng Co-President Brian Gu shared his humanoid robot predictions with CNBC in an interview Thursday.",
-      "url": "https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html",
-      "published_at": "2026-11-26T07:30:11Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
-    },
-    {
-      "id": "3b3b0706cfcb5ccb",
-      "source": "cnbc_finance",
-      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
-      "summary": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
-      "url": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
-      "published_at": "2026-11-26T05:36:01Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T03:41:26Z"
     }
   ]
 }
