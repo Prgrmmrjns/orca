@@ -1,11 +1,11 @@
 {
   "mode": "paper",
-  "as_of": "2026-11-29T12:43:22Z",
-  "as_of_et": "2026-11-29 07:43 ET",
+  "as_of": "2026-11-29T20:59:40Z",
+  "as_of_et": "2026-11-29 15:59 ET",
   "rolling_hours": 72,
-  "n_items": 361,
+  "n_items": 312,
   "n_actionable": 20,
-  "n_with_ticker": 128,
+  "n_with_ticker": 99,
   "sources": [
     "prnewswire",
     "prnewswire_financial",
@@ -19,6 +19,336 @@
   "note": "Paper news feed. Keyword tagging is heuristic. Shorts have no borrow model. RSS/EDGAR can lag minutes\u2013hours.",
   "items": [
     {
+      "id": "336208e0f0b99ff9",
+      "source": "prnewswire",
+      "title": "Wolf Haldenstein Adler Freeman & Herz LLP is investigating potential securities fraud claims on behalf of the shareholders of T1 Energy, Inc. (NYSE: TE)",
+      "summary": "NEW YORK, Nov. 29, 2026 /PRNewswire/ -- Wolf Haldenstein Adler Freeman & Herz LLP announces an investigation of potential securities claims on behalf of shareholders of T1 Energy, Inc. (NYSE: TE) (\"T1\" or the \"Company\"). The investigation concerns whether T1 and certain of its officers...",
+      "url": "https://www.prnewswire.com/news-releases/wolf-haldenstein-adler-freeman--herz-llp-is-investigating-potential-securities-fraud-claims-on-behalf-of-the-shareholders-of-t1-energy-inc-nyse-te-302952097.html",
+      "published_at": "2026-11-29T20:43:00Z",
+      "tickers": [
+        "TE"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "3d00221672eba3c9",
+      "source": "prnewswire",
+      "title": "Lockheed Martin-developed JOINS to Test Robotic In-Space Welding",
+      "summary": "Technology demonstration launches to the International Space Station to explore future construction and repair of orbital and lunar assets CAPE CANAVERAL, Fla., Nov. 29, 2026 /PRNewswire/ -- Lockheed Martin's (NYSE: LMT) robotic in-space welding technology is on its way to the...",
+      "url": "https://www.prnewswire.com/news-releases/lockheed-martin-developed-joins-to-test-robotic-in-space-welding-302952157.html",
+      "published_at": "2026-11-29T20:34:00Z",
+      "tickers": [
+        "LMT"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "a7391f9a54e81a14",
+      "source": "prnewswire",
+      "title": "GAC acc\u00e9l\u00e8re son expansion mondiale, ses ventes \u00e0 l'international ayant \u00e9t\u00e9 multipli\u00e9es par six en trois ans",
+      "summary": "GUANGZHOU, Chine, 29 novembre 2026 /PRNewswire/ -- Le 27 novembre, le 24\u1d49 Salon international de l'automobile de Guangzhou a ouvert ses portes. Le groupe GAC a regroup\u00e9 six marques \u2014 GAC, HYPTEC, AION, AISTALAND, GAC Honda et GAC Toyota \u2014 dans le hall 2.2, zone A, du complexe de la Foire...",
+      "url": "https://www.prnewswire.com/news-releases/gac-accelere-son-expansion-mondiale-ses-ventes-a-linternational-ayant-ete-multipliees-par-six-en-trois-ans-302952153.html",
+      "published_at": "2026-11-29T20:06:00Z",
+      "tickers": [
+        "GAC"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "5875b910219eb199",
+      "source": "prnewswire",
+      "title": "GAC treibt seine globale Expansion voran - der Auslandsumsatz hat sich innerhalb von drei Jahren versechsfacht",
+      "summary": "GUANGZHOU, China, 29. November 2026 /PRNewswire/ -- Am 27. November wurde die 24. Internationale Automobilausstellung in Guangzhou er\u00f6ffnet. Die GAC Group pr\u00e4sentierte in Halle 2.2, Bereich A des Canton Fair Complex sechs Marken \u2013 GAC, HYPTEC, AION, AISTALAND, GAC Honda und GAC Toyota....",
+      "url": "https://www.prnewswire.com/news-releases/gac-treibt-seine-globale-expansion-voran--der-auslandsumsatz-hat-sich-innerhalb-von-drei-jahren-versechsfacht-302952148.html",
+      "published_at": "2026-11-29T19:56:00Z",
+      "tickers": [
+        "GAC"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "acb8c39482cc4c14",
+      "source": "prnewswire",
+      "title": "Anime \"Kagurabachi\"  Takes AFA Singapore 2026 by Storm!",
+      "summary": "Taihi Kimura: \"I want to take that energy back to Japan and give my all to my work\" Animation Producer Also Takes the Stage to Share Behind-the-Scenes Stories of the Voice Recording and Anime Production. World Tour Part 4 Event Details Have Been Announced. TOKYO, Nov. 29, 2026...",
+      "url": "https://www.prnewswire.com/news-releases/anime-kagurabachi--takes-afa-singapore-2026-by-storm-302952144.html",
+      "published_at": "2026-11-29T19:45:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "00092364848513ee",
+      "source": "prnewswire",
+      "title": "Shareholders who lost money in shares of EyePoint, Inc. (NASDAQ: EYPT) should contact Wolf Haldenstein",
+      "summary": "Lead Plaintiff Deadline January 19, 2027 NEW YORK, Nov. 29, 2026 /PRNewswire/ -- Wolf Haldenstein Adler Freeman & Herz LLP (\"Wolf Haldenstein\"), a nationally recognized securities litigation law firm, announces that a securities class against Eyepoint, Inc. (NASDAQ: EYPT) (\"Eyepoint\" or...",
+      "url": "https://www.prnewswire.com/news-releases/shareholders-who-lost-money-in-shares-of-eyepoint-inc-nasdaq-eypt-should-contact-wolf-haldenstein-302952098.html",
+      "published_at": "2026-11-29T19:36:00Z",
+      "tickers": [
+        "EYPT"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "49be4b73e61ed399",
+      "source": "prnewswire",
+      "title": "Nanovision Brings World's First Commercialized Phased-Array CT to RSNA 2026, Marking a New Era in CT Imaging",
+      "summary": "Newly approved CompoundEye 24 Pro introduces a revolutionary CT architecture beyond mechanical rotation, enabling ultra-high-resolution imaging and opening new possibilities for clinical innovation and AI-native imaging. CHICAGO, Nov. 29, 2026 /PRNewswire/ -- Nanovision Technology Group,...",
+      "url": "https://www.prnewswire.com/news-releases/nanovision-brings-worlds-first-commercialized-phased-array-ct-to-rsna-2026-marking-a-new-era-in-ct-imaging-302952071.html",
+      "published_at": "2026-11-29T19:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "1caf229ff6a3f844",
+      "source": "prnewswire",
+      "title": "Shareholders who lost money in shares MNTN, Inc. (NYSE: MNTN) should contact Wolf Haldenstein",
+      "summary": "Lead Plaintiff Deadline January 19, 2027 NEW YORK, Nov. 29, 2026 /PRNewswire/ -- Wolf Haldenstein Adler Freeman & Herz LLP (\"Wolf Haldenstein\"), a nationally recognized securities litigation law firm, announces that a securities class against MNTN, Inc. (NYSE: MNTN) (\"MNTN\" or the...",
+      "url": "https://www.prnewswire.com/news-releases/shareholders-who-lost-money-in-shares-mntn-inc-nyse-mntn-should-contact-wolf-haldenstein-302952096.html",
+      "published_at": "2026-11-29T17:33:00Z",
+      "tickers": [
+        "MNTN"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "a1379c8569d6395e",
+      "source": "prnewswire",
+      "title": "InsiteOne Unveils New Corporate Identity, Marking Its Evolution Toward Connected, Intelligent Imaging Operations",
+      "summary": "The new branding reflects continued business growth, expanded capabilities, and a strategic vision for the future of enterprise imaging. WALLINGFORD, Conn., Nov. 29, 2026 /PRNewswire/ -- InsiteOne, a provider of cloud-native managed service enterprise imaging solutions, today unveiled its...",
+      "url": "https://www.prnewswire.com/news-releases/insiteone-unveils-new-corporate-identity-marking-its-evolution-toward-connected-intelligent-imaging-operations-302952123.html",
+      "published_at": "2026-11-29T16:40:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "0848589e86a3efd7",
+      "source": "prnewswire",
+      "title": "Laser Optics Market to Reach US$ 21.7 Bn by 2031, Growing at 12% CAGR: Latest Report by Wissen Research",
+      "summary": "How big is the laser optics market, and what is driving its growth? SHERIDAN, Wyo., Nov. 29, 2026 /PRNewswire/ -- The global laser optics market is valued at USD 12.3 billion in 2026 and is projected to reach USD 21.7 billion by 2031, growing at a CAGR of 12% over the forecast period...",
+      "url": "https://www.prnewswire.com/news-releases/laser-optics-market-to-reach-us-21-7-bn-by-2031--growing-at-12-cagr-latest-report-by-wissen-research-302952115.html",
+      "published_at": "2026-11-29T15:44:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "d8c25bdf73f60578",
+      "source": "prnewswire",
+      "title": "ScreenPoint Expands Breast AI Ecosystem with TRI5 Risk Assessment and MammoCloud",
+      "summary": "CHICAGO, Nov. 29, 2026 /PRNewswire/ -- ScreenPoint Medical, a leader in artificial intelligence solutions for breast cancer detection and risk assessment, today announced at RSNA 2026 the launch of ScreenPoint MammoCloud, a breast-focused and cloud-based AI ecosystem for hosting Transpara...",
+      "url": "https://www.prnewswire.com/news-releases/screenpoint-expands-breast-ai-ecosystem-with-tri5-risk-assessment-and-mammocloud-302952114.html",
+      "published_at": "2026-11-29T15:39:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "6eb57ab3278ed608",
+      "source": "prnewswire",
+      "title": "j-mex AgileMaster Joins the NVIDIA Isaac Capture Ecosystem",
+      "summary": "HSINCHU, Nov. 27, 2026 /PRNewswire/ -- j-mex Inc. announced that its full-body motion capture and robot teleoperation solution, AgileMaster, is now officially supported in the NVIDIA Isaac Capture ecosystem. Through the AgileMaster plugin, developers can integrate full-body human motion...",
+      "url": "https://www.prnewswire.com/news-releases/j-mex-agilemaster-joins-the-nvidia-isaac-capture-ecosystem-302952113.html",
+      "published_at": "2026-11-29T15:13:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "65ea515a9943c64e",
+      "source": "prnewswire",
+      "title": "Anime \"Kagurabachi\"  Takes AFA Singapore 2026 by Storm!",
+      "summary": "Taihi Kimura: \"I want to take that energy back to Japan and give my all to my work\" Animation Producer Also Takes the Stage to Share Behind-the-Scenes Stories of the Voice Recording and Anime Production. World Tour Part 4 Event Details Have Been Announced. TOKYO, Nov. 29, 2026...",
+      "url": "https://www.prnewswire.com/news-releases/anime-kagurabachi--takes-afa-singapore-2026-by-storm-302952111.html",
+      "published_at": "2026-11-29T15:12:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "f38b856d100a775c",
+      "source": "prnewswire",
+      "title": "RADPAIR and Fujifilm Announce Prime Partnership to Bring Agentic AI Reporting to Synapse PACS",
+      "summary": "RADPAIR Genesis brings real-time, voice-driven reporting into Synapse, giving radiologists one workspace to review images and create, edit, and finalize reports. KNOXVILLE, Tenn., Nov. 29, 2026 /PRNewswire/ -- RADPAIR today announced a prime partnership with FUJIFILM Healthcare Americas...",
+      "url": "https://www.prnewswire.com/news-releases/radpair-and-fujifilm-announce-prime-partnership-to-bring-agentic-ai-reporting-to-synapse-pacs-302951988.html",
+      "published_at": "2026-11-29T15:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "ceefb043f5c0ec96",
+      "source": "prnewswire",
+      "title": "Zunyi Hosts 2026 \"China's Development: An Opportunity for a Colorful World\" International Exchange Week",
+      "summary": "ZUNYI, China, Nov. 29, 2026 /PRNewswire/ -- From November 22 to 26, Zunyi in Guizhou Province hosted the 2026 \"China's Development: An Opportunity for a Colorful World\" International Exchange Week. Diplomats posted to China, scholars and other experts, online content creators, students,...",
+      "url": "https://www.prnewswire.com/news-releases/zunyi-hosts-2026-chinas-development-an-opportunity-for-a-colorful-world-international-exchange-week-302952107.html",
+      "published_at": "2026-11-29T14:45:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "079de81d96cb6ecc",
+      "source": "marketwatch",
+      "title": "A stock-market bottom could be forming \u2014 but the Fed remains a wild card",
+      "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates.",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "published_at": "2026-11-29T14:00:00Z",
+      "tickers": [
+        "A"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:39Z"
+    },
+    {
+      "id": "79204c1bde1ee8cb",
+      "source": "prnewswire",
+      "title": "Chishui River Panel Explores Overseas Markets for Local Baijiu",
+      "summary": "ZUNYI, China, Nov. 29, 2026 /PRNewswire/ -- On November 24, Maotai Town in Zunyi, Guizhou Province, hosted the Chishui River Dialogue on Industrial Development. The evening session was part of the 2026 International Exchange Week entitled \"China's Development: An Opportunity for a...",
+      "url": "https://www.prnewswire.com/news-releases/chishui-river-panel-explores-overseas-markets-for-local-baijiu-302952102.html",
+      "published_at": "2026-11-29T13:54:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "f825cf6ccd58cf78",
+      "source": "prnewswire",
+      "title": "CCB UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Coastal Financial Investors of Securities Class Action Lawsuit Deadline on December 1, 2026",
+      "summary": "Faruqi & Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Coastal Financial To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Coastal Financial between October 28, 2024 and July 29, 2026 and...",
+      "url": "https://www.prnewswire.com/news-releases/ccb-upcoming-deadline-faruqi--faruqi-llp-reminds-coastal-financial-investors-of-securities-class-action-lawsuit-deadline-on-december-1-2026-302949782.html",
+      "published_at": "2026-11-29T13:03:00Z",
+      "tickers": [
+        "CCB"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "20afb4b917d507d3",
+      "source": "cnbc_business",
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "published_at": "2026-11-29T13:00:01Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:37Z"
+    },
+    {
+      "id": "86f43a7654b59ed7",
+      "source": "prnewswire",
+      "title": "GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
+      "summary": "Faruqi & Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Alphabet To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Alphabet between May 19, 2026 and July 16, 2026 and would like to discuss...",
+      "url": "https://www.prnewswire.com/news-releases/googl-upcoming-deadline-faruqi--faruqi-llp-reminds-alphabet-investors-of-securities-class-action-lawsuit-deadline-on-november-30-2026-302950018.html",
+      "published_at": "2026-11-29T12:54:00Z",
+      "tickers": [
+        "GOOGL"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "e0c02e8435843cd3",
+      "source": "prnewswire",
+      "title": "FLNC UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Fluence Energy (NASDAQ: FLNC) Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
+      "summary": "Faruqi & Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Fluence Energy To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Fluence Energy between November 24, 2025 and September 16, 2026 and...",
+      "url": "https://www.prnewswire.com/news-releases/flnc-upcoming-deadline-faruqi--faruqi-llp-reminds-fluence-energy-nasdaq-flnc-investors-of-securities-class-action-lawsuit-deadline-on-november-30-2026-302949988.html",
+      "published_at": "2026-11-29T12:45:00Z",
+      "tickers": [
+        "FLNC"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "edb59611987d30e8",
+      "source": "prnewswire",
+      "title": "AVXL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Anavex (NASDAQ: AVXL) Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
+      "summary": "Faruqi & Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Anavex To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Anavex between November 26, 2025 and August 28, 2026 and would like to...",
+      "url": "https://www.prnewswire.com/news-releases/avxl-upcoming-deadline-faruqi--faruqi-llp-reminds-anavex-nasdaq-avxl-investors-of-securities-class-action-lawsuit-deadline-on-november-30-2026-302949778.html",
+      "published_at": "2026-11-29T12:43:00Z",
+      "tickers": [
+        "AVXL"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
       "id": "5ac2c4687e0d16f4",
       "source": "marketwatch",
       "title": "How to spot online shopping scams like \u2018bogus boutiques\u2019 and AI-generated product images",
@@ -30,7 +360,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "d07d1cd43061531d",
@@ -44,7 +374,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "86b296a559811e65",
@@ -116,7 +446,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "76a1fc64122d48c7",
@@ -144,7 +474,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "938bbc67392649d9",
@@ -322,7 +652,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "04b11cefdc663313",
@@ -482,7 +812,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "a21eabf2b040f027",
@@ -524,7 +854,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "a3cebc864502e102",
@@ -596,7 +926,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "751af9122b0faa69",
@@ -638,7 +968,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "ad93a2bf7c1e000b",
@@ -750,7 +1080,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "8bbc976953d13012",
@@ -778,7 +1108,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "7fe1be8ee918a39d",
@@ -806,7 +1136,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "7319271fde7c5098",
@@ -998,7 +1328,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "e4cba312b8a26b3a",
@@ -1014,7 +1344,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "c057861897ccb68d",
@@ -1070,7 +1400,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "3cbe200ec8883f4a",
@@ -1130,7 +1460,7 @@
       "direction": "bullish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "9482b7750fa3d2b2",
@@ -1145,7 +1475,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "299689776626e6d3",
@@ -1160,7 +1490,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "382d13cb421d6917",
@@ -1189,7 +1519,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "a968c596d7ed39be",
@@ -1204,7 +1534,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "1dc954dc81efe955",
@@ -1233,7 +1563,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "fa10006f406ccf38",
@@ -1248,7 +1578,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "93a98276bb4b1ace",
@@ -1263,7 +1593,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "6d11d52d612773c0",
@@ -1278,7 +1608,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "ec41599a38a2aa63",
@@ -1293,7 +1623,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "151a666fc9ad84b4",
@@ -1308,7 +1638,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "8b2ea6bcb163811f",
@@ -1323,7 +1653,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "6f59d1d06bbe186f",
@@ -1338,7 +1668,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "c9e8bb987889f218",
@@ -1353,7 +1683,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "01a46f7902f9f01f",
@@ -1368,7 +1698,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "f2f4f2a42fa3a2b4",
@@ -1415,7 +1745,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "a43fb35c31710ff3",
@@ -1430,7 +1760,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "4c9450445b69dbe2",
@@ -1445,7 +1775,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "cb7fd17ac9e649a4",
@@ -1460,7 +1790,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "b3a2c3847c13783c",
@@ -1489,7 +1819,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "d587c36637b21f34",
@@ -1504,7 +1834,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "c04eb7444edec9e6",
@@ -1519,7 +1849,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "29df51362b63576f",
@@ -1534,7 +1864,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "4d1b26f76a600552",
@@ -1549,7 +1879,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "15d5850892933c51",
@@ -1564,7 +1894,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "c27ef2d4fc30f91a",
@@ -1579,7 +1909,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "dcf58e46f5046442",
@@ -1594,7 +1924,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "2a21c703519db33b",
@@ -1609,7 +1939,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "b3fe0faf91b39fd2",
@@ -1624,7 +1954,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "f5e429f6fa82b9cb",
@@ -1639,7 +1969,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "b940da5a3bd66c04",
@@ -1654,7 +1984,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "703cb4cd66ca11b4",
@@ -1669,7 +1999,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "2cc30ed783a625c2",
@@ -1701,7 +2031,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "95173eaef9e57c63",
@@ -1716,7 +2046,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "5561b9a2fb17d674",
@@ -1731,7 +2061,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "0e0323e13757ea8c",
@@ -1746,7 +2076,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "702e61ea3cedb1fc",
@@ -1761,7 +2091,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "3d9c20747ed9bb76",
@@ -1776,7 +2106,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "979e001e329157ef",
@@ -1791,7 +2121,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "257eef53a5f75c6f",
@@ -1806,7 +2136,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "435d609f6daea616",
@@ -1821,7 +2151,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "93f006037f430329",
@@ -1836,7 +2166,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "5c4dc798c5c05204",
@@ -1852,7 +2182,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "aaca0af0684b431a",
@@ -2090,7 +2420,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "9ce0b5b86d37627c",
@@ -2618,7 +2948,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-28T17:47:44Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "4a5c4f7f3d3cf609",
@@ -2812,7 +3142,7 @@
       "direction": "bearish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "54263f57f9563797",
@@ -3059,7 +3389,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "9a3857be51170fb1",
@@ -3153,7 +3483,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-27T18:35:44Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "901d2a96ca80fb8b",
@@ -3269,7 +3599,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "24203faaece64ac4",
@@ -3285,7 +3615,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "d508aaee876843c9",
@@ -3333,7 +3663,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:19Z"
+      "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
       "id": "2e91b25cae75da4c",
@@ -3376,7 +3706,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
+      "scanned_at": "2026-11-29T20:59:38Z"
     },
     {
       "id": "eabbe44f8b4f674b",
@@ -3390,7 +3720,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
+      "scanned_at": "2026-11-29T20:59:38Z"
     },
     {
       "id": "6be58b998dc75a5c",
@@ -3581,7 +3911,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T12:43:20Z"
+      "scanned_at": "2026-11-29T20:59:37Z"
     },
     {
       "id": "6075d7308f937c0f",
@@ -4259,7 +4589,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
+      "scanned_at": "2026-11-29T20:59:39Z"
     },
     {
       "id": "bb43f8e9e965f41f",
@@ -4458,1201 +4788,6 @@
       "news_side": null,
       "actionable": false,
       "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "f4ecd6de10cfa8f5",
-      "source": "prnewswire",
-      "title": "LiuGong predstavuje na ve\u013etrhu bauma CHINA 2026 pokro\u010dil\u00e9 vybavenie a inteligentn\u00e9 technol\u00f3gie",
-      "summary": "\u0160ANGHAJ, 26. november 2026 /PRNewswire/ -- 24. novembra sa na v\u00fdstavisku Shanghai New International Expo Centre otvorila v\u00fdstava bauma CHINA 2026. Spolo\u010dnos\u0165 LiuGong (000528.SZ) predstavila 39 pokro\u010dil\u00fdch strojov a priemyseln\u00fdch rie\u0161en\u00ed v pavil\u00f3ne s rozlohou 4224 metrov \u0161tvorcov\u00fdch...",
-      "url": "https://www.prnewswire.com/news-releases/liugong-predstavuje-na-vetrhu-bauma-china-2026-pokroile-vybavenie-a-inteligentne-technologie-302951374.html",
-      "published_at": "2026-11-26T20:47:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "4334a44b0d4fbfd7",
-      "source": "prnewswire",
-      "title": "LGMG uv\u00e1dza na ve\u013etrhu bauma CHINA 2026 \u0165a\u017eobn\u00e9 n\u00e1kladn\u00e9 vozidlo VTH150 s elektrick\u00fdm pohonom kolies",
-      "summary": "Premi\u00e9ra prich\u00e1dza v \u010dase, ke\u010f spolo\u010dnos\u0165 LGMG oslavuje desa\u0165 po sebe id\u00facich rokov v poz\u00edcii svetov\u00e9ho l\u00eddra v predaji ter\u00e9nnych skl\u00e1pa\u010dov s mechanick\u00fdm pohonom a \u0161irokou karos\u00e9riou. \u0160ANGHAJ, 26. novembra 2026 /PRNewswire/ \u2013 Spolo\u010dnos\u0165 LGMG predstavila 24. novembra na ve\u013etrhu bauma CHINA...",
-      "url": "https://www.prnewswire.com/news-releases/lgmg-uvadza-na-vetrhu-bauma-china-2026-aobne-nakladne-vozidlo-vth150-s-elektrickym-pohonom-kolies-302951372.html",
-      "published_at": "2026-11-26T20:42:00Z",
-      "tickers": [
-        "LGMG"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "b3b87300e91c491c",
-      "source": "prnewswire",
-      "title": "Zoomlion lance le premier robot d'excavation IA du secteur, activ\u00e9 par l'intelligence embarqu\u00e9e, au salon bauma CHINA 2026",
-      "summary": "SHANGHAI, 26 novembre 2026 /PRNewswire/ -- \u00c0 l'occasion du salon bauma CHINA 2026, Zoomlion Heavy Industry Science & Technology Co., Ltd. (\u00ab Zoomlion \u00bb ou \u00ab la Soci\u00e9t\u00e9 \u00bb) a lanc\u00e9, le 24 novembre, le premier robot d'excavation dot\u00e9 d'une intelligence artificielle et activ\u00e9 par une...",
-      "url": "https://www.prnewswire.com/news-releases/zoomlion-lance-le-premier-robot-dexcavation-ia-du-secteur-active-par-lintelligence-embarquee-au-salon-bauma-china-2026-302951370.html",
-      "published_at": "2026-11-26T20:41:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "2475a805475b838e",
-      "source": "prnewswire",
-      "title": "Xiaomi Internet \u0437\u0430\u043f\u0443\u0441\u043a\u0430\u0435\u0442 \u0433\u043b\u043e\u0431\u0430\u043b\u044c\u043d\u044b\u0439 \u043a\u043e\u043c\u043c\u0435\u0440\u0447\u0435\u0441\u043a\u0438\u0439 \u0431\u0440\u0435\u043d\u0434 UMIADS: \u0441\u0434\u0435\u043b\u0430\u0439\u0442\u0435 \u0433\u043b\u043e\u0431\u0430\u043b\u044c\u043d\u044b\u0439 \u0440\u043e\u0441\u0442 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043b\u044c\u043d\u043e \u0437\u0430\u043c\u0435\u0442\u043d\u044b\u043c",
-      "summary": "\u0427\u0410\u041d\u0428\u0410, \u041a\u0438\u0442\u0430\u0439, 26 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433. /PRNewswire/ -- \u041d\u0430 \u043a\u043e\u043d\u0444\u0435\u0440\u0435\u043d\u0446\u0438\u0438 \u043f\u0430\u0440\u0442\u043d\u0435\u0440\u043e\u0432 Xiaomi \u043f\u043e \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u0431\u0438\u0437\u043d\u0435\u0441\u0443 2026 \u0433\u043e\u0434\u0430, \u0441\u043e\u0441\u0442\u043e\u044f\u0432\u0448\u0435\u0439\u0441\u044f 25 \u043d\u043e\u044f\u0431\u0440\u044f \u0432 \u0427\u0430\u043d\u0448\u0435, \u041b\u044e \u0427\u0430\u043d (Liu Chan), \u0433\u0435\u043d\u0435\u0440\u0430\u043b\u044c\u043d\u044b\u0439 \u043c\u0435\u043d\u0435\u0434\u0436\u0435\u0440 \u0434\u0435\u043f\u0430\u0440\u0442\u0430\u043c\u0435\u043d\u0442\u0430 \u0438\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u0431\u0438\u0437\u043d\u0435\u0441\u0430 Xiaomi, \u043f\u0440\u0435\u0434\u0441\u0442\u0430\u0432\u0438\u043b UMIADS \u0432 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0435 \u043d\u043e\u0432\u043e\u0433\u043e \u0433\u043b\u043e\u0431\u0430\u043b\u044c\u043d\u043e\u0433\u043e \u043a\u043e\u043c\u043c\u0435\u0440\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u0431\u0440\u0435\u043d\u0434\u0430...",
-      "url": "https://www.prnewswire.com/news-releases/xiaomi-internet-----umiads------302951364.html",
-      "published_at": "2026-11-26T19:46:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "48e4a3db4e255fe1",
-      "source": "prnewswire",
-      "title": "North American Launch - Prevost Unveils Its First-Ever Fully Electric Motorcoach",
-      "summary": "SAINTE-CLAIRE, QC, Nov. 26, 2026 /PRNewswire/ -- Prevost, North America's largest motorcoach manufacturer, is proud to announce the North American launch of its first zero-emission motorcoach, the H3-45 Electric. \"The development of our new fully electric motorcoach demonstrates Prevost's...",
-      "url": "https://www.prnewswire.com/news-releases/north-american-launch---prevost-unveils-its-first-ever-fully-electric-motorcoach-302951290.html",
-      "published_at": "2026-11-26T19:45:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "2dd0eb207b692641",
-      "source": "prnewswire",
-      "title": "LiuGong \u0434\u0435\u043c\u043e\u043d\u0441\u0442\u0440\u0438\u0440\u0443\u0435\u0442 \u043f\u0435\u0440\u0435\u0434\u043e\u0432\u043e\u0435 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u0435 \u0438 \u0438\u043d\u0442\u0435\u043b\u043b\u0435\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438 \u043d\u0430 \u0432\u044b\u0441\u0442\u0430\u0432\u043a\u0435 Bauma CHINA 2026",
-      "summary": "\u0428\u0410\u041d\u0425\u0410\u0419, 26 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433. /PRNewswire/ -- 24 \u043d\u043e\u044f\u0431\u0440\u044f \u0432 \u0428\u0430\u043d\u0445\u0430\u0439\u0441\u043a\u043e\u043c \u043d\u043e\u0432\u043e\u043c \u043c\u0435\u0436\u0434\u0443\u043d\u0430\u0440\u043e\u0434\u043d\u043e\u043c \u0432\u044b\u0441\u0442\u0430\u0432\u043e\u0447\u043d\u043e\u043c \u0446\u0435\u043d\u0442\u0440\u0435 \u043e\u0442\u043a\u0440\u044b\u043b\u0430\u0441\u044c \u0432\u044b\u0441\u0442\u0430\u0432\u043a\u0430 bauma CHINA 2026. LiuGong (000528.SZ) \u043f\u0440\u043e\u0434\u0435\u043c\u043e\u043d\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043b 39 \u043f\u0435\u0440\u0435\u0434\u043e\u0432\u044b\u0445 \u043c\u0430\u0448\u0438\u043d \u0438 \u043e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u044b\u0445 \u0440\u0435\u0448\u0435\u043d\u0438\u0439 \u0432 \u043f\u0430\u0432\u0438\u043b\u044c\u043e\u043d\u0435 \u043f\u043b\u043e\u0449\u0430\u0434\u044c\u044e 4224 \u043a\u0432\u0430\u0434\u0440\u0430\u0442\u043d\u044b\u0445 \u043c\u0435\u0442\u0440\u0430, \u043f\u043e\u0441\u0432\u044f\u0449\u0435\u043d\u043d\u043e\u043c \u0431\u0435\u0437\u0443\u0433\u043b\u0435\u0440\u043e\u0434\u043d\u044b\u043c...",
-      "url": "https://www.prnewswire.com/news-releases/liugong---------bauma-china-2026-302951360.html",
-      "published_at": "2026-11-26T19:37:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "a0723dfc3de0c967",
-      "source": "prnewswire",
-      "title": "LiuGong pr\u00e9sente ses \u00e9quipements de pointe et ses technologies intelligentes au salon bauma CHINA 2026",
-      "summary": "SHANGHAI, 26 novembre 2026 /PRNewswire/ -- Le salon bauma CHINA 2026 a ouvert ses portes le 24 novembre au Shanghai New International Expo Center. LiuGong (000528.SZ) a pr\u00e9sent\u00e9 39 machines innovantes et solutions industrielles dans un pavillon de 4 224 m\u00e8tres carr\u00e9s consacr\u00e9 aux...",
-      "url": "https://www.prnewswire.com/news-releases/liugong-presente-ses-equipements-de-pointe-et-ses-technologies-intelligentes-au-salon-bauma-china-2026-302951359.html",
-      "published_at": "2026-11-26T19:33:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "ea0f1d1d92da5373",
-      "source": "marketwatch",
-      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
-      "summary": "\u201cRetirement is a financial status, not an age.\u201d",
-      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-      "published_at": "2026-11-26T19:00:00Z",
-      "tickers": [
-        "A"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
-    },
-    {
-      "id": "2e3e2c482da707ae",
-      "source": "prnewswire",
-      "title": "Leekr Technology fournit des solutions de freinage \u00e9lectrique de qualit\u00e9 automobile pour soutenir la production en s\u00e9rie de v\u00e9hicules autonomes",
-      "summary": "SHANGHAI, 26 novembre 2026 /PRNewswire/ -- Leekr Technology, fournisseur leader de solutions de ch\u00e2ssis intelligents, acc\u00e9l\u00e8re son expansion sur les march\u00e9s \u00e9trangers des v\u00e9hicules autonomes, en proposant sa technologie de freinage \u00e9lectronique de qualit\u00e9 automobile, qui a fait ses...",
-      "url": "https://www.prnewswire.com/news-releases/leekr-technology-fournit-des-solutions-de-freinage-electrique-de-qualite-automobile-pour-soutenir-la-production-en-serie-de-vehicules-autonomes-302951351.html",
-      "published_at": "2026-11-26T18:47:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "feb9074799b29661",
-      "source": "prnewswire",
-      "title": "Julius Meinl Coffee Group completes largest acquisition in its history",
-      "summary": "Investment moves Julius Meinl into the top five HoReCa coffee players in Italy and signals further acquisition appetite VIENNA, Nov. 26, 2026 /PRNewswire/ -- Julius Meinl has completed the acquisition of the businesses of Daroma and Neronobile in Italy, marking the largest acquisition in...",
-      "url": "https://www.prnewswire.com/news-releases/julius-meinl-coffee-group-completes-largest-acquisition-in-its-history-302951331.html",
-      "published_at": "2026-11-26T18:46:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "85ad0e43a9e56748",
-      "source": "prnewswire_financial",
-      "title": "Julius Meinl Coffee Group completes largest acquisition in its history",
-      "summary": "Investment moves Julius Meinl into the top five HoReCa coffee players in Italy and signals further acquisition appetite VIENNA, Nov. 26, 2026 /PRNewswire/ -- Julius Meinl has completed the acquisition of the businesses of Daroma and Neronobile in Italy, marking the largest acquisition in...",
-      "url": "https://www.prnewswire.com/news-releases/julius-meinl-coffee-group-completes-largest-acquisition-in-its-history-302951331.html",
-      "published_at": "2026-11-26T18:46:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "9df01ff72aa527eb",
-      "source": "prnewswire",
-      "title": "Apotex supports continued access to women's health treatment in Canada",
-      "summary": "Company ready to respond to increased demand for estrogen cream and working with provinces to expand public access TORONTO, Nov. 26, 2026 /PRNewswire/ -- The sudden discontinuation of certain women's health products in Canada has created a challenging transition for patients and...",
-      "url": "https://www.prnewswire.com/news-releases/apotex-supports-continued-access-to-womens-health-treatment-in-canada-302951347.html",
-      "published_at": "2026-11-26T18:30:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "624287661e3b21cd",
-      "source": "cnbc_business",
-      "title": "Microdrama apps chase profits as Hollywood moves into short-form, vertical video",
-      "summary": "The microdrama category has exploded at a time when traditional forms of media face waning interest and YouTube claims more viewing hours.",
-      "url": "https://www.cnbc.com/2026/11/26/micro-drama-apps-hollywood-vertical-video.html",
-      "published_at": "2026-11-26T18:27:43Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:20Z"
-    },
-    {
-      "id": "0d71261d28321f54",
-      "source": "wso_nachrichten",
-      "title": "Stabilus verl\u00e4ngert Vertrag mit Konzernchef B\u00fcchsner bis 2030",
-      "summary": "KOBLENZ (dpa-AFX) - Stabilus hat seinen Vorstandsvorsitzenden Michael B\u00fcchsner f\u00fcr weitere drei Jahre an sich gebunden. Der Vertrag mit dem 51-j\u00e4hrigen laufe nun bis zum 30. September 2030, teilte der Spezialist f\u00fcr Gasfedern, D\u00e4mpfer und elektromechanische Antriebe am Donnerstagabend mit. \"Michael B\u00fcchsner hat Stabilus in den vergangenen Jahren erfolgreich weiterentwickelt\", sagte Aufsichtsratschef",
-      "url": "https://www.wallstreet-online.de/nachricht/21753880-stabilus-verlaengert-vertrag-konzernchef-buechsner-2030",
-      "published_at": "2026-11-26T18:18:36Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "e8743a6273e15463",
-      "source": "wso_nachrichten",
-      "title": "Angriff auf Tesla: Roboter f\u00fcr zu Hause: Dieser Autobauer hat Gro\u00dfes vor",
-      "summary": "Xpeng treibt seine Roboterpl\u00e4ne voran. Schon in wenigen Jahren k\u00f6nnten die Maschinen nicht nur in Gesch\u00e4ften, sondern auch in Privathaushalten arbeiten.",
-      "url": "https://www.wallstreet-online.de/nachricht/21752515-angriff-tesla-roboter-hause-autobauer-grosses",
-      "published_at": "2026-11-26T18:15:00Z",
-      "tickers": [
-        "ENI.MI",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "31f2b0ad48f7068b",
-      "source": "wso_nachrichten",
-      "title": "EQS-News: Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner",
-      "summary": "EQS-News: Stabilus SE / Schlagwort(e): Personalie/Vertrag Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner 26.11.2026 / 19:08 CET/CEST F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. CORPORATE NEWS",
-      "url": "https://www.wallstreet-online.de/nachricht/21753862-eqs-news-stabilus-se-aufsichtsrat-verlaengert-vertrag-vorstandsvorsitzendem-dr-michael-buechsner",
-      "published_at": "2026-11-26T18:08:13Z",
-      "tickers": [
-        "EQS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "8d1d17d22ad00de5",
-      "source": "wso_nachrichten",
-      "title": "EQS-News: Stabilus SE: Supervisory Board extends contract with CEO Dr. Michael B\u00fcchsner",
-      "summary": "EQS-News: Stabilus SE / Key word(s): Personnel/Contract Stabilus SE: Supervisory Board extends contract with CEO Dr. Michael B\u00fcchsner 26.11.2026 / 19:08 CET/CEST The issuer is solely responsible for the content of this announcement. CORPORATE NEWS Stabilus SE:",
-      "url": "https://www.wallstreet-online.de/nachricht/21753856-eqs-news-stabilus-se-supervisory-board-extends-contract-with-ceo-dr-michael-buechsner",
-      "published_at": "2026-11-26T18:08:13Z",
-      "tickers": [
-        "EQS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "e241a9dc24684b9d",
-      "source": "wso_nachrichten",
-      "title": "Str\u00f6er: Kommt jetzt die \u00dcbernahme?",
-      "summary": "Der Infrastrukturfonds I Squared Capital verhandelt nach Reuters-Informationen fortgeschritten \u00fcber eine \u00dcbernahme des deutschen Au\u00dfenwerbers Str\u00f6er. Kommen die Gespr\u00e4che wie geplant voran, soll die Finanzierung organisiert werden. Eine Einigung ist jedoch offen: Fr\u00fchere Anl\u00e4ufe scheiterten, und auch die aktuellen Gespr\u00e4che k\u00f6nnten - mal wieder - platzen. Str\u00f6er wird zum heutigen Xetra-Schluss mit",
-      "url": "https://www.wallstreet-online.de/nachricht/21753850-stroeer-uebernahme",
-      "published_at": "2026-11-26T18:06:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "9142f4d7910a24de",
-      "source": "wso_nachrichten",
-      "title": "EQS-Adhoc: Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner",
-      "summary": "EQS-Ad-hoc: Stabilus SE / Schlagwort(e): Personalentscheidungen / Vorstand Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner 26.11.2026 / 19:05 CET/CEST Ver\u00f6ffentlichung einer Insiderinformation nach Artikel 17 der Verordnung (EU) Nr. 596/2014, \u00fcbermittelt durch EQS News - ein Service der EQS Group.",
-      "url": "https://www.wallstreet-online.de/nachricht/21753865-eqs-adhoc-stabilus-se-aufsichtsrat-verlaengert-vertrag-vorstandsvorsitzendem-dr-michael-buechsner",
-      "published_at": "2026-11-26T18:05:33Z",
-      "tickers": [
-        "EQS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "9779182c0c2e1d5a",
-      "source": "wso_nachrichten",
-      "title": "EQS-Adhoc: Stabilus SE: Supervisory Board extends contract with CEO Dr. Michael B\u00fcchsner",
-      "summary": "EQS-Ad-hoc: Stabilus SE / Key word(s): Personnel decisions / Executive Board Stabilus SE: Supervisory Board extends contract with CEO Dr. Michael B\u00fcchsner 26-Nov-2026 / 19:05 CET/CEST Disclosure of an inside information acc. to Article 17 MAR of the Regulation (EU) No 596/2014, transmitted by EQS News - a service of EQS Group. The issuer is",
-      "url": "https://www.wallstreet-online.de/nachricht/21753859-eqs-adhoc-stabilus-se-supervisory-board-extends-contract-with-ceo-dr-michael-buechsner",
-      "published_at": "2026-11-26T18:05:33Z",
-      "tickers": [
-        "EQS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "e7995352c49b8e6f",
-      "source": "wso_nachrichten",
-      "title": "ROSEN, A LEADING INVESTOR RIGHTS LAW FIRM, Encourages Tenax Therapeutics, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - TENX",
-      "summary": "New York, New York--(Newsfile Corp. - November 26, 2026) - WHY: Rosen Law Firm, a global investor rights law firm, reminds purchasers of securities of Tenax Therapeutics, Inc. (NASDAQ: TENX) between November 13, 2023 and August 7, 2026, both dates inclusive (the \"Class Period\"), of the important December 28, 2026 lead plaintiff deadline. SO WHAT: If you purchased Tenax securities during the",
-      "url": "https://www.wallstreet-online.de/nachricht/21753844-rosen-a-leading-investor-rights-law-firm-encourages-tenax-therapeutics-inc-investors-to-secure-counsel-before-deadline-securities-class-action-tenx",
-      "published_at": "2026-11-26T18:05:00Z",
-      "tickers": [
-        "TENX",
-        "ROSEN"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "59642d0e85c630b4",
-      "source": "eqs_google",
-      "title": "Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner | Ad-hoc - EQS News",
-      "summary": "Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMUUtQzUzOTdVUFNYZEt6cXpIaFhlaXpXX29NNjVpc0dVRE43RVRwalo0NVJZYlRyLXlXWXkwUkZPSlBuazFqOWNHOXM2cXRSOGtSbDdkUDJLRGVVcFF1QkhBUUFEbXhCUnJDcUJOLXpPN21JVUxtYi1lQ2NxOUI3Ym9BaGc4LXdzYkt6a0FjdlRpV0VaaW9odWVEejM0YTVvcWRWSGF2eGZ4dk1jaW5IQmlidUNjMnRINWd5UzVyTEhrb2Jrc3ZOWTZVNkM4bGo2TmFaTVpLQXVKVWV2djdEVXlEak1NQTFONFJlXzFzazF3dF9vQjVlQXdR?oc=5",
-      "published_at": "2026-11-26T18:05:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "d7cb51ca23fbfa87",
-      "source": "wso_nachrichten",
-      "title": "Moss Adds Ten New Styles to Its UK Blazer Range as Double-Breasted Cuts Take the Lead",
-      "summary": "Moss hopes the new blazer range will provide men with formal alternatives to regular suits for looking smart when out or at the office. London, United Kingdom--(Newsfile Corp. - November 26, 2026) - Well-known British menswear brand Moss is pleased to announce that it is adding 10 new styles to its UK range of men's blazers, focusing on the double-breasted cut trend, which is taking the industry",
-      "url": "https://www.wallstreet-online.de/nachricht/21753847-moss-adds-ten-new-styles-to-its-uk-blazer-range-as-double-breasted-cuts-take-the-lead",
-      "published_at": "2026-11-26T18:03:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "20c4986d7dd20e4a",
-      "source": "wso_nachrichten",
-      "title": "Unter Druck: Hoher Handelsumsatz begleitet den Kursverlust von Draegerwerk",
-      "summary": "Draegerwerk verliert 5,33 %, w\u00e4hrend Royal Philips unver\u00e4ndert notiert und Medtronic nur leicht nachgibt.",
-      "url": "https://www.wallstreet-online.de/nachricht/21753841-druck-hoher-handelsumsatz-begleitet-kursverlust-draegerwerk",
-      "published_at": "2026-11-26T18:00:00Z",
-      "tickers": [
-        "PHIA.AS",
-        "RWE.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "65fed25969671623",
-      "source": "cnbc_finance",
-      "title": "Semiconductor chips are the new oil. Here's why",
-      "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-      "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-      "published_at": "2026-11-26T17:52:15Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
-    },
-    {
-      "id": "748924663447eb33",
-      "source": "wso_nachrichten",
-      "title": "Gstarsoft pr\u00e4sentiert auf der BIM World M\u00fcnchen 2026 einen praxisorientierten Weg von CAD zu BIM",
-      "summary": "M\u00dcNCHEN, 26. November 2026 /PRNewswire/ -- Gstarsoft zeigt, wie Architektur-, Ingenieur- und Bauteams Building Information Modeling (BIM) einf\u00fchren k\u00f6nnen, w\u00e4hrend sie auf den CAD-Zeichnungen und den bereits verwendeten Entwurfsverfahren aufbauen. GstarCAD und GstarBIM bilden den Schwerpunkt des Messestands des Unternehmens auf der BIM World M\u00fcnchen 2026, die vom 24. bis 25. November im",
-      "url": "https://www.wallstreet-online.de/nachricht/21753832-gstarsoft-praesentiert-bim-world-muenchen-2026-praxisorientierten-bim",
-      "published_at": "2026-11-26T17:48:00Z",
-      "tickers": [
-        "BIM"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "25b032a5e5550fa5",
-      "source": "wso_nachrichten",
-      "title": "ROUNDUP 3: Neuer Metalltarif l\u00e4sst Ausnahmen von 35-Stunden-Woche zu",
-      "summary": "(Neu: zus\u00e4tzliche Details) MANNHEIM (dpa-AFX) - In den Tarifverhandlungen der Metall- und Elektroindustrie hat die IG Metall optionalen Abweichungen von der 35-Stunden-Woche zugestimmt. Unbezahlte Mehrarbeit und Lohnverzicht sollen zeitlich begrenzt m\u00f6glich sein, um zukunftstr\u00e4chtige Investitionen mit Arbeitnehmerbeitr\u00e4gen zu st\u00fctzen, wie Gewerkschaft und Arbeitgeber nach einem Verhandlungsmarathon",
-      "url": "https://www.wallstreet-online.de/nachricht/21753826-roundup-3-metalltarif-laesst-ausnahmen-35-stunden-woche",
-      "published_at": "2026-11-26T17:47:17Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "ade8b9d73a6bd406",
-      "source": "wso_nachrichten",
-      "title": "BlackRock Smaller Companies Trust Plc - Transaction in Own Shares",
-      "summary": "BlackRock Smaller Companies Trust plc (\u2018the Company\u2019) LEI \u2013 549300MS535KC2WH4082 Transaction in own shares: purchase of own shares to be held in treasury The Company announces that it has today purchased 100,000 of its Ordinary Shares at an average price of 264.83 pence per share to be held in treasury. Following settlement of this purchase",
-      "url": "https://www.wallstreet-online.de/nachricht/21753829-blackrock-smaller-companies-trust-plc-transaction-own-shares",
-      "published_at": "2026-11-26T17:43:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "46f00d6edb3ba343",
-      "source": "wso_nachrichten",
-      "title": "ROUNDUP: Altria pr\u00fcft \u00dcbernahme von Imperial Brands - Auch Japan Tobacco dabei",
-      "summary": "RICHMOND/TOKIO/BRISTOL (dpa-AFX) - In der Tabakbranche zeichnet sich m\u00f6glicherweise eine gro\u00dfe \u00dcbernahme ab. Der US-Konzern Altria pr\u00fcft laut einer Mitteilung vom Donnerstag ein m\u00f6gliches Angebot f\u00fcr den britischen Konkurrenten Imperial Brands . Dabei w\u00fcrden auch Gespr\u00e4che mit einer dritten Partei \u00fcber eine m\u00f6gliche \u00dcbernahme von Teilen von Imperial Brands gef\u00fchrt. Von Imperial Brands",
-      "url": "https://www.wallstreet-online.de/nachricht/21753814-roundup-altria-prueft-uebernahme-imperial-brands-japan-tobacco",
-      "published_at": "2026-11-26T17:42:51Z",
-      "tickers": [
-        "IMB.L",
-        "RWE.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "311122be53caecb3",
-      "source": "wso_nachrichten",
-      "title": "xTool's Black Friday deals: get creative with exclusive savings",
-      "summary": "LONDON, Nov. 26, 2026 /PRNewswire/ -- With its biggest savings of the year, xTool is offering UK customers the chance to save up to \u00a34,686 through the tiered discount programme during its Black Friday campaign, from 2 November to 4 December 2026. From personalised Christmas gifts and festive decorations to ambitious DIY projects, creative enthusiasts, makers and small businesses can bring",
-      "url": "https://www.wallstreet-online.de/nachricht/21753817-xtool-s-black-friday-deals-get-creative-with-exclusive-savings",
-      "published_at": "2026-11-26T17:42:00Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "db27b1d4e263c333",
-      "source": "wso_nachrichten",
-      "title": "ROUNDUP/Aktien Europa Schluss: Erholung - 'Aber noch keine Vertrauensr\u00fcckkehr'",
-      "summary": "PARIS/LONDON/Z\u00dcRICH (dpa-AFX) - Der EuroStoxx 50 hat am Donnerstag seine Verluste der vergangenen zwei Handelstage gro\u00dfteils wettgemacht. Zu verdanken ist dies in erster Linie den US-B\u00f6rsen vom Vortag. Im zun\u00e4chst sehr schwachen Handelsverlauf hatten sie eine beeindruckende Trendwende nach oben vollzogen, auch wenn die technologielastige Nasdaq-B\u00f6rse den Mittwoch vor dem heutigen US-Feiertag",
-      "url": "https://www.wallstreet-online.de/nachricht/21753715-roundup-aktien-europa-schluss-erholung-aber-vertrauensrueckkehr",
-      "published_at": "2026-11-26T17:41:53Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "2f2bd258b1b780b0",
-      "source": "wso_nachrichten",
-      "title": "Kippt der Bundeshaushalt noch in letzter Sekunde?",
-      "summary": "Morgen kommt es zur Stunde der Wahrheit im Bundestag: Entdecken noch Abgeordnete aus den Koalitionsfraktionen ihr Gewissen, dem sie gegen\u00fcber laut Grundgesetz allein verpflichtet sein sollen, oder erf\u00fcllen sie m\u00f6glicherweise z\u00e4hneknirschend ihre Parteidisziplin und stimmen sie f\u00fcr die Verwaltung des Niedergangs, Bundeshaushalt genannt? Klingbeil hatte den Bundeshaushalt mit rotgl\u00fchender Nadel",
-      "url": "https://www.wallstreet-online.de/nachricht/21753787-kippt-bundeshaushalt-letzter-sekunde",
-      "published_at": "2026-11-26T17:38:12Z",
-      "tickers": [
-        "RWE.DE",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "4937f8468b84d6e4",
-      "source": "wso_nachrichten",
-      "title": "BlackRock Greater Europe Investment Trust Plc - Transaction in Own Shares",
-      "summary": "BlackRock Greater Europe Investment Trust plc (\u2018the Company\u2019) LEI \u2013 5493003R8FJ6I76ZUW55 Transaction in own shares: purchase of own shares to be held in treasury The Company announces that it has today purchased 8,366 of its Ordinary Shares at an average price of 542.72 pence per share to be held in treasury. Following settlement of this",
-      "url": "https://www.wallstreet-online.de/nachricht/21753835-blackrock-greater-europe-investment-trust-plc-transaction-own-shares",
-      "published_at": "2026-11-26T17:37:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "dab87d6eb062825e",
-      "source": "wso_nachrichten",
-      "title": "Der KI-Investitionszyklus wird neu bewertet, aber Applied Materials tr\u00e4gt noch keine eigene Hiobsbotschaft",
-      "summary": "Seit Monaten l\u00e4uft die Debatte, ob die Hyperscaler-CapEx-Welle irgendwann in echte Chip-Nachfrage m\u00fcndet oder ob die Ausr\u00fcster schlicht zu fr\u00fch eingepreist wurden. Heute hat der Markt eine &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21753796-ki-investitionszyklus-bewertet-applied-materials-eigene-hiobsbotschaft",
-      "published_at": "2026-11-26T17:35:13Z",
-      "tickers": [
-        "INGA.AS",
-        "BATS.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "7c38f9e25236f4d3",
-      "source": "wso_nachrichten",
-      "title": "Software-Segment w\u00e4chst 43 %: Reicht Axons Cloud-Story, um die verfehlten Quartalsziele zu \u00fcberschreiben?",
-      "summary": "Institutionelle K\u00e4ufer haben Axon Enterprise in den vergangenen drei Handelstagen zur\u00fcckgekauft, obwohl das Unternehmen im j\u00fcngsten Quartal sowohl beim Gewinn je Aktie als auch beim Umsatz &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21753811-software-segment-waechst-43-reicht-axons-cloud-story-verfehlten-quartalsziele-ueberschreiben",
-      "published_at": "2026-11-26T17:35:12Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "8ca1cc87b3d0818e",
-      "source": "wso_nachrichten",
-      "title": "Vorst\u00e4nde Joseph und Wolf kaufen PBB-Aktien am Mehrjahrestief, doch Deutsche Bank senkt das Kursziel auf 3,00 Euro",
-      "summary": "Wenn Vorstandsmitglieder eigene Aktien kaufen, w\u00e4hrend der Kurs auf Mehrjahrestiefs notiert, liest der Markt das als Signal \u2014 ob berechtigt oder nicht. J\u00f6rn Joseph und Kay Wolf, beide im &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21753808-vorstaende-joseph-wolf-kaufen-pbb-aktien-mehrjahrestief-deutsche-bank-kursziel-3-00-euro",
-      "published_at": "2026-11-26T17:35:12Z",
-      "tickers": [
-        "DBK.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "7d650d033c271b02",
-      "source": "wso_nachrichten",
-      "title": "Berenberg sieht Tonies bei 20 Euro \u2014 doch die Stimmrechtsmeldung erkl\u00e4rt den heutigen Kurssprung besser als jede Analystennotiz",
-      "summary": "Eine Stimmrechtsmitteilung nach \u00a7 40 WpHG ist selten der Stoff, aus dem Kursspr\u00fcnge gemacht werden. Bei Tonies war es heute anders: Die am 25. November ver\u00f6ffentlichte Meldung l\u00f6ste &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21753805-berenberg-tonies-20-euro-stimmrechtsmeldung-erklaert-heutigen-kurssprung-analystennotiz",
-      "published_at": "2026-11-26T17:35:12Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "0e5606d2e2c7c877",
-      "source": "wso_nachrichten",
-      "title": "Pr\u00fcft die BaFin bei Energiekontor wirklich nur die Bilanzierung latenter Steuern, oder steckt mehr hinter dem Pr\u00fcfungsauftrag?",
-      "summary": "Wenn eine Aufsichtsbeh\u00f6rde eine anlassbezogene Pr\u00fcfung einleitet, ist das Wort \u201eanlassbezogen\u201d der entscheidende Teil. Die BaFin hat sich den Konzernlagebericht im Gesch\u00e4ftsbericht 2025 und &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21753802-prueft-bafin-energiekontor-bilanzierung-latenter-steuern-steckt-pruefungsauftrag",
-      "published_at": "2026-11-26T17:35:12Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "57643b469551b78e",
-      "source": "wso_nachrichten",
-      "title": "BNP Paribas halbiert Kursziel auf 775 Dollar und stuft Micron auf Neutral herab \u2014 \u00dcberangebot bei DRAM ab 2027 erwartet",
-      "summary": "BNP Paribas Exane-Analyst Karl Ackerman erwartet, dass sich Angebot und Nachfrage bei DRAM bereits bis Mitte 2027 ausgleichen \u2014 fr\u00fcher als bislang im Konsens eingepreist. Das ist der Kern &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21753799-bnp-paribas-halbiert-kursziel-775-dollar-stuft-micron-neutral-herab-ueberangebot-dram-2027-erwartet",
-      "published_at": "2026-11-26T17:35:12Z",
-      "tickers": [
-        "BNP"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "7d3b110022672baa",
-      "source": "wso_nachrichten",
-      "title": "EQS-News: PlasCred ernennt Alan Withey zum Chief Financial Officer",
-      "summary": "EQS-News: PlasCred Circular Innovations Inc. / Schlagwort(e): Miscellaneous PlasCred ernennt Alan Withey zum Chief Financial Officer 26.11.2026 / 18:35 CET/CEST F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. Calgary, Alberta--(Newsfile Corp. - Donnerstag, 26. November 2026) - PlasCred Circular",
-      "url": "https://www.wallstreet-online.de/nachricht/21753784-eqs-news-plascred-ernennt-alan-withey-chief-financial-officer",
-      "published_at": "2026-11-26T17:35:03Z",
-      "tickers": [
-        "EQS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "b804e12b14da028a",
-      "source": "wso_nachrichten",
-      "title": "Dell-Aktie: +103 % Umsatz \u2013 und trotzdem nur ein KGV von 10?",
-      "summary": "Dell-Aktie: +103 % Umsatz \u2013 und trotzdem nur ein KGV von 10? 103 % mehr Umsatz, 265 % mehr bereinigter Gewinn je Aktie und ein KI-Server-Auftragsbestand von 132,3 Milliarden US-Dollar: Dell Technologies liefert au\u00dfergew\u00f6hnliche Quartalszahlen. W\u00e4hrend viele Anleger beim Thema K\u00fcnstliche Intelligenz vor allem auf NVIDIA schauen, entwickelt sich der ehemalige PC-Hersteller zu einem der",
-      "url": "https://app.newstool.de/t/Z5B3P5giFH4vFgHifMKcCr/?as=6dz6b9MAWPvGTYCvcF8bra",
-      "published_at": "2026-11-26T17:30:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "earnings_nosurprise",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "3d57b83f0d7cef27",
-      "source": "wso_nachrichten",
-      "title": "Aktien: Dieses Signal ist gef\u00e4hrlich f\u00fcr jeden Bullen!",
-      "summary": "Warum das so ist und welche Chancen ich jetzt bei AMD, SAP und Bitcoin sehe, erfahrt ihr in dieser Ausgabe.",
-      "url": "https://www.wallstreet-online.de/nachricht/21753748-aktien-signal-gefaehrlich-bullen",
-      "published_at": "2026-11-26T17:29:00Z",
-      "tickers": [
-        "SAP.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "006ba7a424efe890",
-      "source": "wso_nachrichten",
-      "title": "Die Uhr tickt!: B\u00f6rsen-Crash: Jetzt bleiben der Fed nur noch zwei Tage, um gegenzusteuern!",
-      "summary": "\u00d6konom Robin Brooks warnt vor einem dramatischen Ausverkauf an den US-B\u00f6rsen. Ausgerechnet die Notenbank k\u00f6nnte ihn versch\u00e4rfen. Am Samstag beginnt eine entscheidende Kommunikationssperre.",
-      "url": "https://www.wallstreet-online.de/nachricht/21752317-uhr-tickt-boersen-crash-fed-tage-gegenzusteuern",
-      "published_at": "2026-11-26T17:29:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "d8e0146e6dbb27d1",
-      "source": "wso_nachrichten",
-      "title": "WDH/Aktien Wien Schluss: ATX im US-Fahrwasser erholt",
-      "summary": "(\u00dcberschrift berichtigt.) WIEN (dpa-AFX) - Trotz des Wintereinbruchs in Wien hat an der hiesigen B\u00f6rse am Donnerstag Tauwetter geherrscht. Im Fahrwasser der Erholung der US-Technologiewerte am Vorabend gewann der ATX 1,27 Prozent auf 6.105,56 Punkte. Zur Wochenmitte hatte der \u00f6sterreichische Leitindex seinen neunten Minustag in zehn Sitzungen verbucht und dabei erst knapp \u00fcber der runden",
-      "url": "https://www.wallstreet-online.de/nachricht/21753754-wdh-aktien-wien-schluss-atx-us-fahrwasser-erholt",
-      "published_at": "2026-11-26T17:27:49Z",
-      "tickers": [
-        "WDH"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "2fd8762efba2479d",
-      "source": "wso_nachrichten",
-      "title": "CarbonTarget Inc. Announces New Platform That Lets Anyone Carbon Offset Emissions by the Tonne, With Certificates Linked to Retirement Evidence",
-      "summary": "A Delaware-based climate company opens its doors to individuals and businesses with transparent carbon allocation, standards-backed projects and no minimum commitment beyond a fraction of a tonne Dover, Delaware--(Newsfile Corp. - November 26, 2026) - As businesses and households look for credible ways to act on their carbon emissions, CarbonTarget is launching a straightforward way to offset",
-      "url": "https://www.wallstreet-online.de/nachricht/21753766-carbontarget-inc-announces-new-platform-that-lets-anyone-carbon-offset-emissions-by-the-tonne-with-certificates-linked-to-retirement-evidence",
-      "published_at": "2026-11-26T17:27:00Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:13Z",
-      "region": "EU"
-    },
-    {
-      "id": "c24fb65c79dfb1ba",
-      "source": "prnewswire_financial",
-      "title": "Julius Meinl Kaffee st\u00e4rkt internationales Wachstum mit Rekord-Akquisition",
-      "summary": "Familienunternehmen baut internationale Pr\u00e4senz weiter aus und verbindet \u00f6sterreichische Wurzeln mit einem globalen Kaffeegesch\u00e4ft WIEN, 26. November 2026 /PRNewswire/ -- Das \u00f6sterreichische Kaffeeunternehmen Julius Meinl setzt einen weiteren wichtigen Schritt in der Entwicklung seines...",
-      "url": "https://www.prnewswire.com/news-releases/julius-meinl-kaffee-starkt-internationales-wachstum-mit-rekord-akquisition-302951334.html",
-      "published_at": "2026-11-26T17:19:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "fdb1f05ed6309c9f",
-      "source": "prnewswire_financial",
-      "title": "Julius Meinl Coffee Group completes largest acquisition in its history",
-      "summary": "Investment moves Julius Meinl into the top five HoReCa coffee players in Italy and signals further acquisition appetite VIENNA, Nov. 26, 2026 /PRNewswire/ -- Julius Meinl has completed the acquisition of the businesses of Daroma and Neronobile in Italy, marking the largest acquisition in...",
-      "url": "https://www.prnewswire.com/news-releases/julius-meinl-coffee-group-completes-largest-acquisition-in-its-history-302951333.html",
-      "published_at": "2026-11-26T17:16:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "38743f16d0a3c693",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP/Kreise: SAP erw\u00e4gt Abbau wegen KI von rund 10 Prozent aller Stellen",
-      "summary": "Im Zuge seiner st\u00e4rkeren Ausrichtung auf k\u00fcnstliche Intelligenz (KI) plant der Softwarekonzern SAP laut Insidern den Abbau von mindestens 10.000 Stellen. Die Umstrukturierung w\u00fcrde mindestens 9 Prozent der weltweiten Belegschaft betreffen, schrieb die Nachrichtenagentur Bloomberg am Donnerstagnachmittag unter Berufung auf mit der Sache vertraute Personen. Die Gesamtzahl der Stellenstreichungen steht demnach bislang nicht endg\u00fcltig fest und kann sich in Verhandlungen mit den Gewerk",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-kreise-sap-erw%C3%A4gt-abbau-170848656.html?.tsrc=rss",
-      "published_at": "2026-11-26T17:08:48Z",
-      "tickers": [
-        "KI"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "4799563ebe610ecb",
-      "source": "eqs_google",
-      "title": "EEII AG: EEII AG gibt die Unterzeichnung einer unverbindlichen Grundsatzvereinbarung mit Haute Capital Partners SA bekannt | Ad-hoc - EQS News",
-      "summary": "EEII AG: EEII AG gibt die Unterzeichnung einer unverbindlichen Grundsatzvereinbarung mit Haute Capital Partners SA bekannt | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNbS1YLWtMZUJMOXRwdjVBVWp4UlhURklZM2FzYl96cGx4OVkxSHVCZWJIVnM3V2NfQkhMNV9PTmFRY3ZDdkQtUGVJcjZaOEwyMkR3NFV5ODI1VFpzUlFnS1dPODVVOEpmX0Y4WHFVZTlxWnByYld4Z3Y2bVNscnA0a3dYUS1sSEg0NXB6SlpLb2FDMm9TVTFHanp2b1AxTm5LQWt5TGtXVHVfbGVKbUdxTmY4Wmd1aC1tM043amIyc0s2VHRlUHFTMHFab2RKVGZ2RnNVRllSeGR3T29MbFFEZFpOVzhDT1FCMGU4bGFZcWZkQzlvY25iME1ERDVMY0lCLWtFaHVBNUJEV1M1VkVQaGxPSEdWak5GcjZWNlRLZUtnblN3Vy0zeUw1Mi00YkpfQ3hrbFhIOHh3OVY2azFRZi1mdmxudG05QUhEaTBaQQ?oc=5",
-      "published_at": "2026-11-26T17:03:00Z",
-      "tickers": [
-        "EEII"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:11Z",
-      "region": "EU"
-    },
-    {
-      "id": "5ecf237f6c9ca3bf",
-      "source": "eqs_google",
-      "title": "EEII AG: EEII AG gibt die Unterzeichnung einer unverbindlichen Grundsatzvereinbarung mit Haute Capital Partners SA bekannt | Ad-hoc - EQS News",
-      "summary": "EEII AG: EEII AG gibt die Unterzeichnung einer unverbindlichen Grundsatzvereinbarung mit Haute Capital Partners SA bekannt | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNeEllYjJoWGN6Qmx6TjJYd2tOeTcwUlNjRjRJM2NWOWdOVkJvbDlWWS1QSGZXRnE4cnRfVG9YRC1GaU4ydW15QkZwQ2JrNkc3VFlMNzFVdnI4RXkwMVRWSVpvaE1SNjkwMDAtRk00OU9ZdVYzeXNfUzcyMFdUNWR1dklkTnlRSU5NT2Vma3NQUlh3MXlaX3FtSnhUbXZRRzZnSTB4NGl6MTFMNGF1ZE9uWExnRm9wT05sRUNRbm9Ma1NWVHJ1REktbXFLLWJBX0p4ZHNOVmE0V2VwekNWN281eG15dndjdmpXclpPQ0VNVDFBQlJZeWQtZk5lYThPUm42My1yX3FKWFBsZHc1clRiSVI1OS1yS25fLWtUUkNwZkJZeENyQmpncA?oc=5",
-      "published_at": "2026-11-26T17:03:00Z",
-      "tickers": [
-        "EEII"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "c29575c51f6157e7",
-      "source": "prnewswire_financial",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Alibaba Group Holding Limited (NYSE: BABA) -- Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-      "summary": "Lead Plaintiff Deadline: January 19, 2027. Investors who purchased (NYSE: BABA) securities between May 23, 2024 and November 11, 2026 may be eligible to recover losses. NEW YORK, Nov. 26, 2026 /PRNewswire/ -- Attorney Advertising -- This lawsuit seeks to recover damages against Defendants...",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-bronstein-gewirtz--grossman-llc-announces-class-action-against-alibaba-group-holding-limited-nyse-baba--investors-who-suffered-losses-are-encouraged-to-contact-the-firm-302949659.html",
-      "published_at": "2026-11-26T17:00:00Z",
-      "tickers": [
-        "BABA"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "430506d228093f55",
-      "source": "prnewswire_financial",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against Fervo Energy Company (NASDAQ: FRVO) -- Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-      "summary": "Lead Plaintiff Deadline: January 19, 2027. Investors who purchased Fervo Energy Company (NASDAQ: FRVO) Class A common stock pursuant to or traceable to the registration statement and prospectus for its May 2026 initial public offering may be eligible to recover losses. NEW YORK, Nov. 26,...",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-bronstein-gewirtz--grossman-llc-announces-class-action-against-fervo-energy-company-nasdaq-frvo--investors-who-suffered-losses-are-encouraged-to-contact-the-firm-302949731.html",
-      "published_at": "2026-11-26T17:00:00Z",
-      "tickers": [
-        "FRVO"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "1ed317599db8c338",
-      "source": "prnewswire_financial",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against FMC Corporation (NYSE: FMC) -- Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-      "summary": "Lead Plaintiff Deadline: January 19, 2027. Investors who purchased (NYSE: FMC) securities between February 4, 2026 and October 14, 2026 may be eligible to recover losses. NEW YORK, Nov. 26, 2026 /PRNewswire/ -- Attorney Advertising-- This lawsuit seeks to recover damages against...",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-bronstein-gewirtz--grossman-llc-announces-class-action-against-fmc-corporation-nyse-fmc--investors-who-suffered-losses-are-encouraged-to-contact-the-firm-302949752.html",
-      "published_at": "2026-11-26T17:00:00Z",
-      "tickers": [
-        "FMC"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "4a95d0f6deebba4c",
-      "source": "prnewswire_financial",
-      "title": "SHAREHOLDER ALERT: Bronstein Gewirtz & Grossman, LLC Announces Class Action Against MNTN, Inc. (NYSE: MNTN) -- Investors Who Suffered Losses Are Encouraged to Contact the Firm",
-      "summary": "Lead Plaintiff Deadline: January 19, 2027. Investors who purchased (NYSE: MNTN) securities between August 5, 2026 and November 4, 2026 may be eligible to recover losses. NEW YORK, Nov. 26, 2026 /PRNewswire/ -- Attorney Advertising-- This lawsuit seeks to recover damages against Defendants...",
-      "url": "https://www.prnewswire.com/news-releases/shareholder-alert-bronstein-gewirtz--grossman-llc-announces-class-action-against-mntn-inc-nyse-mntn--investors-who-suffered-losses-are-encouraged-to-contact-the-firm-302949745.html",
-      "published_at": "2026-11-26T17:00:00Z",
-      "tickers": [
-        "MNTN"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "3fadfa1ddcd0dfa4",
-      "source": "eqs_google",
-      "title": "Dell Technologies Aktie: Starkes Quartal, niedrigeres Kursziel \u2013 was BofA beim KI-Ausbau Sorgen macht - AktienCheck.de",
-      "summary": "Dell Technologies Aktie: Starkes Quartal, niedrigeres Kursziel \u2013 was BofA beim KI-Ausbau Sorgen macht &nbsp;&nbsp; AktienCheck.de",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3lDUnM1YWtRd0dmaXNYZHVtelV2QnF0N0F0NjBDaUl0R3daNUZ0M3lfSGFtNG5JMVRONTJidEtIb3NUQnV1SmhDT2h2aUlabXNHRy1yY3g5UGxaZWUxZW1QS284WHNNR1ROclZfRER5emxrQnJCc0ZTTGswRnZrTndBYnB3Vm5JY3JwaHpmaUZuRUE3bkg0eXhSNFdVSDRYQzBkNXBnaXZDNXNx?oc=5",
-      "published_at": "2026-11-26T16:26:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-27T18:06:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "a389fb0f2b7573e0",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Neuer Metalltarif vereinbart - Keine Streiks",
-      "summary": "In den Tarifverhandlungen der Metall- und Elektroindustrie haben IG Metall und Arbeitgeber eine Einigung erzielt. \u00dcber die Details wollten sie nach mehr als 24 Stunden Verhandlung in Mannheim informieren. Die IG Metall war mit einer Forderung nach 5 Prozent mehr Geld innerhalb von zw\u00f6lf Monaten in die Verhandlungen gegangen.",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-neuer-metalltarif-vereinbart-keine-162237047.html?.tsrc=rss",
-      "published_at": "2026-11-26T16:22:37Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "25667d1f03cf0c10",
-      "source": "cnbc_finance",
-      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-      "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-      "url": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-      "published_at": "2026-11-26T16:00:01Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
-    },
-    {
-      "id": "b3e23ed255cd0c4c",
-      "source": "prnewswire",
-      "title": "CDK4/6 Inhibitors Market Set for Continued Growth Through 2036, Driven by Expanding Clinical Pipelines and Increasing Adoption of Targeted Therapies | DelveInsight",
-      "summary": "DelveInsight's report assesses the CDK4/6 inhibitors market across the 7MM, with steady growth anticipated through 2036. The CDK4/6 inhibitors market growth is driven by the increasing prevalence of HR+/HER2\u2212 breast cancer, the established clinical benefits of CDK4/6 inhibitors in...",
-      "url": "https://www.prnewswire.com/news-releases/cdk46-inhibitors-market-set-for-continued-growth-through-2036-driven-by-expanding-clinical-pipelines-and-increasing-adoption-of-targeted-therapies--delveinsight-302951033.html",
-      "published_at": "2026-11-26T15:34:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "163d7fe5e7b5c80b",
-      "source": "prnewswire",
-      "title": "IoT Market worth $1,004.24 billion by 2032 - Report by MarketsandMarkets\u2122",
-      "summary": "DELRAY BEACH, Fla., Nov. 26, 2026 /PRNewswire/ -- According to MarketsandMarkets\u2122, the IoT Market is projected to grow from USD 606.29 billion in 2026 to USD 1,004.24 billion by 2032, at a compound annual growth rate (CAGR) of 8.8% during the same period. Browse 300 market data Tables and...",
-      "url": "https://www.prnewswire.com/news-releases/iot-market-worth-1-004-24-billion-by-2032--report-by-marketsandmarkets-302951183.html",
-      "published_at": "2026-11-26T15:31:00Z",
-      "tickers": [
-        "CAGR"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "9919f67171bde9ba",
-      "source": "marketwatch",
-      "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-      "summary": "Why did a futurist with Huang\u2019s prescient vision build a company where all roads lead to him?",
-      "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-      "published_at": "2026-11-26T15:30:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
-    },
-    {
-      "id": "4447d51f5c0318db",
-      "source": "prnewswire",
-      "title": "Pharmaceutical Membrane Filtration Market worth $21.65 billion by 2031 - Exclusive Report by MarketsandMarkets\u2122",
-      "summary": "DELRAY BEACH, Fla., Nov. 26, 2026 /PRNewswire/ -- According to MarketsandMarkets\u2122, the Pharmaceutical Membrane Filtration Market is projected to reach USD 21.65 billion by 2031 from USD 11.63 billion in 2026, at a CAGR of 13.2% during the forecast period. Browse 650 market data Tables and...",
-      "url": "https://www.prnewswire.com/news-releases/pharmaceutical-membrane-filtration-market-worth-21-65-billion-by-2031---exclusive-report-by-marketsandmarkets-302951164.html",
-      "published_at": "2026-11-26T15:16:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "983bbd895c8742ff",
-      "source": "prnewswire",
-      "title": "Families of Babies Sickened in ByHeart Botulism Outbreak Move to Sue Founders Ron Belldegrun and Mia Funt Personally",
-      "summary": "Proposed complaints allege the sibling co-founders skipped botulism testing, kept producing through years of FDA warnings, did not investigate a 2024 report of a baby hospitalized with suspected botulism, and told parents the formula was safe as babies fell ill. BAINBRIDGE ISLAND, Wash.,...",
-      "url": "https://www.prnewswire.com/news-releases/families-of-babies-sickened-in-byheart-botulism-outbreak-move-to-sue-founders-ron-belldegrun-and-mia-funt-personally-302951042.html",
-      "published_at": "2026-11-26T15:15:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "e5f170127c6d0aaa",
-      "source": "marketwatch",
-      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-      "summary": "\u201cHe explained that he wasn\u2019t trying to hide the payment, but his former wife lost her job in a medical billing company.\u201d",
-      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-      "published_at": "2026-11-26T15:13:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T03:41:27Z"
-    },
-    {
-      "id": "f60876ecbdd6cff5",
-      "source": "prnewswire",
-      "title": "Columbia University's Japanese Culture Center Rebuilds Website With Digital Silk to Open Three Decades of Lectures to the Public",
-      "summary": "The Donald Keene Center, a Columbia University institute, had Digital Silk rebuild its site as a mobile-friendly archive in English and Japanese. Key Takeaways The Center's history was its most persuasive material, and the old site kept most of it out of sight. Known mainly for...",
-      "url": "https://www.prnewswire.com/news-releases/columbia-universitys-japanese-culture-center-rebuilds-website-with-digital-silk-to-open-three-decades-of-lectures-to-the-public-302951221.html",
-      "published_at": "2026-11-26T15:09:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "382714b2a1cb3c2f",
-      "source": "yahoo_eu",
-      "title": "AKTIE IM FOKUS 2: \u00dcbernahmeinteresse treibt Imperial Brands auf Neunjahreshoch",
-      "summary": "(neu: Analystenkommentare von RBC und Bernstein, aktueller Kurs)",
-      "url": "https://de.finance.yahoo.com/nachrichten/aktie-fokus-2-%C3%BCbernahmeinteresse-treibt-150719151.html?.tsrc=rss",
-      "published_at": "2026-11-26T15:07:19Z",
-      "tickers": [
-        "AKTIE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:55Z",
-      "region": "EU"
-    },
-    {
-      "id": "5a44d9d22cd05b56",
-      "source": "prnewswire",
-      "title": "Black Friday Cruise Deals: Up to 40% off and Kids Sail Free With MSC Cruises",
-      "summary": "MIAMI, Nov. 26, 2026 /PRNewswire/ -- MSC Cruises is offering its biggest Black Friday sale yet, giving travelers the opportunity to save on their next vacation. It covers most sailings worldwide\u2014including from Miami, Port Canaveral, Galveston and Seattle\u2014like itineraries aboard flagship...",
-      "url": "https://www.prnewswire.com/news-releases/black-friday-cruise-deals-up-to-40-off-and-kids-sail-free-with-msc-cruises-302950539.html",
-      "published_at": "2026-11-26T15:06:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "13acc69469125e97",
-      "source": "prnewswire",
-      "title": "L'aile China World Summit de l'h\u00f4tel Shangri-La \u00e0 P\u00e9kin marque un nouveau chapitre pour la marque avec son projet de construction verticale jusqu'en 2026.",
-      "summary": "P\u00c9KIN, 26 novembre 2026 /PRNewswire/ -- Le 22 novembre, le China World Summit Wing, Beijing, A Shangri-La Hotel a annonc\u00e9 une refonte compl\u00e8te de sa marque et a d\u00e9voil\u00e9 son nouveau positionnement de marque, \u00ab Au-dessus du moment. Sois toi-m\u00eame \u00bb. Ce positionnement r\u00e9affirme la vision de...",
-      "url": "https://www.prnewswire.com/news-releases/laile-china-world-summit-de-lhotel-shangri-la-a-pekin-marque-un-nouveau-chapitre-pour-la-marque-avec-son-projet-de-construction-verticale-jusquen-2026-302951300.html",
-      "published_at": "2026-11-26T15:06:00Z",
-      "tickers": [
-        "L"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "4531f40a7f4b2feb",
-      "source": "prnewswire",
-      "title": "China World Summit Wing, Peking, ein Shangri-La Hotel, markiert ein neues Markenkapitel mit dem Vertical Run 2026",
-      "summary": "PEKING, 26. November 2026 /PRNewswire/ -- Am 22. November k\u00fcndigte das China World Summit Wing, Beijing, A Shangri-La Hotel eine umfassende Markenauffrischung an und pr\u00e4sentierte seine neue Markenpositionierung: \"Above the Moment. Sei du selbst.\" Die Positionierung bekr\u00e4ftigt die Vision...",
-      "url": "https://www.prnewswire.com/news-releases/china-world-summit-wing-peking-ein-shangri-la-hotel-markiert-ein-neues-markenkapitel-mit-dem-vertical-run-2026-302951301.html",
-      "published_at": "2026-11-26T15:06:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "9163ad96cd98599b",
-      "source": "prnewswire",
-      "title": "LSEG Finance plc announces increase in Maximum Acceptance Amount and results of its tender offer",
-      "summary": "LONDON, Nov. 26, 2026 /PRNewswire/ -- LSEG Finance plc (formerly LSEGA Financing plc) (the \"Offeror\") announces today the results of its previously announced tender offer (the \"Offer\") for its outstanding U.S.$1,250,000,000 2.500% Notes due 2031 (the \"Notes\"), of which U.S.$750,000,000...",
-      "url": "https://www.prnewswire.com/news-releases/lseg-finance-plc-announces-increase-in-maximum-acceptance-amount-and-results-of-its-tender-offer-302951299.html",
-      "published_at": "2026-11-26T15:05:00Z",
-      "tickers": [
-        "LSEG"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
-    },
-    {
-      "id": "2531d29c4fc73f98",
-      "source": "prnewswire_financial",
-      "title": "LSEG Finance plc announces increase in Maximum Acceptance Amount and results of its tender offer",
-      "summary": "LONDON, Nov. 26, 2026 /PRNewswire/ -- LSEG Finance plc (formerly LSEGA Financing plc) (the \"Offeror\") announces today the results of its previously announced tender offer (the \"Offer\") for its outstanding U.S.$1,250,000,000 2.500% Notes due 2031 (the \"Notes\"), of which U.S.$750,000,000...",
-      "url": "https://www.prnewswire.com/news-releases/lseg-finance-plc-announces-increase-in-maximum-acceptance-amount-and-results-of-its-tender-offer-302951299.html",
-      "published_at": "2026-11-26T15:05:00Z",
-      "tickers": [
-        "LSEG"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "2211a461d528bcd5",
-      "source": "prnewswire",
-      "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Xerox Holdings Corporation - XRX",
-      "summary": "NEW YORK, Nov. 26, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Xerox Holdings Corporation (\"Xerox\" or the \"Company\") (NASDAQ: XRX). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
-      "url": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-xerox-holdings-corporation---xrx-302949053.html",
-      "published_at": "2026-11-26T15:01:00Z",
-      "tickers": [
-        "XRX"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-26T15:45:04Z"
     }
   ]
 }
