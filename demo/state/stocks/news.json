@@ -1,11 +1,11 @@
 {
   "mode": "paper",
-  "as_of": "2026-11-29T20:59:40Z",
-  "as_of_et": "2026-11-29 15:59 ET",
+  "as_of": "2026-11-30T02:40:03Z",
+  "as_of_et": "2026-11-29 21:40 ET",
   "rolling_hours": 72,
-  "n_items": 312,
-  "n_actionable": 20,
-  "n_with_ticker": 99,
+  "n_items": 319,
+  "n_actionable": 19,
+  "n_with_ticker": 106,
   "sources": [
     "prnewswire",
     "prnewswire_financial",
@@ -18,6 +18,300 @@
   "errors": [],
   "note": "Paper news feed. Keyword tagging is heuristic. Shorts have no borrow model. RSS/EDGAR can lag minutes\u2013hours.",
   "items": [
+    {
+      "id": "4cd231181ac60ffb",
+      "source": "prnewswire",
+      "title": "DCK Celebrates 2026 W2RC FIM World Cup Champion - CFMOTO Thunder Racing Team Rider Antanas Kanopkinas",
+      "summary": "SHANGHAI, Nov. 30, 2026 /PRNewswire/ -- Lithuanian rider Antanas Kanopkinas of CFMOTO Thunder Racing Team has won the 2026 FIM Rally-Raid World Cup for Quad Pilots, part of the FIM World Rally-Raid Championship (W2RC). Kanopkinas finished first in the Quad class at the season-ending Abu...",
+      "url": "https://www.prnewswire.com/news-releases/dck-celebrates-2026-w2rc-fim-world-cup-champion---cfmoto-thunder-racing-team-rider-antanas-kanopkinas-302952219.html",
+      "published_at": "2026-11-30T02:38:00Z",
+      "tickers": [
+        "DCK"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "45a9bdacdf2e1004",
+      "source": "prnewswire",
+      "title": "BENEFICIATION PLANT MECHANICAL COMPLETION ACHIEVED; FIRST CONCENTRATE PRODUCTION WEEK COMMENCING 7 DECEMBER 2026",
+      "summary": "PERTH, Australia, Nov. 29, 2026 /PRNewswire/ -- Lindian Resources Limited (\"Lindian\" or the \"Company\") (ASX: LIN) has scheduled first Monazite Concentrate production from the Beneficiation Plant at the Kangankunde Rare Earths Project (\"Kangankunde\" or the \"Project\") for the week...",
+      "url": "https://www.prnewswire.com/news-releases/beneficiation-plant-mechanical-completion-achieved-first-concentrate-production-week-commencing-7-december-2026-302952203.html",
+      "published_at": "2026-11-30T02:09:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "6e358637e8f94e73",
+      "source": "prnewswire",
+      "title": "QUECLINK LANCE UN MDVR D'ENTR\u00c9E DE GAMME POUR RENDRE LA T\u00c9L\u00c9MATIQUE VID\u00c9O MULTICAM\u00c9RA ACCESSIBLE \u00c0 TOUTE EXPLOITATION DE FLOTTE",
+      "summary": "SHANGHAI, 30 novembre 2026 /PRNewswire/ -- Queclink Wireless Solutions, fournisseur mondial d'appareils et de mat\u00e9riels IoT, a \u00e9largi sa gamme de t\u00e9l\u00e9matique vid\u00e9o avec le lancement d'un enregistreur vid\u00e9o num\u00e9rique mobile (MDVR) d'entr\u00e9e de gamme. Le DV3000 est con\u00e7u pour les flottes...",
+      "url": "https://www.prnewswire.com/news-releases/queclink-lance-un-mdvr-dentree-de-gamme-pour-rendre-la-telematique-video-multicamera-accessible-a-toute-exploitation-de-flotte-302951693.html",
+      "published_at": "2026-11-30T02:00:00Z",
+      "tickers": [
+        "MDVR"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "7bffdf26050e5b5a",
+      "source": "prnewswire",
+      "title": "Queclink lanza un MDVR de gama b\u00e1sica",
+      "summary": "-Queclink lanza un MDVR de gama b\u00e1sica para hacer que la telem\u00e1tica de v\u00eddeo con m\u00faltiples c\u00e1maras sea accesible para cualquier operaci\u00f3n de flota SHANGHAI, 30 de noviembre de 2026 /PRNewswire/ -- Queclink Wireless Solutions, proveedor global de dispositivos y hardware para el IoT, ha...",
+      "url": "https://www.prnewswire.com/news-releases/queclink-lanza-un-mdvr-de-gama-basica-302951679.html",
+      "published_at": "2026-11-30T02:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "14f70b8563d932bc",
+      "source": "prnewswire",
+      "title": "R E P E A T -- AMAZON TEAMSTERS RALLY ON CYBER MONDAY TO DEMAND PASSAGE OF CHICAGO DELIVERY PROTECTION ACT",
+      "summary": "Logistics Reform Ordinance Gains Momentum at City Council CHICAGO, Nov. 29, 2026 /PRNewswire/ -- Hundreds of Amazon Teamsters in Chicago will be joined by elected officials and their coalition allies for a rally on Cyber Monday, November 30. The workers will be calling on the Chicago City...",
+      "url": "https://www.prnewswire.com/news-releases/r-e-p-e-a-t----amazon-teamsters-rally-on-cyber-monday-to-demand-passage-of-chicago-delivery-protection-act-302952146.html",
+      "published_at": "2026-11-30T02:00:00Z",
+      "tickers": [
+        "R"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "b0b2164ab474f865",
+      "source": "prnewswire",
+      "title": "QUECLINK LAUNCHES ENTRY-LEVEL MDVR TO MAKE MULTI-CAMERA VIDEO TELEMATICS ACCESSIBLE TO ANY FLEET OPERATION",
+      "summary": "SHANGHAI, Nov. 30, 2026 /PRNewswire/ -- Queclink Wireless Solutions, a global provider of IoT devices and hardware, has expanded its video telematics range with the launch of an entry-level mobile digital video recorder (MDVR). The DV3000 is designed for commercial fleets ready to move...",
+      "url": "https://www.prnewswire.com/news-releases/queclink-launches-entry-level-mdvr-to-make-multi-camera-video-telematics-accessible-to-any-fleet-operation-302951576.html",
+      "published_at": "2026-11-30T02:00:00Z",
+      "tickers": [
+        "MDVR"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "f47824e8ca286062",
+      "source": "prnewswire",
+      "title": "QUECLINK BRINGT EIN MDVR-EINSTIEGSMODELL AUF DEN MARKT, UM MULTIKAMERA-VIDEO-TELEMATIK F\u00dcR JEDEN FLOTTENBETRIEB ZUG\u00c4NGLICH ZU MACHEN",
+      "summary": "SHANGHAI, 30. November 2026 /PRNewswire/ -- Queclink Wireless Solutions, ein weltweit t\u00e4tiger Anbieter von IoT-Ger\u00e4ten und -Hardware, hat sein Angebot im Bereich Videotelematik durch die Einf\u00fchrung eines mobilen digitalen Videorekorders (MDVR) der Einstiegsklasse erweitert. Der DV3000...",
+      "url": "https://www.prnewswire.com/news-releases/queclink-bringt-ein-mdvr-einstiegsmodell-auf-den-markt-um-multikamera-video-telematik-fur-jeden-flottenbetrieb-zuganglich-zu-machen-302951950.html",
+      "published_at": "2026-11-30T02:00:00Z",
+      "tickers": [
+        "MDVR"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "f41f987a5b57fe9f",
+      "source": "prnewswire",
+      "title": "SDLG pr\u00e4sentiert Radlader der K Series und ein unbemanntes intelligentes Modell auf der bauma CHINA 2026",
+      "summary": "SHANGHAI, 30. November 2026 /PRNewswire/ -- SDLG pr\u00e4sentiert sechs seiner Flaggschiff-Radladermodelle auf der bauma CHINA 2026. Die Produktpalette umfasst drei neue Modelle der K-Serie mit Diesel-, batterieelektrischem und Hybridantrieb sowie einen fahrerlosen intelligenten Radlader und...",
+      "url": "https://www.prnewswire.com/news-releases/sdlg-prasentiert-radlader-der-k-series-und-ein-unbemanntes-intelligentes-modell-auf-der-bauma-china-2026-302952185.html",
+      "published_at": "2026-11-30T01:24:00Z",
+      "tickers": [
+        "SDLG"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "508b2f492ae87b7d",
+      "source": "prnewswire",
+      "title": "SDLG pr\u00e9sente ses chargeuses sur pneus de la K Series et expose un mod\u00e8le intelligent sans pilote au salon bauma CHINA 2026",
+      "summary": "SHANGHAI, 30 novembre 2026 /PRNewswire/ -- SDLG pr\u00e9sente six de ses mod\u00e8les phares de chargeuses sur pneus au salon bauma CHINA 2026. La gamme comprend trois nouveaux mod\u00e8les de la s\u00e9rie K avec des motorisations diesel, \u00e9lectriques \u00e0 batterie et hybrides, ainsi qu'une chargeuse sur pneus...",
+      "url": "https://www.prnewswire.com/news-releases/sdlg-presente-ses-chargeuses-sur-pneus-de-la-k-series-et-expose-un-modele-intelligent-sans-pilote-au-salon-bauma-china-2026-302952183.html",
+      "published_at": "2026-11-30T01:21:00Z",
+      "tickers": [
+        "SDLG"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "87d72258bcc17692",
+      "source": "prnewswire",
+      "title": "Paulex Bio Announces First Participants Dosed in Phase 1/2a Clinical Trial of Dual-Action Beta Cell Regeneration Candidate PAL-119",
+      "summary": "Paulex Bio is developing PAL-119 as an oral small molecule therapy designed to regenerate insulin-producing beta cells and restore their function in patients with Type 1 and Type 2 diabetes. Paulex Bio believes PAL-119 is the only DYRK1A inhibitor/PKA agonist dual-action experimental...",
+      "url": "https://www.prnewswire.com/news-releases/paulex-bio-announces-first-participants-dosed-in-phase-12a-clinical-trial-of-dual-action-beta-cell-regeneration-candidate-pal-119-302952180.html",
+      "published_at": "2026-11-30T01:06:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "54467e545ced7d01",
+      "source": "prnewswire",
+      "title": "From Singapore to the World: Circles Accelerates Its Global AI-Native Telecom Technology Strategy",
+      "summary": "StarHub's selection of Circles X marks a significant milestone in Circles' evolution from Singapore digital telco pioneer to global enterprise technology company SINGAPORE, Nov. 29, 2026 /PRNewswire/ -- Circles, a global telecom technology company, last week outlined the next chapter of...",
+      "url": "https://www.prnewswire.com/news-releases/from-singapore-to-the-world-circles-accelerates-its-global-ai-native-telecom-technology-strategy-302952082.html",
+      "published_at": "2026-11-30T01:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "0f9a2084b42d89c6",
+      "source": "prnewswire",
+      "title": "SDLG Debuts K Series Wheel Loaders and Showcases Unmanned Intelligent Model at bauma CHINA 2026",
+      "summary": "SHANGHAI, Nov. 30, 2026 /PRNewswire/ -- SDLG is showcasing six of its flagship wheel loader models at bauma CHINA 2026. The lineup includes three new K Series models with diesel, battery-electric and hybrid powertrains, along with an unmanned intelligent wheel loader, highlighting the...",
+      "url": "https://www.prnewswire.com/news-releases/sdlg-debuts-k-series-wheel-loaders-and-showcases-unmanned-intelligent-model-at-bauma-china-2026-302952176.html",
+      "published_at": "2026-11-30T00:46:00Z",
+      "tickers": [
+        "SDLG"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "5672b7f702844d6c",
+      "source": "prnewswire",
+      "title": "SDLG Debuts K Series Wheel Loaders and Showcases Unmanned Intelligent Model at bauma CHINA 2026",
+      "summary": "SHANGHAI, Nov. 29, 2026 /PRNewswire/ -- SDLG is showcasing six of its flagship wheel loader models at bauma CHINA 2026. The lineup includes three new K Series models with diesel, battery-electric and hybrid powertrains, along with an unmanned intelligent wheel loader, highlighting the...",
+      "url": "https://www.prnewswire.com/news-releases/sdlg-debuts-k-series-wheel-loaders-and-showcases-unmanned-intelligent-model-at-bauma-china-2026-302952174.html",
+      "published_at": "2026-11-30T00:31:00Z",
+      "tickers": [
+        "SDLG"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "3bc6a92f966c9316",
+      "source": "prnewswire",
+      "title": "FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II, Plans to Hold a Robot Delivery and Strategic Partnership Ceremony with a California Public School District",
+      "summary": "FF OmniMind\u2122, FFR's proprietary Physical AI Brain, ranked No. 1 overall in RoboColiseum Season II, outperforming 16 frontier models and systems, including GPT-6.2 Astra, Claude Fable 5.2, and \u03c00.5. The benchmark covered four tracks, 50 tasks, and 950 scenarios. In hand dexterity, FF...",
+      "url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-announces-ff-omnimind-ranks-no-1-overall-in-robocoliseum-season-ii-plans-to-hold-a-robot-delivery-and-strategic-partnership-ceremony-with-a-california-public-school-district-302952166.html",
+      "published_at": "2026-11-30T00:30:00Z",
+      "tickers": [
+        "FFR",
+        "FF"
+      ],
+      "event_type": "mna_deal",
+      "direction": "bullish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "71733ef5fd2435b8",
+      "source": "prnewswire",
+      "title": "Caylent Achieves AWS Forward Deployed Engineering Competency",
+      "summary": "LAS VEGAS, Nov. 29, 2026 /PRNewswire/ -- Caylent, an AI-First Amazon Web Services (AWS) Premier Tier Services Partner, Anthropic Preferred Services Partner, and AWS Managed Services Provider, announced today that it has achieved the AWS Forward Deployed Engineering (FDE) Competency. This...",
+      "url": "https://www.prnewswire.com/news-releases/caylent-achieves-aws-forward-deployed-engineering-competency-302952136.html",
+      "published_at": "2026-11-30T00:00:00Z",
+      "tickers": [
+        "AWS",
+        "FDE"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "6208df6dcb3a7cde",
+      "source": "prnewswire",
+      "title": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
+      "summary": "The inaugural note was issued on Ethereum via Obligate, a Swiss platform for regulated digital securities, and settled in Tether (USDT). Investment-grade insurers in the London insurance market back the capital protection. SINGAPORE, Nov. 29, 2026 /PRNewswire/ -- TradeFlow Capital...",
+      "url": "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html",
+      "published_at": "2026-11-30T00:00:00Z",
+      "tickers": [
+        "USDT"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "a49d6123bc3d99ad",
+      "source": "prnewswire_financial",
+      "title": "TradeFlow Capital launches 100% capital-protected US$100m programme with US$10m debut",
+      "summary": "The inaugural note was issued on Ethereum via Obligate, a Swiss platform for regulated digital securities, and settled in Tether (USDT). Investment-grade insurers in the London insurance market back the capital protection. SINGAPORE, Nov. 29, 2026 /PRNewswire/ -- TradeFlow Capital...",
+      "url": "https://www.prnewswire.com/news-releases/tradeflow-capital-launches-100-capital-protected-us100m-programme-with-us10m-debut-302951803.html",
+      "published_at": "2026-11-30T00:00:00Z",
+      "tickers": [
+        "USDT"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "5d25e891dad0aa08",
+      "source": "prnewswire",
+      "title": "Qure.ai Unveils Next-Generation Care Coordination Platform and New AI Reporting Capability at RSNA 2026",
+      "summary": "The new qTrack, an agentic AI platform, lets hospitals build and run their own care workflows. With 40 FDA-cleared findings, deployments across 250+ US hospitals and the acquisition of Dedomena's medical imaging data and associated strategic assets, Qure.ai expands its AI platform beyond...",
+      "url": "https://www.prnewswire.com/news-releases/qureai-unveils-next-generation-care-coordination-platform-and-new-ai-reporting-capability-at-rsna-2026-302952143.html",
+      "published_at": "2026-11-29T22:15:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
+    {
+      "id": "c4fed41d42bc4103",
+      "source": "prnewswire",
+      "title": "From Imaging to Insight, Pridictiv Leads the Evolution from Traditional Imaging and Diagnostic Testing to Predictive, Precision-based Healthcare",
+      "summary": "BOSTON, November 29, 2026 /PRNewswire/ -- In today's healthcare environment, an enormous volume of data is captured every day from medical imaging, pathology, molecular diagnostics, and many other sources. On its own, this data is valuable but incomplete. The many initiatives to connect...",
+      "url": "https://www.prnewswire.com/news-releases/from-imaging-to-insight-pridictiv-leads-the-evolution-from-traditional-imaging-and-diagnostic-testing-to-predictive-precision-based-healthcare-302952139.html",
+      "published_at": "2026-11-29T22:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:00Z"
+    },
     {
       "id": "336208e0f0b99ff9",
       "source": "prnewswire",
@@ -32,7 +326,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "3d00221672eba3c9",
@@ -48,7 +342,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "a7391f9a54e81a14",
@@ -157,6 +451,22 @@
       "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
+      "id": "ea0f1d1d92da5373",
+      "source": "marketwatch",
+      "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+      "summary": "\u201cRetirement is a financial status, not an age.\u201d",
+      "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+      "published_at": "2026-11-29T15:45:00Z",
+      "tickers": [
+        "A"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:02Z"
+    },
+    {
       "id": "0848589e86a3efd7",
       "source": "prnewswire",
       "title": "Laser Optics Market to Reach US$ 21.7 Bn by 2031, Growing at 12% CAGR: Latest Report by Wissen Research",
@@ -183,6 +493,20 @@
       "news_side": null,
       "actionable": false,
       "scanned_at": "2026-11-29T20:59:36Z"
+    },
+    {
+      "id": "e5f170127c6d0aaa",
+      "source": "marketwatch",
+      "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+      "summary": "\u201cHe explained that he wasn\u2019t trying to hide the payment, but his former wife lost her job in a medical billing company.\u201d",
+      "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+      "published_at": "2026-11-29T15:15:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "6eb57ab3278ed608",
@@ -254,7 +578,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "79204c1bde1ee8cb",
@@ -298,7 +622,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:37Z"
+      "scanned_at": "2026-11-30T02:40:01Z"
     },
     {
       "id": "86f43a7654b59ed7",
@@ -360,7 +684,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "d07d1cd43061531d",
@@ -374,7 +698,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "86b296a559811e65",
@@ -446,7 +770,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "76a1fc64122d48c7",
@@ -474,7 +798,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "938bbc67392649d9",
@@ -652,7 +976,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "04b11cefdc663313",
@@ -812,7 +1136,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "a21eabf2b040f027",
@@ -854,7 +1178,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "a3cebc864502e102",
@@ -926,7 +1250,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "751af9122b0faa69",
@@ -968,7 +1292,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "ad93a2bf7c1e000b",
@@ -1080,7 +1404,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "8bbc976953d13012",
@@ -1108,7 +1432,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "7fe1be8ee918a39d",
@@ -1136,7 +1460,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "7319271fde7c5098",
@@ -1328,7 +1652,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "e4cba312b8a26b3a",
@@ -1344,7 +1668,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "c057861897ccb68d",
@@ -1400,7 +1724,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "3cbe200ec8883f4a",
@@ -1460,7 +1784,7 @@
       "direction": "bullish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "9482b7750fa3d2b2",
@@ -1475,7 +1799,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "299689776626e6d3",
@@ -1490,7 +1814,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "382d13cb421d6917",
@@ -1519,7 +1843,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "a968c596d7ed39be",
@@ -1534,7 +1858,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "1dc954dc81efe955",
@@ -1563,7 +1887,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "fa10006f406ccf38",
@@ -1578,7 +1902,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "93a98276bb4b1ace",
@@ -1593,7 +1917,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "6d11d52d612773c0",
@@ -1608,7 +1932,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "ec41599a38a2aa63",
@@ -1623,7 +1947,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "151a666fc9ad84b4",
@@ -1638,7 +1962,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "8b2ea6bcb163811f",
@@ -1653,7 +1977,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "6f59d1d06bbe186f",
@@ -1668,7 +1992,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "c9e8bb987889f218",
@@ -1683,7 +2007,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "01a46f7902f9f01f",
@@ -1698,7 +2022,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "f2f4f2a42fa3a2b4",
@@ -1745,7 +2069,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "a43fb35c31710ff3",
@@ -1760,7 +2084,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "4c9450445b69dbe2",
@@ -1775,7 +2099,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "cb7fd17ac9e649a4",
@@ -1790,7 +2114,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "b3a2c3847c13783c",
@@ -1819,7 +2143,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "d587c36637b21f34",
@@ -1834,7 +2158,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "c04eb7444edec9e6",
@@ -1849,7 +2173,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "29df51362b63576f",
@@ -1864,7 +2188,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "4d1b26f76a600552",
@@ -1879,7 +2203,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "15d5850892933c51",
@@ -1894,7 +2218,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "c27ef2d4fc30f91a",
@@ -1909,7 +2233,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "dcf58e46f5046442",
@@ -1924,7 +2248,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "2a21c703519db33b",
@@ -1939,7 +2263,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "b3fe0faf91b39fd2",
@@ -1954,7 +2278,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "f5e429f6fa82b9cb",
@@ -1969,7 +2293,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "b940da5a3bd66c04",
@@ -1984,7 +2308,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "703cb4cd66ca11b4",
@@ -1999,7 +2323,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "2cc30ed783a625c2",
@@ -2031,7 +2355,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "95173eaef9e57c63",
@@ -2046,7 +2370,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "5561b9a2fb17d674",
@@ -2061,7 +2385,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "0e0323e13757ea8c",
@@ -2076,7 +2400,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "702e61ea3cedb1fc",
@@ -2091,7 +2415,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "3d9c20747ed9bb76",
@@ -2106,7 +2430,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "979e001e329157ef",
@@ -2121,7 +2445,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "257eef53a5f75c6f",
@@ -2136,7 +2460,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "435d609f6daea616",
@@ -2151,7 +2475,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "93f006037f430329",
@@ -2166,7 +2490,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:39:59Z"
     },
     {
       "id": "5c4dc798c5c05204",
@@ -2182,7 +2506,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "aaca0af0684b431a",
@@ -2420,7 +2744,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "9ce0b5b86d37627c",
@@ -2948,7 +3272,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "4a5c4f7f3d3cf609",
@@ -3142,7 +3466,7 @@
       "direction": "bearish",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "54263f57f9563797",
@@ -3389,7 +3713,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "9a3857be51170fb1",
@@ -3483,7 +3807,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
+      "scanned_at": "2026-11-30T02:40:02Z"
     },
     {
       "id": "901d2a96ca80fb8b",
@@ -3599,7 +3923,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "24203faaece64ac4",
@@ -3615,7 +3939,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:36Z"
+      "scanned_at": "2026-11-30T02:40:00Z"
     },
     {
       "id": "d508aaee876843c9",
@@ -3706,7 +4030,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:38Z"
+      "scanned_at": "2026-11-30T02:40:01Z"
     },
     {
       "id": "eabbe44f8b4f674b",
@@ -3720,7 +4044,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:38Z"
+      "scanned_at": "2026-11-30T02:40:01Z"
     },
     {
       "id": "6be58b998dc75a5c",
@@ -3911,7 +4235,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-29T20:59:37Z"
+      "scanned_at": "2026-11-30T02:40:01Z"
     },
     {
       "id": "6075d7308f937c0f",
@@ -4574,220 +4898,6 @@
       "news_side": null,
       "actionable": false,
       "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "ed21efe4418e1a5f",
-      "source": "marketwatch",
-      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
-      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-      "published_at": "2026-11-27T01:15:00Z",
-      "tickers": [
-        "I"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T20:59:39Z"
-    },
-    {
-      "id": "bb43f8e9e965f41f",
-      "source": "prnewswire",
-      "title": "Singapore and China Judiciaries Mark a Milestone in Bilateral Relations",
-      "summary": "SINGAPORE, Nov. 26, 2026 /PRNewswire/ -- The Honourable the Chief Justice Sundaresh Menon of the Supreme Court of Singapore and Chief Justice of the People's Republic of China Zhang Jun met virtually on 15 October 2026, reaffirming the longstanding friendship and cooperation between the...",
-      "url": "https://www.prnewswire.com/news-releases/singapore-and-china-judiciaries-mark-a-milestone-in-bilateral-relations-302951403.html",
-      "published_at": "2026-11-27T00:00:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "70d126c6672e1360",
-      "source": "prnewswire",
-      "title": "DoGo Power predstavuje na ve\u013etrhu GENERA 2026 v Madride inteligentn\u00e9 sie\u0165otvorn\u00e9 syst\u00e9my skladovania energie",
-      "summary": "MADRID, 26. novembra 2026 /PRNewswire/ -- Spolo\u010dnos\u0165 DoGo Power predstavila na ve\u013etrhu GENERA 2026 v Madride v \u0160panielsku svoje inteligentn\u00e9 sie\u0165otvorn\u00e9 syst\u00e9my na skladovanie energie (ESS) a rie\u0161enia pre komer\u010dn\u00e9 a priemyseln\u00e9 (C&amp;I) ako aj \u00fa\u017eitkov\u00e9 aplik\u00e1cie a usporiadala workshop s...",
-      "url": "https://www.prnewswire.com/news-releases/dogo-power-predstavuje-na-vetrhu-genera-2026-v-madride-inteligentne-sieotvorne-systemy-skladovania-energie-302951396.html",
-      "published_at": "2026-11-26T23:35:00Z",
-      "tickers": [
-        "ESS"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "8a46060885e769c9",
-      "source": "prnewswire",
-      "title": "Global Lithium-Ion Battery Market Set for Strong Growth, Reaching USD 368.3 Billion by 2031: Wissen Research",
-      "summary": "SHERIDAN, Wyo., Nov. 26, 2026 /PRNewswire/ -- The global lithium-ion battery market is valued at USD 209 billion in 2026 and is projected to reach USD 368.3 billion by 2031, an increase of roughly 76% over the forecast period (2026\u20132031), according to a new study by Wissen Research. Three...",
-      "url": "https://www.prnewswire.com/news-releases/global-lithium-ion-battery-market-set-for-strong-growth-reaching-usd-368-3-billion-by-2031-wissen-research-302951394.html",
-      "published_at": "2026-11-26T23:29:00Z",
-      "tickers": [],
-      "event_type": "guidance_raise",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "77282b5441bf8745",
-      "source": "prnewswire",
-      "title": "WeFetch AI Corp. Hits 30M in Monthly AI Agent Traffic",
-      "summary": "gtinfetch.ai: 12 artificial intelligence (AI) agent calls a second, 700 a minute and one million a day, on 84.8 million barcodes. VANCOUVER, BC and LONDON, Nov. 26, 2026 /PRNewswire/ -- WeFetch AI Corp. today reported 30 million in AI agent traffic over the prior 30 days across its...",
-      "url": "https://www.prnewswire.com/news-releases/wefetch-ai-corp-hits-30m-in-monthly-ai-agent-traffic-302951388.html",
-      "published_at": "2026-11-26T23:09:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "896570777a3bcb09",
-      "source": "prnewswire",
-      "title": "Gene Solutions' SPOT-MAS 10 Receives Class C IVD Registration from Singapore's HSA for Blood-Based Multi-Cancer Screening",
-      "summary": "SINGAPORE, Nov. 26, 2026 /PRNewswire/ -- Gene Solutions today announced that Singapore's Health Sciences Authority (HSA) has approved the registration application of SPOT-MAS 10 as a Class C in vitro diagnostic (IVD) medical device. Based on the Singapore Medical Device Register records...",
-      "url": "https://www.prnewswire.com/news-releases/gene-solutions-spot-mas-10-receives-class-c-ivd-registration-from-singapores-hsa-for-blood-based-multi-cancer-screening-302951232.html",
-      "published_at": "2026-11-26T23:00:00Z",
-      "tickers": [
-        "HSA",
-        "IVD"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "b13993a7e9d7a6fe",
-      "source": "prnewswire",
-      "title": "Concierto AI est d\u00e9sormais en ligne : l'IA souveraine pour chaque employ\u00e9, au sein m\u00eame du cloud ou du centre de donn\u00e9es de l'entreprise",
-      "summary": "Trianz \u00e9tend Concierto, sa plateforme \u00e9prouv\u00e9e de transformation d'entreprise, \u00e0 l'IA souveraine, offrant une IA plus performante, plus s\u00fbre, plus durable et plus abordable, d\u00e9ploy\u00e9e au sein du r\u00e9seau du client, avec une utilisation illimit\u00e9e et sans tarification par jetons. LONDRES, 26...",
-      "url": "https://www.prnewswire.com/news-releases/concierto-ai-est-desormais-en-ligne--lia-souveraine-pour-chaque-employe-au-sein-meme-du-cloud-ou-du-centre-de-donnees-de-lentreprise-302951385.html",
-      "published_at": "2026-11-26T22:55:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "f0959fc3abedfd7a",
-      "source": "prnewswire",
-      "title": "L'intelligence verte pour un avenir solide : la plus grande exposition de XCMG lors du salon bauma 2026 red\u00e9finit la construction intelligente",
-      "summary": "SHANGHAI, 26 novembre 2026 /PRNewswire/ -- XCMG (SHE : 000425) a inaugur\u00e9 sa plus grande exposition \u00e0 ce jour \u00e0 l'occasion du salon bauma CHINA 2026 le 24 novembre, pr\u00e9sentant des avanc\u00e9es dans le domaine des machines de construction intelligentes, \u00e9cologiques et haut de gamme. Sous le...",
-      "url": "https://www.prnewswire.com/news-releases/lintelligence-verte-pour-un-avenir-solide--la-plus-grande-exposition-de-xcmg-lors-du-salon-bauma-2026-redefinit-la-construction-intelligente-302951383.html",
-      "published_at": "2026-11-26T22:34:00Z",
-      "tickers": [
-        "L"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "044d8deeb46d8861",
-      "source": "yahoo_eu",
-      "title": "SAP: Haben \u00abverd\u00e4chtige Aktivit\u00e4ten identifiziert\u00bb",
-      "summary": "SAP hat verd\u00e4chtige Aktivit\u00e4ten festgestellt und nach eigenen Angaben rasch reagiert. Was \u00fcber den Vorfall bekannt ist \u2013 und welche Fragen offenbleiben.",
-      "url": "https://de.finance.yahoo.com/nachrichten/sap-haben-verd%C3%A4chtige-aktivit%C3%A4ten-identifiziert-205821764.html?.tsrc=rss",
-      "published_at": "2026-11-26T22:02:15Z",
-      "tickers": [
-        "SAP"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "71d97504b6a80077",
-      "source": "marketwatch",
-      "title": "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-      "summary": "\u201cOur financial and healthcare situation has become increasingly concerning.\u201d",
-      "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-      "published_at": "2026-11-26T22:00:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
-    },
-    {
-      "id": "2007b5d08b5d816d",
-      "source": "marketwatch",
-      "title": "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-      "summary": "\u201cWe have a house worth $450,000. Our combined annual income is $125,000.\u201d",
-      "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-      "published_at": "2026-11-26T21:45:00Z",
-      "tickers": [
-        "I"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-29T12:43:21Z"
-    },
-    {
-      "id": "2a0520092c80ec35",
-      "source": "prnewswire",
-      "title": "Disrupting Hospitality: Shane Green Says Hotels Must Look Beyond Efficiency",
-      "summary": "On Disruption Interruption, Shane Green, President and Founder of SGEi, explains why efficiency alone does not create a memorable guest experience and why hospitality still depends on human connection. TAMPA BAY, Fla., Nov. 26, 2026 /PRNewswire/ -- As hotels introduce artificial...",
-      "url": "https://www.prnewswire.com/news-releases/disrupting-hospitality-shane-green-says-hotels-must-look-beyond-efficiency-302951353.html",
-      "published_at": "2026-11-26T21:22:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "0a8bea5af7108271",
-      "source": "prnewswire",
-      "title": "Xiaomi Internet lance la marque commerciale mondiale UMIADS : Make Global Growth Truly Visible (Rendre la croissance mondiale v\u00e9ritablement visible)",
-      "summary": "CHANGSHA, Chine, 26 novembre 2026 /PRNewswire/ -- Lors de la conf\u00e9rence des partenaires commerciaux Internet de Xiaomi 2026 qui s'est tenue \u00e0 Changsha le 25 novembre, Liu Chan, directrice g\u00e9n\u00e9rale du d\u00e9partement des activit\u00e9s Internet chez Xiaomi, a d\u00e9voil\u00e9 UMIADS en tant que nouvelle...",
-      "url": "https://www.prnewswire.com/news-releases/xiaomi-internet-lance-la-marque-commerciale-mondiale-umiads--make-global-growth-truly-visible-rendre-la-croissance-mondiale-veritablement-visible-302951378.html",
-      "published_at": "2026-11-26T21:08:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
-    },
-    {
-      "id": "e24108c753824094",
-      "source": "prnewswire",
-      "title": "DoGo Power \u0434\u0435\u043c\u043e\u043d\u0441\u0442\u0440\u0438\u0440\u0443\u0435\u0442 Smart Grid-Forming ESS \u043d\u0430 \u0432\u044b\u0441\u0442\u0430\u0432\u043a\u0435 GENERA 2026 Madrid",
-      "summary": "\u041c\u0410\u0414\u0420\u0418\u0414, 26 \u043d\u043e\u044f\u0431\u0440\u044f 2026 \u0433. /PRNewswire/ -- \u041a\u043e\u043c\u043f\u0430\u043d\u0438\u044f DoGo Power \u043f\u0440\u043e\u0434\u0435\u043c\u043e\u043d\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u043b\u0430 \u0441\u0432\u043e\u0438 \u0438\u043d\u0442\u0435\u043b\u043b\u0435\u043a\u0442\u0443\u0430\u043b\u044c\u043d\u044b\u0435 \u0441\u0438\u0441\u0442\u0435\u043c\u044b \u043d\u0430\u043a\u043e\u043f\u043b\u0435\u043d\u0438\u044f \u044d\u043d\u0435\u0440\u0433\u0438\u0438 (ESS) \u0438 \u0440\u0435\u0448\u0435\u043d\u0438\u044f \u0434\u043b\u044f \u043a\u043e\u043c\u043c\u0435\u0440\u0447\u0435\u0441\u043a\u0438\u0445 \u0438 \u043f\u0440\u043e\u043c\u044b\u0448\u043b\u0435\u043d\u043d\u044b\u0445 \u0438 \u043a\u043e\u043c\u043c\u0443\u043d\u0430\u043b\u044c\u043d\u044b\u0445 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0439 \u043d\u0430 GENERA 2026 \u0432 \u041c\u0430\u0434\u0440\u0438\u0434\u0435, \u0418\u0441\u043f\u0430\u043d\u0438\u044f, \u0438 \u043f\u0440\u043e\u0432\u0435\u043b\u0430 \u0441\u0435\u043c\u0438\u043d\u0430\u0440 \u043d\u0430 \u0442\u0435\u043c\u0443...",
-      "url": "https://www.prnewswire.com/news-releases/dogo-power--smart-grid-forming-ess---genera-2026-madrid-302951376.html",
-      "published_at": "2026-11-26T21:03:00Z",
-      "tickers": [
-        "ESS"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T00:06:28Z"
     }
   ]
 }

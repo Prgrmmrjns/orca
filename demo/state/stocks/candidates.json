@@ -10,8 +10,8 @@
   },
   "calendar_error": "2026-11-26: earnings calendar failed for 2026-11-26 \u2014 all sources exhausted: nasdaq: empty rows; yahoo: yahoo calendar failed for 2026-11-26; edgar_8k_2.02: No module named 'feedparser'",
   "n_calendar": 11,
-  "n_candidates": 18,
-  "n_tagged": 7,
+  "n_candidates": 20,
+  "n_tagged": 9,
   "errors": [],
   "rules": {
     "agent": "Discretionary agentic book. Deciding agent writes via stocks.decide from shared candidates. Baseline \u2014 not auto-traded by the engine.",
@@ -88,7 +88,7 @@
       "suggested_side": null,
       "suggested_hold": null,
       "spy_above_ma50": null,
-      "scanned_at": "2026-11-29T20:59:40Z"
+      "scanned_at": "2026-11-30T02:40:03Z"
     },
     {
       "ticker": "EQS",
@@ -118,7 +118,7 @@
       "suggested_side": null,
       "suggested_hold": null,
       "spy_above_ma50": null,
-      "scanned_at": "2026-11-29T20:59:40Z"
+      "scanned_at": "2026-11-30T02:40:03Z"
     },
     {
       "ticker": "XYF",
@@ -148,7 +148,7 @@
       "suggested_side": null,
       "suggested_hold": null,
       "spy_above_ma50": null,
-      "scanned_at": "2026-11-29T20:59:40Z"
+      "scanned_at": "2026-11-30T02:40:03Z"
     },
     {
       "ticker": "X",
@@ -178,7 +178,7 @@
       "suggested_side": null,
       "suggested_hold": null,
       "spy_above_ma50": null,
-      "scanned_at": "2026-11-29T20:59:40Z"
+      "scanned_at": "2026-11-30T02:40:03Z"
     },
     {
       "ticker": "AWF",
@@ -208,7 +208,7 @@
       "suggested_side": null,
       "suggested_hold": null,
       "spy_above_ma50": null,
-      "scanned_at": "2026-11-29T20:59:40Z"
+      "scanned_at": "2026-11-30T02:40:03Z"
     },
     {
       "ticker": "AWF",
@@ -238,7 +238,67 @@
       "suggested_side": null,
       "suggested_hold": null,
       "spy_above_ma50": null,
-      "scanned_at": "2026-11-29T20:59:40Z"
+      "scanned_at": "2026-11-30T02:40:03Z"
+    },
+    {
+      "ticker": "FFR",
+      "name": "FFR",
+      "source": "news",
+      "cal_date": "2026-11-30",
+      "report_date": "2026-11-30",
+      "timing": "news",
+      "surprise_pct": null,
+      "gap_pct": null,
+      "guidance": "none",
+      "headline": "FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II, Plans to Hold a Robot Delivery and Strategic Partnership Ceremony with a California Public School District",
+      "excerpt": "FF OmniMind\u2122, FFR's proprietary Physical AI Brain, ranked No. 1 overall in RoboColiseum Season II, outperforming 16 frontier models and systems, including GPT-6.2 Astra, Claude Fable 5.2, and \u03c00.5. The benchmark covered four tracks, 50 tasks, and 950 scenarios. In hand dexterity, FF...",
+      "filing_url": "",
+      "exhibit_url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-announces-ff-omnimind-ranks-no-1-overall-in-robocoliseum-season-ii-plans-to-hold-a-robot-delivery-and-strategic-partnership-ceremony-with-a-california-public-school-district-302952166.html",
+      "news_id": "3bc6a92f966c9316",
+      "news_source": "prnewswire",
+      "news_event_type": "mna_deal",
+      "news_direction": "bullish",
+      "news_side": null,
+      "news_actionable": false,
+      "news_published_at": "2026-11-30T00:30:00Z",
+      "rule_tags": [
+        "news_event",
+        "mna_deal"
+      ],
+      "suggested_side": null,
+      "suggested_hold": null,
+      "spy_above_ma50": null,
+      "scanned_at": "2026-11-30T02:40:03Z"
+    },
+    {
+      "ticker": "FF",
+      "name": "FF",
+      "source": "news",
+      "cal_date": "2026-11-30",
+      "report_date": "2026-11-30",
+      "timing": "news",
+      "surprise_pct": null,
+      "gap_pct": null,
+      "guidance": "none",
+      "headline": "FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in RoboColiseum Season II, Plans to Hold a Robot Delivery and Strategic Partnership Ceremony with a California Public School District",
+      "excerpt": "FF OmniMind\u2122, FFR's proprietary Physical AI Brain, ranked No. 1 overall in RoboColiseum Season II, outperforming 16 frontier models and systems, including GPT-6.2 Astra, Claude Fable 5.2, and \u03c00.5. The benchmark covered four tracks, 50 tasks, and 950 scenarios. In hand dexterity, FF...",
+      "filing_url": "",
+      "exhibit_url": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ecosystem-ffr-announces-ff-omnimind-ranks-no-1-overall-in-robocoliseum-season-ii-plans-to-hold-a-robot-delivery-and-strategic-partnership-ceremony-with-a-california-public-school-district-302952166.html",
+      "news_id": "3bc6a92f966c9316",
+      "news_source": "prnewswire",
+      "news_event_type": "mna_deal",
+      "news_direction": "bullish",
+      "news_side": null,
+      "news_actionable": false,
+      "news_published_at": "2026-11-30T00:30:00Z",
+      "rule_tags": [
+        "news_event",
+        "mna_deal"
+      ],
+      "suggested_side": null,
+      "suggested_hold": null,
+      "spy_above_ma50": null,
+      "scanned_at": "2026-11-30T02:40:03Z"
     },
     {
       "ticker": "AAME",
@@ -538,5 +598,5 @@
       "suggested_hold": null
     }
   ],
-  "news_merged_at": "2026-11-29T20:59:40Z"
+  "news_merged_at": "2026-11-30T02:40:03Z"
 }
