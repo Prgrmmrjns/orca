@@ -1,11 +1,11 @@
 {
   "mode": "paper",
-  "as_of": "2026-11-30T02:40:03Z",
-  "as_of_et": "2026-11-29 21:40 ET",
+  "as_of": "2026-11-30T12:26:59Z",
+  "as_of_et": "2026-11-30 07:26 ET",
   "rolling_hours": 72,
-  "n_items": 319,
-  "n_actionable": 19,
-  "n_with_ticker": 106,
+  "n_items": 337,
+  "n_actionable": 28,
+  "n_with_ticker": 92,
   "sources": [
     "prnewswire",
     "prnewswire_financial",
@@ -18,6 +18,972 @@
   "errors": [],
   "note": "Paper news feed. Keyword tagging is heuristic. Shorts have no borrow model. RSS/EDGAR can lag minutes\u2013hours.",
   "items": [
+    {
+      "id": "935f76b374cb7004",
+      "source": "edgar_8k",
+      "title": "8-K - LINDBLAD EXPEDITIONS HOLDINGS, INC. (0001512499) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001104659-26-132610 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1512499/000110465926132610/0001104659-26-132610-index.htm",
+      "published_at": "2026-11-30T12:23:10Z",
+      "tickers": [],
+      "company": "LINDBLAD EXPEDITIONS HOLDINGS, INC.",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "d20778a7ea81c72b",
+      "source": "prnewswire",
+      "title": "AITO beginnt mit Auslieferungen in den VAE und treibt die globale Expansion durch Lokalisierung voran",
+      "summary": "DUBAI, VAE, 30. November 2026 /PRNewswire/ -- AITO, die Luxusmarke f\u00fcr intelligente Elektrofahrzeuge der Seres Group, feierte am 28. November in Dubai ihr Deb\u00fct in den Vereinigten Arabischen Emiraten und stellte dabei den AITO 9, ein intelligentes Flaggschiff-SUV f\u00fcr alle...",
+      "url": "https://www.prnewswire.com/news-releases/aito-beginnt-mit-auslieferungen-in-den-vae-und-treibt-die-globale-expansion-durch-lokalisierung-voran-302952572.html",
+      "published_at": "2026-11-30T12:23:00Z",
+      "tickers": [
+        "AITO"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "f244c889f789e54b",
+      "source": "prnewswire",
+      "title": "WALL-API-1.0 Powers Hands-On Robotics Development as X Square Robot Wraps Up Shenzhen Hackathon",
+      "summary": "SHENZHEN, China, Nov. 30, 2026 /PRNewswire/ -- X Square Robot concluded the Shenzhen edition of its second BRIGHT Global Embodied Agent Hackathon and Developer Ecosystem Conference on November 29, bringing together developers, researchers and industry representatives to explore how...",
+      "url": "https://www.prnewswire.com/news-releases/wall-api-1-0-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon-302952570.html",
+      "published_at": "2026-11-30T12:20:00Z",
+      "tickers": [
+        "WALL"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "16e0886501e818cd",
+      "source": "prnewswire",
+      "title": "New number of votes in AB Volvo",
+      "summary": "GOTHENBURG, Sweden, Nov. 30, 2026 /PRNewswire/ -- The number of votes in AB Volvo has changed due to the conversion of a total of 105,779 Series A shares to a total of 105,779 Series B shares. The conversions were implemented with the support of the opportunity for Series A shareholders...",
+      "url": "https://www.prnewswire.com/news-releases/new-number-of-votes-in-ab-volvo-302952568.html",
+      "published_at": "2026-11-30T12:17:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "3a08d2a1d20cf955",
+      "source": "prnewswire",
+      "title": "Cyber Monday Deal: UnCruise Adventures Offers $500 Per Person Savings on Select 2027 Small Ship Expedition Cruises",
+      "summary": "Offer is bookable November 30 \u2013 December 5, 2026; Up to $1,000 savings per person when combined with other current offers JUNEAU, Alaska, Nov. 30, 2026 /PRNewswire/ -- Whether taking advantage of Cyber Moday deals to buy gifts for family, friends or simply yourself, UnCruise Adventures...",
+      "url": "https://www.prnewswire.com/news-releases/cyber-monday-deal-uncruise-adventures-offers-500-per-person-savings-on-select-2027-small-ship-expedition-cruises-302946525.html",
+      "published_at": "2026-11-30T12:15:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "c4d6630b19c8f030",
+      "source": "prnewswire",
+      "title": "Artprice by Artmarket.com: ante el choque de la IA, el \u00abLibro-Mundo\u00bb esboza una Tercera V\u00eda por los j\u00f3venes",
+      "summary": "Artprice by Artmarket.com: ante el mayor choque antropol\u00f3gico de la historia humana suscitado por la IA, el \u00abLibro-Mundo\u00bb (Di\u00e1logo entre un pensador y la IA) esboza una Tercera V\u00eda humanista y lanza un llamamiento apremiante en favor de las j\u00f3venes generaciones SAINT-ROMAIN-AU-MONT-D'OR,...",
+      "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-ante-el-choque-de-la-ia-el-libro-mundo-esboza-una-tercera-via-por-los-jovenes-302952565.html",
+      "published_at": "2026-11-30T12:11:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "6556dd716bd86e79",
+      "source": "prnewswire",
+      "title": "7-Eleven, Inc. Restaurants Roll Out Convenient Catering Options to Take the Stress Out of Holiday Hosting",
+      "summary": "Make entertaining the crowd easy with build-your-own taco bars, deliciously fried chicken nuggets and satisfying sandwich boxes IRVING, Texas, Nov. 30, 2026 /PRNewswire/ -- The guest list may be growing, but your to-do list shouldn't have to. This holiday season, 7-Eleven, Inc. is helping...",
+      "url": "https://www.prnewswire.com/news-releases/7-eleven-inc-restaurants-roll-out-convenient-catering-options-to-take-the-stress-out-of-holiday-hosting-302950771.html",
+      "published_at": "2026-11-30T12:11:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "9dae19deb9b13714",
+      "source": "prnewswire_financial",
+      "title": "Artprice by Artmarket.com: ante el choque de la IA, el \u00abLibro-Mundo\u00bb esboza una Tercera V\u00eda por los j\u00f3venes",
+      "summary": "Artprice by Artmarket.com: ante el mayor choque antropol\u00f3gico de la historia humana suscitado por la IA, el \u00abLibro-Mundo\u00bb (Di\u00e1logo entre un pensador y la IA) esboza una Tercera V\u00eda humanista y lanza un llamamiento apremiante en favor de las j\u00f3venes generaciones SAINT-ROMAIN-AU-MONT-D'OR,...",
+      "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-ante-el-choque-de-la-ia-el-libro-mundo-esboza-una-tercera-via-por-los-jovenes-302952565.html",
+      "published_at": "2026-11-30T12:11:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "d73201a5bdac57b4",
+      "source": "edgar_8k",
+      "title": "8-K - Zenas BioPharma, Inc. (0001953926) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001104659-26-132606 Size: 22 MB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1953926/000110465926132606/0001104659-26-132606-index.htm",
+      "published_at": "2026-11-30T12:09:59Z",
+      "tickers": [],
+      "company": "Zenas BioPharma, Inc.",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "21897b91e1c6482e",
+      "source": "edgar_8k",
+      "title": "8-K - Quantum Space, Inc. (0002145371) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001213900-26-124660 Size: 5 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 2.02: Results of Operations and Financial Condition Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 3.02: Unregistered Sales of Equity Securities Item 3.03: Material Modifications to Rights of Security Holders Item 4.01: Changes in Registrant's Certifyin",
+      "url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
+      "published_at": "2026-11-30T12:09:51Z",
+      "tickers": [],
+      "company": "Quantum Space, Inc.",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "6e39dbb8c96757cf",
+      "source": "edgar_8k",
+      "title": "8-K - HONEYWELL INTERNATIONAL INC (0000773840) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0000773840-26-000146 Size: 1 MB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm",
+      "published_at": "2026-11-30T12:09:40Z",
+      "tickers": [],
+      "company": "HONEYWELL INTERNATIONAL INC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "f92f447d8e53753e",
+      "source": "marketwatch",
+      "title": "After nearly going bust in the summer, this AI hedge fund is backing Anthropic and betting on these stocks for a 2027 boom",
+      "summary": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
+      "url": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T12:09:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
+      "id": "0832bea4f1077d8e",
+      "source": "prnewswire",
+      "title": "Domino's\u00ae ofrece un 50% de descuento en pizzas por el Cyber Monday.",
+      "summary": "Todas las pizzas del men\u00fa tienen un 50% de descuento cuando los clientes hacen sus pedidos en l\u00ednea del 30 de noviembre al 9 de diciembre. ANN ARBOR, Mich., 30 de noviembre de 2026 /PRNewswire-HISPANIC PR WIRE/ -- El Cyber Monday se trata de encontrar grandes ofertas, y Domino's Pizza Inc....",
+      "url": "https://www.prnewswire.com/news-releases/domino-s-r-ofrece-un-50-de-descuento-en-pizzas-por-el-cyber-monday--806345102.html",
+      "published_at": "2026-11-30T12:07:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "590f8f27dd38635e",
+      "source": "prnewswire",
+      "title": "Domino's\u00ae Serves Up 50% Off Pizzas for Cyber Monday",
+      "summary": "All menu-priced pizzas are half off when customers order online from Nov. 30-Dec. 9 ANN ARBOR, Mich., Nov. 30, 2026 /PRNewswire/ -- Cyber Monday is all about scoring a great deal, and Domino's Pizza Inc. (Nasdaq: DPZ) is giving pizza lovers a big one. From Nov. 30-Dec. 9, customers can...",
+      "url": "https://www.prnewswire.com/news-releases/dominos-serves-up-50-off-pizzas-for-cyber-monday-302948533.html",
+      "published_at": "2026-11-30T12:07:00Z",
+      "tickers": [
+        "DPZ"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "5e3d980f2710d7fb",
+      "source": "edgar_8k",
+      "title": "8-K - Phathom Pharmaceuticals, Inc. (0001783183) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480842 Size: 153 KB Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783183/000119312526480842/0001193125-26-480842-index.htm",
+      "published_at": "2026-11-30T12:05:06Z",
+      "tickers": [],
+      "company": "Phathom Pharmaceuticals, Inc.",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "336fb3c283b915e9",
+      "source": "prnewswire",
+      "title": "C & C Heating & Air Conditioning educates homeowners on safety precautions",
+      "summary": "Detroit-area company observes National Carbon Monoxide Awareness Month with lifesaving precautions DETROIT, Nov. 30, 2026 /PRNewswire/ -- C & C Heating & Air Conditioning, a trusted Detroit-area heating and cooling company with more than seven decades of experience, reminds homeowners to...",
+      "url": "https://www.prnewswire.com/news-releases/c--c-heating--air-conditioning-educates-homeowners-on-safety-precautions-302949571.html",
+      "published_at": "2026-11-30T12:03:00Z",
+      "tickers": [
+        "C"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "5c7752d7aeb5a5db",
+      "source": "prnewswire",
+      "title": "The Blue Collar Success Group\u00ae names Ripley PR as its preferred PR partner",
+      "summary": "Partnership gives Blue Collar members access to specialized public relations expertise for the home service industry KNOXVILLE, Tenn., Nov. 30, 2026 /PRNewswire/ -- Ripley PR, a global public relations agency specializing in home services and building trades, franchising and...",
+      "url": "https://www.prnewswire.com/news-releases/the-blue-collar-success-group-names-ripley-pr-as-its-preferred-pr-partner-302949960.html",
+      "published_at": "2026-11-30T12:03:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "ed598f8ecac8c03b",
+      "source": "edgar_8k",
+      "title": "8-K - Core Scientific, Inc./tx (0001839341) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001839341-26-000033 Size: 94 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/0001839341-26-000033-index.htm",
+      "published_at": "2026-11-30T12:02:20Z",
+      "tickers": [],
+      "company": "Core Scientific, Inc./tx",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "f71c4878684ee322",
+      "source": "prnewswire",
+      "title": "OpsGuru Partners with NeonNow to Deliver AI-Powered Contact Experience on Amazon Connect",
+      "summary": "OpsGuru's deep agentic development capabilities, paired with NeonNow's ready-made CX AI suite, help customers modernize their contact centers and drive better customer experiences on Amazon Connect. TORONTO, Nov. 30, 2026 /PRNewswire/ -- OpsGuru, an AWS Premier Tier Services Partner,...",
+      "url": "https://www.prnewswire.com/news-releases/opsguru-partners-with-neonnow-to-deliver-ai-powered-contact-experience-on-amazon-connect-302952561.html",
+      "published_at": "2026-11-30T12:01:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "0766c9560352adf9",
+      "source": "prnewswire",
+      "title": "OpsGuru Partners with NeonNow to Deliver AI-Powered Contact Experience on Amazon Connect",
+      "summary": "OpsGuru's deep agentic development capabilities, paired with NeonNow's ready-made CX AI suite, help customers modernize their contact centers and drive better customer experiences on Amazon Connect. TORONTO, Nov. 30, 2026 /CNW/ -- OpsGuru, an AWS Premier Tier Services Partner, announced...",
+      "url": "https://www.prnewswire.com/news-releases/opsguru-partners-with-neonnow-to-deliver-ai-powered-contact-experience-on-amazon-connect-872493204.html",
+      "published_at": "2026-11-30T12:01:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "e59a17850cdc8399",
+      "source": "edgar_8k",
+      "title": "8-K - Powerfleet, Inc. (0001774170) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001493152-26-054572 Size: 3 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1774170/000149315226054572/0001493152-26-054572-index.htm",
+      "published_at": "2026-11-30T12:00:43Z",
+      "tickers": [],
+      "company": "Powerfleet, Inc.",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "ebb0d040ae51b287",
+      "source": "edgar_8k",
+      "title": "8-K - TScan Therapeutics, Inc. (0001783328) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480835 Size: 4 MB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1783328/000119312526480835/0001193125-26-480835-index.htm",
+      "published_at": "2026-11-30T12:00:19Z",
+      "tickers": [],
+      "company": "TScan Therapeutics, Inc.",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "a5e2d1e0e644668c",
+      "source": "edgar_8k",
+      "title": "8-K - Loop Industries, Inc. (0001504678) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001437749-26-038404 Size: 165 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 8.01: Other Events",
+      "url": "https://www.sec.gov/Archives/edgar/data/1504678/000143774926038404/0001437749-26-038404-index.htm",
+      "published_at": "2026-11-30T12:00:09Z",
+      "tickers": [],
+      "company": "Loop Industries, Inc.",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "1e6dccc30789e4aa",
+      "source": "prnewswire",
+      "title": "School Improvement for All reaches lifetime bestseller status ahead of new book release",
+      "summary": "BLOOMINGTON, Ind., Nov. 30, 2026 /PRNewswire/ -- Solution Tree, a leading educational publisher and professional learning organization, is pleased to announce that School Improvement for All: A How-To Guide for Doing the Right Work by Sharon V. Kramer and Sarah Schuhl has officially...",
+      "url": "https://www.prnewswire.com/news-releases/school-improvement-for-all-reaches-lifetime-bestseller-status-ahead-of-new-book-release-302949972.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "3f5ce16f7cbcd859",
+      "source": "prnewswire",
+      "title": "The N2 Company Named a 2027 Best Remote & Hybrid Workplace in America",
+      "summary": "IRVING, Texas, Nov. 30, 2026 /PRNewswire/ -- The N2 Company has earned a spot on the 2027 Best Remote & Hybrid Workplaces in America list by Best Companies Group (BCG). \"We celebrate each other's wins and show up for one another, whether working side by side or hundreds of miles apart.\"...",
+      "url": "https://www.prnewswire.com/news-releases/the-n2-company-named-a-2027-best-remote--hybrid-workplace-in-america-302949858.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [
+        "BCG"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "8cc8b9821197dfbc",
+      "source": "prnewswire",
+      "title": "Planet Green Holdings Secures Right to Begin Selling Registered Lactoferrin Tablet Ahead of Regulatory Transfer",
+      "summary": "Interim agreement lets subsidiary Taihe Bio produce through licensed contract manufacturers and keep all sales proceeds and profits while China's SAMR reviews the registration transfer, which the Company expects will bring forward revenue from the product NEW YORK, Nov. 30, 2026...",
+      "url": "https://www.prnewswire.com/news-releases/planet-green-holdings-secures-right-to-begin-selling-registered-lactoferrin-tablet-ahead-of-regulatory-transfer-302952414.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "03f9b6430c71b7cd",
+      "source": "prnewswire",
+      "title": "Artivion Announces Presentation of Positive Early Clinical Results from ARTIZEN Pivotal Trial at 2026 AATS Aortic Symposium",
+      "summary": "Late-breaking data from 30 patients demonstrate 93% freedom from primary endpoint events at 30-days ATLANTA, Nov. 30, 2026 /PRNewswire/ -- Artivion, Inc. (NYSE: AORT), a leading cardiac and vascular surgery company focused on aortic disease, today announced the presentation of positive...",
+      "url": "https://www.prnewswire.com/news-releases/artivion-announces-presentation-of-positive-early-clinical-results-from-artizen-pivotal-trial-at-2026-aats-aortic-symposium-302952072.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [
+        "AORT"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "068a9546a54b5af8",
+      "source": "prnewswire",
+      "title": "Lindblad Expeditions Announces Agreement to be Acquired by Advance",
+      "summary": "Lindblad shareholders to receive $41.00 per share in cash, representing a 26% premium NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Lindblad Expeditions Holdings, Inc. (\"Lindblad\" or the \"Company\") (NASDAQ: LIND), a global adventure travel company offering immersive, educational expeditions to...",
+      "url": "https://www.prnewswire.com/news-releases/lindblad-expeditions-announces-agreement-to-be-acquired-by-advance-302952474.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [
+        "LIND"
+      ],
+      "event_type": "acquisition_target",
+      "direction": "bullish",
+      "news_side": "long",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "c70083996ed9c458",
+      "source": "prnewswire",
+      "title": "ZIM Updates on Withholding Tax Procedures on December 2026 Cash Dividend",
+      "summary": "HAIFA, Israel, Nov. 30, 2026 /PRNewswire/ -- ZIM Integrated Shipping Services Ltd. (NYSE: ZIM) (\"ZIM\" or the \"Company\"), a global container liner shipping company, hereby updates that in connection with the dividend distribution expected to take place on December 8, 2026, as previously...",
+      "url": "https://www.prnewswire.com/news-releases/zim-updates-on-withholding-tax-procedures-on-december-2026-cash-dividend-302952537.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [
+        "ZIM"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "74b01d842c621dac",
+      "source": "prnewswire",
+      "title": "INVESTOR ALERT: Alibaba Group Holding Limited Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before January 19, 2027 Deadline - BABA",
+      "summary": "SAN DIEGO, Nov. 30, 2026 /PRNewswire/ -- Robbins Geller Rudman & Dowd LLP announces that purchasers or acquirers of Alibaba Group Holding Limited (NYSE: BABA) publicly traded securities between May 23, 2024 and November 11, 2026, both dates inclusive (the \"Class Period\"), have until...",
+      "url": "https://www.prnewswire.com/news-releases/investor-alert-alibaba-group-holding-limited-investors-with-substantial-losses-may-seek-to-lead-class-action-lawsuit-before-january-19-2027-deadline---baba-302951949.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [
+        "BABA"
+      ],
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "d20488dffa6d07c3",
+      "source": "prnewswire",
+      "title": "KERRYGOLD UNSALTED BUTTER IS THE HOLIDAY BAKING ESSENTIAL: NOW AT THE PERFECT TEMPERATURE WITH THE TURN OF A DIAL",
+      "summary": "Bakers Duff Goldman and Molly Yeh pilot Kerrygold's limited-edition, temperature-controlled butter dish this holiday season. EVANSTON, Ill., Nov. 30, 2026 /PRNewswire/ -- From pies and cakes to cookies and other holiday treats, great baking starts with great butter. This holiday season,...",
+      "url": "https://www.prnewswire.com/news-releases/kerrygold-unsalted-butter-is-the-holiday-baking-essential-now-at-the-perfect-temperature-with-the-turn-of-a-dial-302949727.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "e352075c113250b8",
+      "source": "prnewswire_financial",
+      "title": "Powerfleet Closes $330 Million Refinancing, Extending Maturities to 2031",
+      "summary": "New five-year facilities led by Morgan Stanley and Rand Merchant Bank are expected to save approximately $2 million in interest annually and add $40 million in committed liquidity Lenders parties include JPMorgan Chase, Flagstar Bank and Customers Bank Debt maturities extended to November...",
+      "url": "https://www.prnewswire.com/news-releases/powerfleet-closes-330-million-refinancing-extending-maturities-to-2031-302952110.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "3f7702de66016f28",
+      "source": "edgar_8k",
+      "title": "8-K - Citi Trends Inc (0001318484) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001104659-26-132604 Size: 296 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926132604/0001104659-26-132604-index.htm",
+      "published_at": "2026-11-30T11:56:37Z",
+      "tickers": [],
+      "company": "Citi Trends Inc",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "ef9f756fc186ed3c",
+      "source": "edgar_8k",
+      "title": "8-K - SPIRE INC (0001126956) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480825 Size: 563 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/0001193125-26-480825-index.htm",
+      "published_at": "2026-11-30T11:52:34Z",
+      "tickers": [],
+      "company": "SPIRE INC",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "16ff5256e99ae443",
+      "source": "marketwatch",
+      "title": "The next phase of the bull market is about to begin. Here\u2019s what to buy, according to Morgan Stanley\u2019s Mike Wilson.",
+      "summary": "A team at the investment bank recommends increasing exposure to quality cyclical stocks and selectively buying beneficiaries of artificial-intelligence capital expenditure.",
+      "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T11:51:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
+      "id": "e20f73ea036c45ce",
+      "source": "edgar_8k",
+      "title": "8-K - Neptune Insurance Holdings Inc. (0002067129) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001628280-26-076119 Size: 171 KB Item 7.01: Regulation FD Disclosure Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2067129/000162828026076119/0001628280-26-076119-index.htm",
+      "published_at": "2026-11-30T11:46:54Z",
+      "tickers": [],
+      "company": "Neptune Insurance Holdings Inc.",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "b454adc83c5b3baf",
+      "source": "edgar_8k",
+      "title": "8-K - COMPASS Pathways plc (0001816590) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001816590-26-000085 Size: 644 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/0001816590-26-000085-index.htm",
+      "published_at": "2026-11-30T11:42:49Z",
+      "tickers": [],
+      "company": "COMPASS Pathways plc",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "e27cc9d9780c4a47",
+      "source": "edgar_8k",
+      "title": "8-K - NEWS CORP (0001564708) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001564708-26-000271 Size: 396 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000271/0001564708-26-000271-index.htm",
+      "published_at": "2026-11-30T11:34:29Z",
+      "tickers": [],
+      "company": "NEWS CORP",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "9a782e433aeac9bd",
+      "source": "edgar_8k",
+      "title": "8-K - GEO GROUP INC (0000923796) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480809 Size: 373 KB Item 1.01: Entry into a Material Definitive Agreement Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526480809/0001193125-26-480809-index.htm",
+      "published_at": "2026-11-30T11:30:07Z",
+      "tickers": [],
+      "company": "GEO GROUP INC",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "61f50c2256d36fc4",
+      "source": "prnewswire_financial",
+      "title": "Artprice by Artmarket.com: Im historischen KI-Schock skizziert der \u201eWeltbuch\"-Dialog einen humanistischen Dritten Weg und warnt die jungen Generationen",
+      "summary": "SAINT-ROMAIN-AU-MONT-D'OR, Frankreich und NEW YORK, 30. November 2026 /PRNewswire/ -- Angesichts des gr\u00f6\u00dften durch die KI ausgel\u00f6sten anthropologischen Schocks der Menschheitsgeschichte entwirft das \u201eWeltbuch\" (Dialog zwischen einem Denker und der KI) einen humanistischen Dritten Weg und...",
+      "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-im-historischen-ki-schock-skizziert-der-weltbuch-dialog-einen-humanistischen-dritten-weg-und-warnt-die-jungen-generationen-302952544.html",
+      "published_at": "2026-11-30T11:15:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "32b14a2d70a790b7",
+      "source": "prnewswire_financial",
+      "title": "Xryma Plc Nominates Natasa Pilides as Independent Non-Executive Director",
+      "summary": "Former Minister of Energy, Commerce and Industry of the Republic of Cyprus to join the Board, subject to non-objection from the Central Bank of Cyprus NICOSIA, Cyprus, Nov. 30, 2026 /PRNewswire/ -- Xryma Plc (\"Xryma\", \"Company\"), a regulated banktech group providing cross-border open...",
+      "url": "https://www.prnewswire.com/news-releases/xryma-plc-nominates-natasa-pilides-as-independent-non-executive-director-302952541.html",
+      "published_at": "2026-11-30T11:10:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "c5175079affd0c96",
+      "source": "prnewswire_financial",
+      "title": "Artprice by Artmarket.com : Confront\u00e9 au plus grand choc anthropologique de l'histoire humaine suscit\u00e9 par l'IA, le \u00ab Livre-Monde \u00bb (Dialogue entre un penseur et l'IA) esquisse une Troisi\u00e8me Voie humaniste et lance un appel pressant pour les jeunes g\u00e9n\u00e9rations",
+      "summary": "SAINT-ROMAIN-AU-MONT-D'OR, France et NEW YORK, 30 novembre 2026 /PRNewswire/ -- Diffus\u00e9 int\u00e9gralement en acc\u00e8s libre sous licence Creative Commons, sans contrepartie financi\u00e8re, sans saisie d'adresse \u00e9lectronique et sans aucun cookie de tra\u00e7age, le Livre-Monde de thierry Ehrmann est...",
+      "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom--confronte-au-plus-grand-choc-anthropologique-de-lhistoire-humaine-suscite-par-lia-le--livre-monde--dialogue-entre-un-penseur-et-lia-esquisse-une-troisieme-voie-humaniste-et-lance-un-appel-pressa-302952496.html",
+      "published_at": "2026-11-30T11:07:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "039dce689d6f5c59",
+      "source": "edgar_8k",
+      "title": "8-K - PRUDENTIAL FINANCIAL INC (0001137774) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480753 Size: 263 KB Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1137774/000119312526480753/0001193125-26-480753-index.htm",
+      "published_at": "2026-11-30T11:06:18Z",
+      "tickers": [],
+      "company": "PRUDENTIAL FINANCIAL INC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "68f19253ff74df6c",
+      "source": "edgar_8k",
+      "title": "8-K - INTERNATIONAL PAPER CO /NEW/ (0000051434) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001628280-26-076117 Size: 5 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/51434/000162828026076117/0001628280-26-076117-index.htm",
+      "published_at": "2026-11-30T11:05:43Z",
+      "tickers": [],
+      "company": "INTERNATIONAL PAPER CO /NEW/",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "e3d25504ed2178a8",
+      "source": "edgar_8k",
+      "title": "8-K - EXOZYMES INC. (0002010788) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001493152-26-054531 Size: 228 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/2010788/000149315226054531/0001493152-26-054531-index.htm",
+      "published_at": "2026-11-30T11:05:16Z",
+      "tickers": [],
+      "company": "EXOZYMES INC.",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "2608830388de570d",
+      "source": "edgar_8k",
+      "title": "8-K - CIRCLE8 GROUP INC (0001605888) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001213900-26-124626 Size: 589 KB Item 1.01: Entry into a Material Definitive Agreement Item 2.01: Completion of Acquisition or Disposition of Assets Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 5.03: Amendments to Articles of Incorporation or Bylaws; Change in Fiscal Year Item 7.01: Regulation FD Disclosure Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605888/000121390026124626/0001213900-26-124626-index.htm",
+      "published_at": "2026-11-30T11:03:53Z",
+      "tickers": [],
+      "company": "CIRCLE8 GROUP INC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "88f4e28014230ccc",
+      "source": "edgar_8k",
+      "title": "8-K - DBV Technologies S.A. (0001613780) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480744 Size: 243 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/0001193125-26-480744-index.htm",
+      "published_at": "2026-11-30T11:03:33Z",
+      "tickers": [],
+      "company": "DBV Technologies S.A.",
+      "event_type": "fraud_probe",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "scanned_at": "2026-11-30T12:26:56Z"
+    },
+    {
+      "id": "a74c897fe647c707",
+      "source": "prnewswire_financial",
+      "title": "Brad Jacobs Names New Venture JXO",
+      "summary": "Previously announced $1 billion investment in CKX Lands expected to close in early 2027 Jacobs to serve as Chairman and CEO of JXO Jacobs to continue as Chairman and CEO of QXO GREENWICH, Conn., Nov. 30, 2026 /PRNewswire/ -- Brad Jacobs today announced that his new venture will be called...",
+      "url": "https://www.prnewswire.com/news-releases/brad-jacobs-names-new-venture-jxo-302952488.html",
+      "published_at": "2026-11-30T11:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "3e5a2b427547bada",
+      "source": "prnewswire_financial",
+      "title": "Merit Financial Advisors Acquires San Francisco Wealth Management Firm, Establishing Flagship Office in the City",
+      "summary": "Long-established RIA Roof Eidam Maycock Peralta LLC joins Merit, bringing deep planning expertise, multi-generational client relationships and nine professionals ATLANTA, Nov. 30, 2026 /PRNewswire/ -- Merit Financial Advisors (\"Merit\"), a Georgia-based financial advisory firm specializing...",
+      "url": "https://www.prnewswire.com/news-releases/merit-financial-advisors-acquires-san-francisco-wealth-management-firm-establishing-flagship-office-in-the-city-302950879.html",
+      "published_at": "2026-11-30T11:00:00Z",
+      "tickers": [],
+      "event_type": "mna_deal",
+      "direction": "bullish",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "aa545ad03dba9e2d",
+      "source": "prnewswire_financial",
+      "title": "Built for Markets That Never Close: Vermiculus to Power New 24/7 Marketplace with Trading and Clearing",
+      "summary": "New marketplace to launch with VeriTrade exchange trading system and VeriClear clearing system, featuring Vermiculus' new proprietary message bus. STOCKHOLM, Nov. 30, 2026 /PRNewswire/ -- Vermiculus, the independent technology provider for market infrastructure, has been selected by a new...",
+      "url": "https://www.prnewswire.com/news-releases/built-for-markets-that-never-close-vermiculus-to-power-new-247-marketplace-with-trading-and-clearing-302952533.html",
+      "published_at": "2026-11-30T10:56:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "c4fed3ed1542d979",
+      "source": "prnewswire_financial",
+      "title": "Meitav Investment House Announces Immediate Report on Selected Business Data for October 2026",
+      "summary": "TEL AVIV, Israel, Nov. 30, 2026 /PRNewswire/ -- Meitav Investment House (TASE: MTAV) today published its selected monthly business data for October 2026. The Company reports these data, which are material to its operations, under the monthly reporting mechanism announced in its immediate...",
+      "url": "https://www.prnewswire.com/news-releases/meitav-investment-house-announces-immediate-report-on-selected-business-data-for-october-2026-302952526.html",
+      "published_at": "2026-11-30T10:46:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "cdde9c96934f02d1",
+      "source": "prnewswire_financial",
+      "title": "Standalone Vision Insurance for People with Medicare (2026): Understanding VSP's Routine Eye Care and Eyewear Benefits by Better Business Advice",
+      "summary": "NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Better Business Advice has published an informational guide to standalone vision insurance for people with Medicare*, explaining VSP\u00ae Vision Care's routine eye care and eyewear benefits. The guide covers individual coverage, plan considerations, and...",
+      "url": "https://www.prnewswire.com/news-releases/standalone-vision-insurance-for-people-with-medicare-2026-understanding-vsps-routine-eye-care-and-eyewear-benefits-by-better-business-advice-302952262.html",
+      "published_at": "2026-11-30T10:45:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "528e33b44fc9600e",
+      "source": "prnewswire_financial",
+      "title": "Miami-Based Payabli Co-Founders Selected as Endeavor Entrepreneurs Following International Selection Panel",
+      "summary": "Longtime friends William Corbera and Joseph Elias Phillips join Endeavor's global network of high-impact entrepreneurs as Payabli continues its rapid growth in fintech infrastructure. MIAMI, Nov. 30, 2026 /PRNewswire/ -- Payabli co-founders William Corbera and Joseph Elias Phillips have...",
+      "url": "https://www.prnewswire.com/news-releases/miami-based-payabli-co-founders-selected-as-endeavor-entrepreneurs-following-international-selection-panel-302950828.html",
+      "published_at": "2026-11-30T10:45:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "d6c76fc45fc390e5",
+      "source": "prnewswire_financial",
+      "title": "Built for Markets That Never Close: Vermiculus to Power New 24/7 Marketplace with Trading and Clearing",
+      "summary": "New marketplace to launch with VeriTrade exchange trading system and VeriClear clearing system, featuring Vermiculus' new proprietary message bus. STOCKHOLM, Nov. 30, 2026 /PRNewswire/ -- Vermiculus, the independent technology provider for market infrastructure, has been selected by a new...",
+      "url": "https://www.prnewswire.com/news-releases/built-for-markets-that-never-close-vermiculus-to-power-new-247-marketplace-with-trading-and-clearing-302952524.html",
+      "published_at": "2026-11-30T10:44:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "fa018f0da4fe8d49",
+      "source": "marketwatch",
+      "title": "My husband, 60, maintains his dad\u2019s house. His sister lives there for free. Can we evict her when their father dies?",
+      "summary": "\u201cHis sister, 50, still lives at home and has never paid for rent, utilities or groceries.\u201d",
+      "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T10:15:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
+      "id": "e14a0c588933105f",
+      "source": "prnewswire_financial",
+      "title": "Artprice by Artmarket.com: Confronted with the Greatest Anthropological Shock in Human History Triggered by AI the \"World-Book\" (Dialogue Between a Thinker and AI) Outlines a Humanist Third Way and Issues an Urgent Appeal for Younger Generations",
+      "summary": "SAINT-ROMAIN-AU-MONT-D'OR, France, and NEW YORK, Nov. 30, 2026 /PRNewswire/ -- Released unabridged in open access under a Creative Commons license \u2013 without financial charge, without email collection, and without a single tracking cookie \u2013 thierry Ehrmann's World-Book has become, within a...",
+      "url": "https://www.prnewswire.com/news-releases/artprice-by-artmarketcom-confronted-with-the-greatest-anthropological-shock-in-human-history-triggered-by-ai-the-world-book-dialogue-between-a-thinker-and-ai-outlines-a-humanist-third-way-and-issues-an-urgent-appeal-for-youn-302952499.html",
+      "published_at": "2026-11-30T10:10:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "dcafc2afec5fff3f",
+      "source": "marketwatch",
+      "title": "Miley Cyrus got married in Frank Sinatra\u2019s former Palm Springs home, and it\u2019s a vacation rental",
+      "summary": "After a stunning wedding ceremony in Palm Springs, Calif., Miley Cyrus and Maxx Morando are part of the history of an iconic midcentury modern estate that formerly belonged to Frank Sinatra.",
+      "url": "https://www.marketwatch.com/story/miley-cyrus-got-married-in-frank-sinatras-former-palm-springs-home-and-its-a-vacation-rental-6874b413?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T10:02:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
+      "id": "2bf50ff54ae6ca5a",
+      "source": "prnewswire_financial",
+      "title": "Bevaya positioned as a Leader in the SPARK Matrix\u2122: Intelligent Document Processing, 2026 by QKS Group",
+      "summary": "The QKS Group SPARK Matrix\u2122 provides competitive analysis and ranking of the leading Intelligent Document Processing vendors. Bevaya, the AI agent platform built for insurance, is recognized as a Leader and Emerging Innovator in intelligent document processing, the only insurance-native...",
+      "url": "https://www.prnewswire.com/news-releases/bevaya-positioned-as-a-leader-in-the-spark-matrix-intelligent-document-processing-2026-by-qks-group-302952487.html",
+      "published_at": "2026-11-30T10:01:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "f738d4c050d79704",
+      "source": "marketwatch",
+      "title": "Steven Spielberg sells palatial L.A. ranch for $22.3 million\u2014that\u2019s $8 million below asking price",
+      "summary": "Filmmaker Steven Spielberg has sold the sprawling Los Angeles ranch where he housed his horses for $22.3 million\u2014just two months after listing the palatial estate.",
+      "url": "https://www.marketwatch.com/story/steven-spielberg-sells-palatial-l-a-ranch-for-22-3-millionthats-8-million-below-asking-price-0fdef9ef?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T10:01:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
+      "id": "f74216e0c4db67b6",
+      "source": "prnewswire_financial",
+      "title": "L'intelligenza al tuo servizio: Phemex celebra il 7\u00b0 anniversario con il lancio di AI Agent e un montepremi di 500.000 dollari",
+      "summary": "APIA, Samoa, 30 novembre 2026 /PRNewswire/ -- Phemex, piattaforma di scambio di criptovalute che mette gli utenti al primo posto, ha celebrato il suo 7\u00b0 anniversario con il lancio ufficiale di Phemex AI Agent e la presentazione di un'estrazione a premi con un montepremi di 500.000 USDT....",
+      "url": "https://www.prnewswire.com/news-releases/lintelligenza-al-tuo-servizio-phemex-celebra-il-7-anniversario-con-il-lancio-di-ai-agent-e-un-montepremi-di-500-000-dollari-302952353.html",
+      "published_at": "2026-11-30T10:00:00Z",
+      "tickers": [
+        "L"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "69be89b75b232cd8",
+      "source": "prnewswire_financial",
+      "title": "Afreximbank and AMUFERT S.A. sign US$1.45 billion financing for Angola's first large-scale fertiliser plant",
+      "summary": "A major milestone for food security in Southern Africa LUANDA, Angola, Nov. 30, 2026 /PRNewswire/ -- A major milestone in the development of Angola's first large-scale fertiliser plant \u2014 a project set to transform agriculture in Southern Africa and strengthen food security across the...",
+      "url": "https://www.prnewswire.com/news-releases/afreximbank-and-amufert-sa-sign-us1-45-billion-financing-for-angolas-first-large-scale-fertiliser-plant-302952483.html",
+      "published_at": "2026-11-30T10:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "c5f7b8e7a0c03129",
+      "source": "prnewswire_financial",
+      "title": "Intelligenz f\u00fcr Sie: Phemex feiert sein 7-j\u00e4hriges Jubil\u00e4um mit der Einf\u00fchrung eines KI-Agenten und einem Preispool von 500.000 US-Dollar",
+      "summary": "APIA, Samoa, 30. November 2026 /PRNewswire/ -- Phemex, eine nutzerorientierte Krypto-B\u00f6rse, feierte ihr siebenj\u00e4hriges Jubil\u00e4um mit der offiziellen Einf\u00fchrung des Phemex AI Agent sowie dem Start ihres 500.000-USDT-Gewinnspiels. Die Plattform, die nun bereits im siebten Jahr ununterbrochen...",
+      "url": "https://www.prnewswire.com/news-releases/intelligenz-fur-sie-phemex-feiert-sein-7-jahriges-jubilaum-mit-der-einfuhrung-eines-ki-agenten-und-einem-preispool-von-500-000-us-dollar-302952351.html",
+      "published_at": "2026-11-30T10:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "2a5c8f098c83be31",
+      "source": "prnewswire_financial",
+      "title": "Intelligence For You: Phemex Celebrates 7th Anniversary with the Launch of AI Agent and $500,000 Prize Pool",
+      "summary": "APIA, Samoa, Nov. 30, 2026 /PRNewswire/ -- Phemex, a user-first crypto exchange, celebrated its 7th Anniversary by officially launching the Phemex AI Agent alongside the debut of its 500,000 USDT Lucky Draw. Entering its seventh year of uninterrupted service to over 10 million global...",
+      "url": "https://www.prnewswire.com/news-releases/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500-000-prize-pool-302952339.html",
+      "published_at": "2026-11-30T10:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "e09873937e786f9e",
+      "source": "prnewswire_financial",
+      "title": "L'intelligence \u00e0 votre service : Phemex c\u00e9l\u00e8bre son 7e anniversaire avec le lancement d'un agent d'IA et une dotation de 500 000 dollars",
+      "summary": "APIA, Samoa, 30 novembre 2026 /PRNewswire/ -- Phemex, une plateforme d'\u00e9change de cryptomonnaies ax\u00e9e sur l'utilisateur, a c\u00e9l\u00e9br\u00e9 son 7e anniversaire en lan\u00e7ant officiellement l'agent Phemex AI ainsi que son tirage au sort de 500 000 dollars. Entamant sa septi\u00e8me ann\u00e9e de service...",
+      "url": "https://www.prnewswire.com/news-releases/lintelligence-a-votre-service--phemex-celebre-son-7e-anniversaire-avec-le-lancement-dun-agent-dia-et-une-dotation-de-500-000-dollars-302952350.html",
+      "published_at": "2026-11-30T10:00:00Z",
+      "tickers": [
+        "L"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "5b0d64be0904bc37",
+      "source": "prnewswire_financial",
+      "title": "Intelligentie voor u: Phemex viert zijn 7e verjaardag met de lancering van een AI Agent en een prijzenpot van $ 500.000",
+      "summary": "APIA, Samoa, 30 november 2026 /PRNewswire/ -- Phemex, een cryptobeurs waar de gebruiker centraal staat, heeft zijn 7e verjaardag gevierd met de offici\u00eble lancering van de Phemex AI Agent en de introductie van zijn Lucky Draw ter waarde van 500.000 USDT. Het platform, dat zijn zevende jaar...",
+      "url": "https://www.prnewswire.com/news-releases/intelligentie-voor-u-phemex-viert-zijn-7e-verjaardag-met-de-lancering-van-een-ai-agent-en-een-prijzenpot-van--500-000--302952356.html",
+      "published_at": "2026-11-30T10:00:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:57Z"
+    },
+    {
+      "id": "5afba7c368494fe5",
+      "source": "marketwatch",
+      "title": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+      "summary": "Even though more than half of people feel overwhelmed by their money worries right now, nearly 7 in 10 expect a turnaround in 2027.",
+      "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "published_at": "2026-11-30T05:01:00Z",
+      "tickers": [],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
     {
       "id": "4cd231181ac60ffb",
       "source": "prnewswire",
@@ -421,6 +1387,22 @@
       "scanned_at": "2026-11-29T20:59:36Z"
     },
     {
+      "id": "ed21efe4418e1a5f",
+      "source": "marketwatch",
+      "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+      "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+      "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+      "published_at": "2026-11-29T19:00:00Z",
+      "tickers": [
+        "I"
+      ],
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
       "id": "1caf229ff6a3f844",
       "source": "prnewswire",
       "title": "Shareholders who lost money in shares MNTN, Inc. (NYSE: MNTN) should contact Wolf Haldenstein",
@@ -622,7 +1604,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:40:01Z"
+      "scanned_at": "2026-11-30T12:26:57Z"
     },
     {
       "id": "86f43a7654b59ed7",
@@ -1668,7 +2650,22 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:40:02Z"
+      "scanned_at": "2026-11-30T12:26:58Z"
+    },
+    {
+      "id": "f392980e3f155b0d",
+      "source": "edgar_8k",
+      "title": "8-K - Annovis Bio, Inc. (0001477845) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001104659-26-132551 Size: 210 KB Item 3.01: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477845/000110465926132551/0001104659-26-132551-index.htm",
+      "published_at": "2026-11-27T23:58:02Z",
+      "tickers": [],
+      "company": "Annovis Bio, Inc.",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "c057861897ccb68d",
@@ -1683,6 +2680,21 @@
       "news_side": null,
       "actionable": false,
       "scanned_at": "2026-11-28T09:29:56Z"
+    },
+    {
+      "id": "73e98e08561aad26",
+      "source": "edgar_8k",
+      "title": "8-K - Sunoco LP (0001552275) (Filer)",
+      "summary": "Filed: 2026-11-30 AccNo: 0001193125-26-480465 Size: 1 MB Item 1.01: Entry into a Material Definitive Agreement Item 2.03: Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant Item 9.01: Financial Statements and Exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1552275/000119312526480465/0001193125-26-480465-index.htm",
+      "published_at": "2026-11-27T23:11:51Z",
+      "tickers": [],
+      "company": "Sunoco LP",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": false,
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "a4d47c2598303b1d",
@@ -1799,7 +2811,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "299689776626e6d3",
@@ -1814,7 +2826,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "382d13cb421d6917",
@@ -1843,7 +2855,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "a968c596d7ed39be",
@@ -1858,7 +2870,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "1dc954dc81efe955",
@@ -1887,7 +2899,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "fa10006f406ccf38",
@@ -1902,7 +2914,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "93a98276bb4b1ace",
@@ -1917,7 +2929,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "6d11d52d612773c0",
@@ -1932,7 +2944,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "ec41599a38a2aa63",
@@ -1947,7 +2959,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "151a666fc9ad84b4",
@@ -1962,7 +2974,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "8b2ea6bcb163811f",
@@ -1977,7 +2989,7 @@
       "direction": "bearish",
       "news_side": "short",
       "actionable": true,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "6f59d1d06bbe186f",
@@ -1992,7 +3004,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "c9e8bb987889f218",
@@ -2007,7 +3019,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "01a46f7902f9f01f",
@@ -2022,7 +3034,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "f2f4f2a42fa3a2b4",
@@ -2069,7 +3081,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "a43fb35c31710ff3",
@@ -2084,7 +3096,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "4c9450445b69dbe2",
@@ -2099,7 +3111,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "cb7fd17ac9e649a4",
@@ -2114,7 +3126,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:39:59Z"
+      "scanned_at": "2026-11-30T12:26:56Z"
     },
     {
       "id": "b3a2c3847c13783c",
@@ -3272,7 +4284,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:40:02Z"
+      "scanned_at": "2026-11-30T12:26:58Z"
     },
     {
       "id": "4a5c4f7f3d3cf609",
@@ -3713,7 +4725,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:40:02Z"
+      "scanned_at": "2026-11-30T12:26:58Z"
     },
     {
       "id": "9a3857be51170fb1",
@@ -4030,7 +5042,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:40:01Z"
+      "scanned_at": "2026-11-30T12:26:58Z"
     },
     {
       "id": "eabbe44f8b4f674b",
@@ -4044,7 +5056,7 @@
       "direction": "neutral",
       "news_side": null,
       "actionable": false,
-      "scanned_at": "2026-11-30T02:40:01Z"
+      "scanned_at": "2026-11-30T12:26:58Z"
     },
     {
       "id": "6be58b998dc75a5c",
@@ -4103,801 +5115,6 @@
       "news_side": null,
       "actionable": false,
       "scanned_at": "2026-11-28T17:47:42Z"
-    },
-    {
-      "id": "8b7887792873ebfb",
-      "source": "edgar_8k",
-      "title": "8-K - Mediaco Holding Inc. (0001784254) (Filer)",
-      "summary": "Filed: 2026-11-27 AccNo: 0001784254-26-000056 Size: 145 KB Item 5.02: Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers: Compensatory Arrangements of Certain Officers",
-      "url": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000056/0001784254-26-000056-index.htm",
-      "published_at": "2026-11-27T12:15:39Z",
-      "tickers": [],
-      "company": "Mediaco Holding Inc.",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T18:35:40Z"
-    },
-    {
-      "id": "2eabca9de49145f6",
-      "source": "prnewswire_financial",
-      "title": "Wigiwork Flips Tech Hiring: Engineers Set Their Price, AI Matches the Company, No Agency Commission",
-      "summary": "On the San Francisco marketplace for tech, AI, and fintech talent, candidates stay anonymous until they approve a request, and Wigi IQ, the company's own AI, builds the shortlist. SAN FRANCISCO, Nov. 27, 2026 /PRNewswire/ -- Wigiwork Inc. PBC today announced the launch of Wigiwork , a...",
-      "url": "https://www.prnewswire.com/news-releases/wigiwork-flips-tech-hiring-engineers-set-their-price-ai-matches-the-company-no-agency-commission-302951386.html",
-      "published_at": "2026-11-27T12:00:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T09:29:57Z"
-    },
-    {
-      "id": "dbde53c17d41e45d",
-      "source": "prnewswire_financial",
-      "title": "METALLA ANNOUNCES ADOPTION OF SHAREHOLDER RIGHTS PLAN",
-      "summary": "TSXV: MTA NYSE AMERICAN: MTA VANCOUVER, BC, Nov. 27, 2026 /PRNewswire/ -- Metalla Royalty & Streaming Ltd. (\"Metalla\" or the \"Company\") (NYSE American: MTA) (TSXV: MTA) announces that the board of directors of Metalla (the \"Board\") has approved the adoption of a shareholder rights plan...",
-      "url": "https://www.prnewswire.com/news-releases/metalla-announces-adoption-of-shareholder-rights-plan-302951452.html",
-      "published_at": "2026-11-27T12:00:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T09:29:57Z"
-    },
-    {
-      "id": "aa18c34c99e703e1",
-      "source": "eqs_google",
-      "title": "Deutsche B\u00f6rse AG: Deutsche B\u00f6rse Group Receives Unconditional Clearance of Allfunds Acquisition from European Commission | Ad-hoc - EQS News",
-      "summary": "Deutsche B\u00f6rse AG: Deutsche B\u00f6rse Group Receives Unconditional Clearance of Allfunds Acquisition from European Commission | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOZDJDZURYd3VKNUdFd0pEd0dIenVNeXlDOFRrVEhZX1dhRnh2RVJrMVlPek5MdVk2Q21fbXRaY2Vpd2NNUEIxOF9pSU40OV9uc2gwSVRyRW13WGdiYlY1ZHJGN0NKSUNMcGVhOHNMZXNjVXk0Y1Jzc19TRGYxMWs2Nng3Z29yZExPWHlkQTdPbWx2YXJEWHVDaUZOVWFsVUpfbzlzbHFoOEpVV2xGYy1tMDBlRE00MWY2WVNiOElVVlhvTUNuVmVNenB1MW1VQTJnbzBZQWh6SllfSUg4YWpwbHpiR2NvZ1Nad09jSDg0YnVxUElRTlpKUnVETnVJV0lQX19MSkVieTJqTG5RWC1RX0lCS3ZUQWZnbWk1STlXSlVWMkk?oc=5",
-      "published_at": "2026-11-27T11:49:53Z",
-      "tickers": [
-        "DB1.DE"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "656083d51f5a5491",
-      "source": "prnewswire_financial",
-      "title": "Fire Prevention Materials Market worth $2.61 billion by 2031 - Exclusive Report by MarketsandMarkets\u2122",
-      "summary": "DELRAY BEACH, Fla., Nov. 27, 2026 /PRNewswire/ -- According to MarketsandMarkets\u2122, the Fire Prevention Materials Market is projected to reach USD 2.61 billion by 2031 from USD 1.98 billion in 2026, at a CAGR of 5.7%. Browse 248 market data Tables and 54 Figures spread through 236 Pages...",
-      "url": "https://www.prnewswire.com/news-releases/fire-prevention-materials-market-worth-2-61-billion-by-2031---exclusive-report-by-marketsandmarkets-302951599.html",
-      "published_at": "2026-11-27T11:45:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T09:29:57Z"
-    },
-    {
-      "id": "7863c4e0fbd361e7",
-      "source": "prnewswire_financial",
-      "title": "BingX Introduces Multiple CFD Standard Accounts for More Flexible Strategy Management",
-      "summary": "PANAMA CITY, Nov. 27, 2026 /PRNewswire/ -- BingX, the world's leading multi-asset trading platform, today announced multi-account support for BingX CFD Standard Accounts. The feature allows users to create up to three CFD standard accounts under each BingX CFD main account by default,...",
-      "url": "https://www.prnewswire.com/news-releases/bingx-introduces-multiple-cfd-standard-accounts-for-more-flexible-strategy-management-302951710.html",
-      "published_at": "2026-11-27T11:31:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T09:29:57Z"
-    },
-    {
-      "id": "46a222a732a717d5",
-      "source": "edgar_8k",
-      "title": "8-K - Chaince Digital Holdings Inc. (0001527762) (Filer)",
-      "summary": "Filed: 2026-11-27 AccNo: 0001493152-26-054333 Size: 233 KB Item 8.01: Other Events Item 9.01: Financial Statements and Exhibits",
-      "url": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226054333/0001493152-26-054333-index.htm",
-      "published_at": "2026-11-27T11:10:06Z",
-      "tickers": [],
-      "company": "Chaince Digital Holdings Inc.",
-      "event_type": "fraud_probe",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "scanned_at": "2026-11-27T18:35:40Z"
-    },
-    {
-      "id": "2a33c854344e18a3",
-      "source": "prnewswire_financial",
-      "title": "Stablecoin fees could add 10% to a $20 purchase, research finds ahead of Black Friday",
-      "summary": "New research from Orbital exposes unexpected costs of stablecoin checkout payments for consumers GIBRALTAR, Nov. 27, 2026 /PRNewswire/ -- Customers paying merchants directly from cryptocurrency exchanges could face significant additional costs when using stablecoins, according to new...",
-      "url": "https://www.prnewswire.com/news-releases/stablecoin-fees-could-add-10-to-a-20-purchase-research-finds-ahead-of-black-friday-302951697.html",
-      "published_at": "2026-11-27T11:03:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T01:42:10Z"
-    },
-    {
-      "id": "95161ea19d77c7d4",
-      "source": "cnbc_business",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "published_at": "2026-11-27T11:00:01Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-30T02:40:01Z"
-    },
-    {
-      "id": "6075d7308f937c0f",
-      "source": "prnewswire_financial",
-      "title": "Lufax Announces Extraordinary General Meeting on December 22, 2026",
-      "summary": "SHANGHAI, Nov. 27, 2026 /PRNewswire/ -- Lufax Holding Ltd (\"Lufax\" or the \"Company\") (NYSE: LU and HKEX: 6623), a leading financial services enabler for small business owners in China, today announced that it will hold an extraordinary general meeting of the Company's shareholders (the...",
-      "url": "https://www.prnewswire.com/news-releases/lufax-announces-extraordinary-general-meeting-on-december-22-2026-302951572.html",
-      "published_at": "2026-11-27T11:00:00Z",
-      "tickers": [
-        "LU"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T01:42:10Z"
-    },
-    {
-      "id": "294455c8f7bf80dd",
-      "source": "prnewswire_financial",
-      "title": "ECARX Announces US$20 million Share Repurchase Program",
-      "summary": "LONDON, Nov. 27, 2026 /PRNewswire/ -- ECARX Holdings Inc. (Nasdaq: ECX) (\"ECARX\" or the \"Company\"), a leading global automotive intelligence business, today announced its board of directors has authorized a share repurchase program under which the Company may repurchase up to US$20...",
-      "url": "https://www.prnewswire.com/news-releases/ecarx-announces-us20-million-share-repurchase-program-302951459.html",
-      "published_at": "2026-11-27T11:00:00Z",
-      "tickers": [
-        "ECX",
-        "ECARX"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T01:42:10Z"
-    },
-    {
-      "id": "6482fea7aa09b9a0",
-      "source": "yahoo_eu",
-      "title": "Europas wertvollstes Softwareunternehmen plant offenbar 10.000 Stellenstreichungen",
-      "summary": "SAP erw\u00e4gt laut Berichten mindestens 10.000 Stellenstreichungen im Rahmen einer KI-Restrukturierung, w\u00e4hrend die Aktie bei einer Sicherheitswarnung nachgibt.",
-      "url": "https://de.beincrypto.com/sap-10000-stellenabbau-ai-restrukturierung/?.tsrc=rss",
-      "published_at": "2026-11-27T10:52:25Z",
-      "tickers": [
-        "SAP.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "899023ddea049d51",
-      "source": "prnewswire_financial",
-      "title": "X Financial Reports Third Quarter 2026 Unaudited Financial Results",
-      "summary": "SHENZHEN, China, Nov. 27, 2026 /PRNewswire/ -- X Financial (NYSE: XYF), a leading Chinese fintech platform, today announced its unaudited financial results for the third quarter ended September 30, 2026. This press release should be read in conjunction with the Company's Report on Form...",
-      "url": "https://www.prnewswire.com/news-releases/x-financial-reports-third-quarter-2026-unaudited-financial-results-302951437.html",
-      "published_at": "2026-11-27T10:50:00Z",
-      "tickers": [
-        "XYF",
-        "X"
-      ],
-      "event_type": "earnings",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T18:35:41Z"
-    },
-    {
-      "id": "aac8dce258b343f4",
-      "source": "prnewswire_financial",
-      "title": "Eye Exam Coverage Outside Medicare (2026): What to Know About VSP's Routine Vision Benefits by Better Business Advice",
-      "summary": "NEW YORK, Nov. 27, 2026 /PRNewswire/ -- VSP \u00ae Vision Care offers standalone vision coverage that can help eligible members manage routine eye exam and eyewear expenses not generally covered by Original Medicare*. Through its VSP Individual Vision Plans, including Standard, EasyOptions,...",
-      "url": "https://www.prnewswire.com/news-releases/eye-exam-coverage-outside-medicare-2026-what-to-know-about-vsps-routine-vision-benefits-by-better-business-advice-302951541.html",
-      "published_at": "2026-11-27T10:45:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T18:35:41Z"
-    },
-    {
-      "id": "37735e874ea0c201",
-      "source": "yahoo_eu",
-      "title": "SAP pr\u00fcft laut Medien KI-Umbau mit mindestens 10.000 Stellen",
-      "summary": "Werden die K\u00fcrzungen best\u00e4tigt, k\u00f6nnten sie rund neun Prozent der weltweiten Belegschaft treffen. SAP-Aktien in Frankfurt gaben am Freitagmorgen nach.View on euronews",
-      "url": "https://de.euronews.com/2026/11/27/sap-pruft-laut-medien-ki-umbau-mit-mindestens-10000-stellen?.tsrc=rss",
-      "published_at": "2026-11-27T10:39:27Z",
-      "tickers": [
-        "SAP"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "417153fa222cb858",
-      "source": "prnewswire_financial",
-      "title": "Rapport du DIFC sur l'avenir de la finance : Duba\u00ef s'impose comme une r\u00e9f\u00e9rence mondiale en int\u00e9grant les cinq piliers de la comp\u00e9titivit\u00e9 et en facilitant l'acc\u00e8s aux entreprises, aux capitaux et aux talents",
-      "summary": "DUBA\u00cf, \u00c9AU, 27 novembre 2026 /PRNewswire/ -- Le Centre financier international de Duba\u00ef (DIFC), premier centre financier mondial de la r\u00e9gion du Moyen-Orient, de l'Afrique et de l'Asie du Sud (MEASA), a publi\u00e9 aujourd'hui le quatri\u00e8me et dernier rapport de sa s\u00e9rie \u00ab L'avenir de la...",
-      "url": "https://www.prnewswire.com/news-releases/rapport-du-difc-sur-lavenir-de-la-finance--dubai-simpose-comme-une-reference-mondiale-en-integrant-les-cinq-piliers-de-la-competitivite-et-en-facilitant-lacces-aux-entreprises-aux-capitaux-et-aux-talents-302951684.html",
-      "published_at": "2026-11-27T10:29:00Z",
-      "tickers": [
-        "DIFC",
-        "MEASA"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T18:35:41Z"
-    },
-    {
-      "id": "cb57ac3bab2832be",
-      "source": "eqs_google",
-      "title": "EQS-Adhoc: mVISE AG: mVISE AG resolves on cash capital increase and capital increase against contribution in kind to strengthen its equity base and acquire a stake in 123fahrschule SE - finanzen.ch",
-      "summary": "EQS-Adhoc: mVISE AG: mVISE AG resolves on cash capital increase and capital increase against contribution in kind to strengthen its equity base and acquire a stake in 123fahrschule SE &nbsp;&nbsp; finanzen.ch",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQLW9NOV9Xal9QX3FmWEJlSXdEQUxYUWNmTUkyenVOc0xwY1pMRmM4SXhnSkthc3ZPSnlrV3hXWnJjaXlMVHJHYWQ4aHAzcHpCT2ZJdHNUMUNEMV96WWtpT3RzUjNxR285b0NMM0VVMW4tQVU3Z01tLUF2UmxaM2djUEJWMHJtSDFwVzNtcFRKdGVoTnkzUTY5Ui10RHZUX09MWkV5TXp1VVo4bk1wTjJSV0FmaTZjeWZmMjFMajJfbjdtaEpJQThocTllLWFzemFKc216aGhKQ0l5cFluLTlXQVNqdERNLW5kVzhTcXktcTFra25fNXJ5OEVCOUVHUWI0b29DbkZ5UjdZakpXLUxwNExfN0E0VzdfNmhGTU5ad3pud1dNdHkyOHlMeS1md29RRm9lV2NQWmh4ZXJhdklVemxubVM1RUh6RllHNnpOcExwLXJIX0E?oc=5",
-      "published_at": "2026-11-27T09:50:13Z",
-      "tickers": [
-        "EQS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "mna_deal",
-      "direction": "bullish",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-27T18:06:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "efa24d6746ad7c0c",
-      "source": "prnewswire_financial",
-      "title": "Cheetah Mobile To Report Third Quarter 2026 Financial Results on December 4, 2026",
-      "summary": "BEIJING, Nov. 27, 2026 /PRNewswire/ -- Cheetah Mobile Inc. (\"Cheetah Mobile\" or the \"Company\") (NYSE: CMCM), a China-based IT company with a commitment to AI innovation, today announced that it will report its financial results for the third quarter 2026 before the U.S. market opens on...",
-      "url": "https://www.prnewswire.com/news-releases/cheetah-mobile-to-report-third-quarter-2026-financial-results-on-december-4-2026-302951590.html",
-      "published_at": "2026-11-27T09:30:00Z",
-      "tickers": [
-        "CMCM"
-      ],
-      "event_type": "earnings",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T18:35:41Z"
-    },
-    {
-      "id": "b2dd7bc43f100d0c",
-      "source": "yahoo_eu",
-      "title": "Offenbar Cyberangriff auf Softwareriesen SAP",
-      "summary": "Auf den Softwarekonzern SAP im baden-w\u00fcrttembergischen Walldorf ist offenbar ein Cyberangriff ver\u00fcbt worden.F\u00fcr einen Cyberangriff ist dann anders als in fr\u00fcheren Phasen des Digitalzeitalters kein tieferes Expertenwisssen mehr n\u00f6tig.",
-      "url": "https://de.finance.yahoo.com/nachrichten/offenbar-cyberangriff-softwareriesen-sap-090644625.html?.tsrc=rss",
-      "published_at": "2026-11-27T09:06:44Z",
-      "tickers": [
-        "SAP.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "a6979ccd5e9e113e",
-      "source": "prnewswire_financial",
-      "title": "BBVA Drives its International Growth by Modernizing its Banking Platform with Finastra Universal Banking",
-      "summary": "The bank will implement Essence, Finastra Universal Banking's core banking solution, based on cloud technology and microservices, to accelerate the rollout of new products and strengthen its technological capabilities. MADRID, Nov. 27, 2026 /PRNewswire/ -- The project will cover 13...",
-      "url": "https://www.prnewswire.com/news-releases/bbva-drives-its-international-growth-by-modernizing-its-banking-platform-with-finastra-universal-banking-302950664.html",
-      "published_at": "2026-11-27T09:00:00Z",
-      "tickers": [
-        "BBVA"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T18:35:41Z"
-    },
-    {
-      "id": "efdf12df25f6473f",
-      "source": "prnewswire",
-      "title": "PTLO Investors Have Opportunity to Lead Portillo's Inc. Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Portillo's Inc. (\"Portillo's\" or \"the Company\") (NASDAQ: PTLO) for violations of \u00a7\u00a710(b) and 20(a) of the...",
-      "url": "https://www.prnewswire.com/news-releases/ptlo-investors-have-opportunity-to-lead-portillos-inc-securities-fraud-lawsuit-with-sbs-law-302951542.html",
-      "published_at": "2026-11-27T08:40:00Z",
-      "tickers": [
-        "PTLO"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "8d9f1130681e31e1",
-      "source": "prnewswire",
-      "title": "Portillo's Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - PTLO",
-      "summary": "NEW YORK, Nov. 27, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Portillo's Inc. (\"Portillo's\" or \"the Company\") (NASDAQ: PTLO) for violations of \u00a7\u00a710(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by...",
-      "url": "https://www.prnewswire.com/news-releases/portillos-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--ptlo-302951533.html",
-      "published_at": "2026-11-27T08:39:00Z",
-      "tickers": [
-        "PTLO"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "bf422a215e6624c5",
-      "source": "prnewswire",
-      "title": "KGC Investors Have Opportunity to Lead Kinross Gold Corporation Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Kinross Gold Corporation (\"Kinross\" or \"the Company\") (NYSE: KGC) for violations of \u00a7\u00a710(b) and 20(a) of the...",
-      "url": "https://www.prnewswire.com/news-releases/kgc-investors-have-opportunity-to-lead-kinross-gold-corporation-securities-fraud-lawsuit-with-sbs-law-302951528.html",
-      "published_at": "2026-11-27T08:36:00Z",
-      "tickers": [
-        "KGC"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "18218a0c2ce03b74",
-      "source": "prnewswire",
-      "title": "Lancement au Maroc de l'\u00e9v\u00e9nement consacr\u00e9 au pays invit\u00e9 dans le cadre de la \u00ab 2026 Silk Road Week \u00bb par une grande c\u00e9l\u00e9bration des \u00e9changes entre civilisations",
-      "summary": "RABAT, Maroc, 27 novembre 2026 /PRNewswire/ -- Le 25 novembre, s'est tenu \u00e0 Rabat, au Maroc, l'\u00e9v\u00e9nement de cl\u00f4ture consacr\u00e9 au pays \u00e0 l'honneur de la semaine 2026 Silk Road Week. Sur un mod\u00e8le \u00ab 1 + 4 \u00bb m\u00ealant exposition, spectacle, mode, milieu universitaire et \u00e9ducation sociale,...",
-      "url": "https://www.prnewswire.com/news-releases/lancement-au-maroc-de-levenement-consacre-au-pays-invite-dans-le-cadre-de-la--2026-silk-road-week--par-une-grande-celebration-des-echanges-entre-civilisations-302951633.html",
-      "published_at": "2026-11-27T08:34:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "5851e8a2a98cf5c2",
-      "source": "prnewswire",
-      "title": "O-I Glass, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - OI",
-      "summary": "NEW YORK, Nov. 27, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against O-I Glass, Inc. (\"O-I Glass\" or \"the Company\") (NYSE: OI) for violations of \u00a7\u00a710(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by the U....",
-      "url": "https://www.prnewswire.com/news-releases/o-i-glass-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--oi-302951530.html",
-      "published_at": "2026-11-27T08:26:00Z",
-      "tickers": [
-        "OI",
-        "O"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "59826e0bafd1b173",
-      "source": "prnewswire",
-      "title": "Xiaomi Internet uv\u00e1d\u00ed na trh zna\u010dku UMIADS, aby byl glob\u00e1ln\u00ed r\u016fst skute\u010dn\u011b viditeln\u00fd",
-      "summary": "\u010cCHANG-\u0160A, \u010c\u00edna, 27. listopadu 2026 /PRNewswire/ -- Na konferenci Xiaomi Internet Business Partner Conference 2026, kter\u00e1 se konala 25. listopadu v \u010cchang-\u0161a, p\u0159edstavila Liu Chan, gener\u00e1ln\u00ed \u0159editelka odd\u011blen\u00ed internetov\u00e9ho obchodu spole\u010dnosti Xiaomi, novou glob\u00e1ln\u00ed obchodn\u00ed zna\u010dku UMIADS...",
-      "url": "https://www.prnewswire.com/news-releases/xiaomi-internet-uvadi-na-trh-znaku-umiads-aby-byl-globalni-rst-skuten-viditelny-302951625.html",
-      "published_at": "2026-11-27T08:26:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "31ca5d7f07384bea",
-      "source": "prnewswire",
-      "title": "FRVO Investors Have Opportunity to Lead Fervo Energy Company Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Fervo Energy Company (\"Fervo\" or \"the Company\") (NASDAQ: FRVO) for violations of the federal securities laws....",
-      "url": "https://www.prnewswire.com/news-releases/frvo-investors-have-opportunity-to-lead-fervo-energy-company-securities-fraud-lawsuit-with-sbs-law-302951523.html",
-      "published_at": "2026-11-27T08:25:00Z",
-      "tickers": [
-        "FRVO"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "aee02d385e4e41f1",
-      "source": "prnewswire",
-      "title": "ENSG Investors Have Opportunity to Lead The Ensign Group, Inc. Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against The Ensign Group, Inc. (\"Ensign\" or \"the Company\") (NASDAQ: ENSG) for violations of \u00a7\u00a710(b) and 20(a) of the...",
-      "url": "https://www.prnewswire.com/news-releases/ensg-investors-have-opportunity-to-lead-the-ensign-group-inc-securities-fraud-lawsuit-with-sbs-law-302951526.html",
-      "published_at": "2026-11-27T08:24:00Z",
-      "tickers": [
-        "ENSG"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "1632866d53051705",
-      "source": "prnewswire",
-      "title": "CC Investors Have Opportunity to Lead The Chemours Company Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against The Chemours Company (\"Chemours\" or \"the Company\") (NYSE: CC) for violations of \u00a7\u00a710(b) and 20(a) of the...",
-      "url": "https://www.prnewswire.com/news-releases/cc-investors-have-opportunity-to-lead-the-chemours-company-securities-fraud-lawsuit-with-sbs-law-302951520.html",
-      "published_at": "2026-11-27T08:21:00Z",
-      "tickers": [
-        "CC"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "bc992a734fc8d8cc",
-      "source": "prnewswire",
-      "title": "\u00bfLas bicicletas plegables nunca fueron para todos? DAHON lo soluciona",
-      "summary": "SACRAMENTO, California, 27 de noviembre de 2026 /PRNewswire/ -- Durante m\u00e1s de cuarenta a\u00f1os, DAHON ha ofrecido una libertad que se adapta a un n\u00famero cada vez mayor de ciclistas. Detr\u00e1s de esa misi\u00f3n se encuentra el fundador y consejero delegado, el doctor David Hon, cuya trayectoria...",
-      "url": "https://www.prnewswire.com/news-releases/las-bicicletas-plegables-nunca-fueron-para-todos-dahon-lo-soluciona-302951622.html",
-      "published_at": "2026-11-27T08:20:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "67ab085f49747845",
-      "source": "prnewswire",
-      "title": "Breathcare's 'teeheehee' Expands Skincare Choices with Oat-Cica Line and Toner Pads",
-      "summary": "From soothing and moisturizing to hydrating pores and firmness care; company pursues listings on online retail channels in the U.S. and Japan SEOUL, South Korea, Nov. 27, 2026 /PRNewswire/ -- teeheehee, the skincare brand of Breathcare Co., Ltd. (CEO Yoon-ju Lee), is expanding its product...",
-      "url": "https://www.prnewswire.com/news-releases/breathcares-teeheehee-expands-skincare-choices-with-oat-cica-line-and-toner-pads-302951623.html",
-      "published_at": "2026-11-27T08:20:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "e3d31b2c624cf746",
-      "source": "prnewswire",
-      "title": "CCB Investors Have Opportunity to Lead Coastal Financial Corporation Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Coastal Financial Corporation (\"Coastal\" or \"the Company\") (NASDAQ: CCB) for violations of \u00a7\u00a710(b) and 20(a)...",
-      "url": "https://www.prnewswire.com/news-releases/ccb-investors-have-opportunity-to-lead-coastal-financial-corporation-securities-fraud-lawsuit-with-sbs-law-302951518.html",
-      "published_at": "2026-11-27T08:19:00Z",
-      "tickers": [
-        "CCB"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "6e5b3d3e384a414d",
-      "source": "prnewswire",
-      "title": "FLNC Investors Have Opportunity to Lead Fluence Energy, Inc. Securities Fraud Lawsuit with SBS Law",
-      "summary": "LOS ANGELES, Nov. 27, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Fluence Energy, Inc. (\"Fluence\" or \"the Company\") (NASDAQ: FLNC) for violations of \u00a7\u00a710(b) and 20(a) of the...",
-      "url": "https://www.prnewswire.com/news-releases/flnc-investors-have-opportunity-to-lead-fluence-energy-inc-securities-fraud-lawsuit-with-sbs-law-302951521.html",
-      "published_at": "2026-11-27T08:17:00Z",
-      "tickers": [
-        "FLNC"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "9efed8febabefd8e",
-      "source": "prnewswire",
-      "title": "Vietnam's Vinaseed Seeks Partners in Seed Development and Commercialization at ASC 2026",
-      "summary": "As the only Vietnamese exhibitor, Vinaseed brings rice, corn and vegetable varieties to Antalya, offering opportunities to connect research with production, processing and market development. ANTALYA, Turkey, Nov. 27, 2026 /PRNewswire/ -- Vietnam National Seed Group (Vinaseed) will...",
-      "url": "https://www.prnewswire.com/news-releases/vietnams-vinaseed-seeks-partners-in-seed-development-and-commercialization-at-asc-2026-302951621.html",
-      "published_at": "2026-11-27T08:15:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "07681558644861b3",
-      "source": "prnewswire",
-      "title": "Qfin Holdings, Inc. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - QFIN",
-      "summary": "NEW YORK, Nov. 27, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Qfin Holdings, Inc. (\"Qfin\" or \"the Company\") (NASDAQ: QFIN) for for violations of \u00a7\u00a710(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder...",
-      "url": "https://www.prnewswire.com/news-releases/qfin-holdings-inc-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--qfin-302951516.html",
-      "published_at": "2026-11-27T08:14:00Z",
-      "tickers": [
-        "QFIN"
-      ],
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "359fb9a1bd1f5d11",
-      "source": "prnewswire",
-      "title": "Lead Intelligent es reconocida en el informe del Pacto Mundial de la ONU",
-      "summary": "- Lead Intelligent es reconocida en el informe del Pacto Mundial de la ONU por sus pr\u00e1cticas de globalizaci\u00f3n, impulsando la transici\u00f3n verde global a trav\u00e9s de la fabricaci\u00f3n de equipos avanzados WUXI, China, 27 de noviembre de 2026 /PRNewswire/ -- Se ha dado a conocer reciente el...",
-      "url": "https://www.prnewswire.com/news-releases/lead-intelligent-es-reconocida-en-el-informe-del-pacto-mundial-de-la-onu-302951618.html",
-      "published_at": "2026-11-27T08:12:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "417a29d803ab4e0b",
-      "source": "prnewswire",
-      "title": "Lead Intelligent wird im Bericht des UN Global Compact f\u00fcr seine Globalisierungspraktiken gew\u00fcrdigt, die den globalen \u00f6kologischen Wandel durch fortschrittliche Anlagenfertigung vorantreiben",
-      "summary": "WUXI, China, 27. November 2026 /PRNewswire/ -- Der Bericht 2026 \u00fcber die Globalisierung chinesischer b\u00f6rsennotierter Unternehmen, der gemeinsam vom UN Global Compact (UNGC) und dem chinesischen Verband b\u00f6rsennotierter Unternehmen ver\u00f6ffentlicht wurde, ist k\u00fcrzlich erschienen. Lead...",
-      "url": "https://www.prnewswire.com/news-releases/lead-intelligent-wird-im-bericht-des-un-global-compact-fur-seine-globalisierungspraktiken-gewurdigt-die-den-globalen-okologischen-wandel-durch-fortschrittliche-anlagenfertigung-vorantreiben-302951616.html",
-      "published_at": "2026-11-27T08:10:00Z",
-      "tickers": [
-        "UNGC"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "de35c3a58a8e543a",
-      "source": "prnewswire",
-      "title": "Lead Intelligent reconnue dans le rapport du Pacte mondial des Nations Unies pour ses pratiques de mondialisation, contribuant \u00e0 la transition \u00e9cologique mondiale gr\u00e2ce \u00e0 la fabrication d'\u00e9quipements de pointe",
-      "summary": "WUXI, Chine, 27 novembre 2026 /PRNewswire/ -- Le rapport 2026 sur la mondialisation des soci\u00e9t\u00e9s chinoises cot\u00e9es en bourse, publi\u00e9 conjointement par le Pacte mondial des Nations Unies (UNGC) et l'Association chinoise des soci\u00e9t\u00e9s publiques, a \u00e9t\u00e9 r\u00e9cemment publi\u00e9. Lead Intelligent a \u00e9t\u00e9...",
-      "url": "https://www.prnewswire.com/news-releases/lead-intelligent-reconnue-dans-le-rapport-du-pacte-mondial-des-nations-unies-pour-ses-pratiques-de-mondialisation-contribuant-a-la-transition-ecologique-mondiale-grace-a-la-fabrication-dequipements-de-pointe-302951615.html",
-      "published_at": "2026-11-27T08:08:00Z",
-      "tickers": [
-        "UNGC"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "ef1bd88b7a9d67eb",
-      "source": "prnewswire",
-      "title": "LORZOR's Black Friday Gift Picks Feature Leather Wallets He'll Use Every Day",
-      "summary": "LOS ANGELES, CHICAGO and DALLAS, Nov. 27, 2026 /PRNewswire/ -- LORZOR is a leather-led brand creating wallets and everyday carry goods for men. For Black Friday 2026, it announces its biggest sale of the year, led by the 1979 leather pop-up wallet series, with up to 62% off selected...",
-      "url": "https://www.prnewswire.com/news-releases/lorzors-black-friday-gift-picks-feature-leather-wallets-hell-use-every-day-302951614.html",
-      "published_at": "2026-11-27T08:06:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "105dcbeb9d1fef56",
-      "source": "prnewswire",
-      "title": "DoGo Power p\u0159edstavila na GENERA 2026 v Madridu ukl\u00e1d\u00e1n\u00ed energie (ESS) podporuj\u00edc\u00ed tvorbu inteligentn\u00edch s\u00edt\u00ed",
-      "summary": "MADRID, 27. listopadu 2026 /PRNewswire/ -- Spole\u010dnost DoGo Power p\u0159edstavila na veletrhu GENERA 2026 v Madridu ve \u0160pan\u011blsku sv\u00e9 syst\u00e9my pro ukl\u00e1d\u00e1n\u00ed energie (ESS) tvo\u0159\u00edc\u00ed inteligentn\u00ed s\u00edt\u011b a \u0159e\u0161en\u00ed pro komer\u010dn\u00ed a pr\u016fmyslov\u00e9 aplikace i aplikace na \u00farovni energetick\u00fdch spole\u010dnost\u00ed a...",
-      "url": "https://www.prnewswire.com/news-releases/dogo-power-pedstavila-na-genera-2026-v-madridu-ukladani-energie-ess-podporujici-tvorbu-inteligentnich-siti-302951613.html",
-      "published_at": "2026-11-27T08:06:00Z",
-      "tickers": [
-        "ESS"
-      ],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "912b073154b7d836",
-      "source": "yahoo_eu",
-      "title": "Umbau f\u00fcr KI: SAP erw\u00e4gt Abbau von mindestens 10.000 Stellen \u2014 Kreise",
-      "summary": "Der Umbau f\u00fcr das KI-Zeitalter k\u00f6nnte SAP mindestens 10.000 Jobs kosten. Dem Vernehmen nach bereitet der Softwarekonzern Restrukturierungsma\u00dfnahmen vor, die mit einem umfangreichen Stellenabbau einhergehen. Sie w\u00fcrden mindestens 9% der weltweiten Belegschaft betreffen, wie Bloomberg von mit der Angelegenheit vertrauten Personen erfuhr.",
-      "url": "https://de.finance.yahoo.com/nachrichten/umbau-f%C3%BCr-ki-sap-erw%C3%A4gt-062138788.html?.tsrc=rss",
-      "published_at": "2026-11-27T06:21:38Z",
-      "tickers": [
-        "SAP.DE",
-        "ABBN.SW"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "65ec392c8cdb64b6",
-      "source": "yahoo_eu",
-      "title": "Bulli und R\u00fcstung? Lies' Pl\u00e4ne f\u00fcr VW in Hannover",
-      "summary": "Mit der R\u00fcckkehr des Bullis will Niedersachsens Ministerpr\u00e4sident Olaf Lies unter anderem den VW-Standort Hannover fit f\u00fcr die Zukunft machen. Dazu brauche es in dem Werk im Nordwesten der Landeshauptstadt auch Aufgaben ohne VW-Bezug - etwa R\u00fcstung, sagte Lies der \"Hannoverschen Allgemeinen Zeitung\". Ein Vorbild k\u00f6nne das VW-Werk Osnabr\u00fcck sein, das schrittweise an das Land Niedersachsen verkauft und dann erst einmal R\u00fcstungsstandort werden soll.",
-      "url": "https://de.finance.yahoo.com/nachrichten/bulli-r%C3%BCstung-lies-pl%C3%A4ne-f%C3%BCr-061730420.html?.tsrc=rss",
-      "published_at": "2026-11-27T06:17:30Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "60ad8474427a2019",
-      "source": "marketwatch",
-      "title": "Is the stock market open on Black Friday?",
-      "summary": "Here\u2019s how the day after Thanksgiving will affect trading on Wall Street",
-      "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-black-friday-0a735c45?mod=mw_rss_topstories",
-      "published_at": "2026-11-27T05:01:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:21Z"
-    },
-    {
-      "id": "adb5ed7c9c4393f1",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC presentar\u00e1 una d\u00e9cada de experiencia en miner\u00eda y gesti\u00f3n integral de activos en Blockchain Life 2026",
-      "summary": "DUB\u00c1I, EAU, 26 de noviembre de 2026 /PRNewswire/ -- ViaBTC, un pool de miner\u00eda de criptomonedas l\u00edder a nivel mundial, va a participar en Blockchain Life 2026 los d\u00edas 1 y 2 de diciembre en el Festival Arena de Dub\u00e1i. Tras recibir el reconocimiento como \"Pool de Miner\u00eda del A\u00f1o\" en...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-presentara-una-decada-de-experiencia-en-mineria-y-gestion-integral-de-activos-en-blockchain-life-2026-302951456.html",
-      "published_at": "2026-11-27T04:01:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "f97685bd1513b53b",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC predstav\u00ed na konferencii Blockchain Life 2026 desa\u0165ro\u010die odborn\u00fdch znalost\u00ed v oblasti \u0165a\u017eby kryptomien a komplexnej spr\u00e1vy akt\u00edv",
-      "summary": "DUBAJ, SAE, 27. novembra 2026 /PRNewswire/ -- ViaBTC, popredn\u00fd glob\u00e1lny pool na \u0165a\u017ebu kryptomien, sa z\u00fa\u010dastn\u00ed konferencie Blockchain Life 2026, ktor\u00e1 sa bude kona\u0165 1. \u2013 2. decembra vo Festival Arena v Dubaji. Po tom, \u010do bola spolo\u010dnos\u0165 na konferencii Blockchain Life 2025 ocenen\u00e1 ako...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-predstavi-na-konferencii-blockchain-life-2026-desaroie-odbornych-znalosti-v-oblasti-aby-kryptomien-a-komplexnej-spravy-aktiv-302951321.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "e32e2fcb1b66b918",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC poka\u017ce podczas Blockchain Life 2026 do\u015bwiadczenie zdobyte przez dekad\u0119 dzia\u0142alno\u015bci oraz kompleksowe rozwi\u0105zania do zarz\u0105dzania aktywami",
-      "summary": "DUBAJ, ZEA, 27 listopada 2026 r. /PRNewswire/ -- ViaBTC, jedna z czo\u0142owych na \u015bwiecie pul wydobywczych kryptowalut, we\u017amie udzia\u0142 w Blockchain Life 2026, kt\u00f3re odb\u0119dzie si\u0119 1-2 grudnia w Festival Arena w Dubaju. Po zdobyciu tytu\u0142u \u201eMining Pool of the Year\" (\u201ePula wydobywcza roku\") podczas...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-pokae-podczas-blockchain-life-2026-dowiadczenie-zdobyte-przez-dekad-dziaalnoci-oraz-kompleksowe-rozwizania-do-zarzdzania-aktywami-302951278.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "82fc97828e0146bc",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC pr\u00e9sentera une d\u00e9cennie d'expertise dans le minage et une solution de gestion d'actifs int\u00e9gr\u00e9e lors de Blockchain Life 2026",
-      "summary": "DUBA\u00cf, EAU, 27 novembre 2026 /PRNewswire/ -- ViaBTC, l'un des principaux pools mondiaux de minage de cryptomonnaies, participera \u00e0 l'\u00e9v\u00e9nement \u00ab Blockchain Life 2026 \u00bb, qui se tiendra les 1er et 2 d\u00e9cembre au Festival Arena de Duba\u00ef. Apr\u00e8s avoir \u00e9t\u00e9 nomm\u00e9e \u00ab Pool minier de l'ann\u00e9e \u00bb \u00e0...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-presentera-une-decennie-dexpertise-dans-le-minage-et-une-solution-de-gestion-dactifs-integree-lors-de-blockchain-life-2026-302951382.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "7808f62e0ae40f2b",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC pr\u00e4sentiert auf der Blockchain Life 2026 ein Jahrzehnt Erfahrung im Mining und umfassendes Asset-Management.",
-      "summary": "DUBAI, VAE, 26. November 2026 /PRNewswire/ -- ViaBTC, ein f\u00fchrender globaler Kryptow\u00e4hrungs-Mining-Pool, wird am 1. und 2. Dezember an der Blockchain Life 2026 in der Festival Arena in Dubai teilnehmen. Nachdem ViaBTC auf der Blockchain Life 2025 als \u201eMining Pool des Jahres\" ausgezeichnet...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-prasentiert-auf-der-blockchain-life-2026-ein-jahrzehnt-erfahrung-im-mining-und-umfassendes-asset-management-302951234.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "e4e1255a00a0e338",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC to Showcase a Decade of Mining Expertise and One-Stop Asset Management at Blockchain Life 2026",
-      "summary": "DUBAI, UAE, Nov. 27, 2026 /PRNewswire/ -- ViaBTC, a leading global cryptocurrency mining pool, will participate in Blockchain Life 2026 on December 1\u20132 at Festival Arena in Dubai. Following its recognition as \"Mining Pool of the Year\" at Blockchain Life 2025, ViaBTC returns to discuss...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-to-showcase-a-decade-of-mining-expertise-and-one-stop-asset-management-at-blockchain-life-2026-302951179.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "2e5bba8c0c303874",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC to Showcase a Decade of Mining Expertise and One-Stop Asset Management at Blockchain Life 2026",
-      "summary": "DUBAI, UAE, Nov. 26, 2026 /PRNewswire/ -- ViaBTC, a leading global cryptocurrency mining pool, will participate in Blockchain Life 2026 on December 1\u20132 at Festival Arena in Dubai. Following its recognition as \"Mining Pool of the Year\" at Blockchain Life 2025, ViaBTC returns to discuss...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-to-showcase-a-decade-of-mining-expertise-and-one-stop-asset-management-at-blockchain-life-2026-302951148.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
-    },
-    {
-      "id": "4595fc0b5cb0f314",
-      "source": "prnewswire_financial",
-      "title": "ViaBTC p\u0159edstav\u00ed na konferenci Blockchain Life 2026 deset let zku\u0161enost\u00ed v oblasti t\u011b\u017eby kryptom\u011bn a komplexn\u00ed spr\u00e1vu aktiv",
-      "summary": "DUBAJ, Spojen\u00e9 arabsk\u00e9 emir\u00e1ty, 27. listopadu 2026 /PRNewswire/ -- ViaBTC, p\u0159edn\u00ed glob\u00e1ln\u00ed t\u011b\u017eebn\u00ed pool kryptom\u011bn, se z\u00fa\u010dastn\u00ed konference Blockchain Life 2026, kter\u00e1 se bude konat 1. a 2. prosince ve Festival Arena v Dubaji. Pot\u00e9, co byla na konferenci Blockchain Life 2025 ocen\u011bna jako...",
-      "url": "https://www.prnewswire.com/news-releases/viabtc-pedstavi-na-konferenci-blockchain-life-2026-deset-let-zkuenosti-v-oblasti-tby-kryptomn-a-komplexni-spravu-aktiv-302951262.html",
-      "published_at": "2026-11-27T03:21:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-27T08:49:19Z"
     }
   ]
 }
