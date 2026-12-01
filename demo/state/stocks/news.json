@@ -1,9 +1,9 @@
 {
   "mode": "paper",
-  "as_of": "2026-12-01T03:05:52Z",
+  "as_of": "2026-12-01T10:28:44Z",
   "as_of_et": "2026-11-30 22:05 ET",
   "rolling_hours": 72,
-  "n_items": 303,
+  "n_items": 300,
   "n_actionable": 23,
   "n_with_ticker": 104,
   "sources": [
@@ -13,7 +13,9 @@
     "cnbc_finance",
     "marketwatch",
     "marketwatch_realtime",
-    "edgar_8k"
+    "edgar_8k",
+    "edgar_424b",
+    "edgar_sc_to"
   ],
   "errors": [],
   "note": "Paper news feed. Keyword tagging is heuristic. Shorts have no borrow model. RSS/EDGAR can lag minutes\u2013hours.",
@@ -4626,50 +4628,6 @@
       "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
       "published_at": "2026-11-28T05:42:00Z",
       "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T09:29:56Z"
-    },
-    {
-      "id": "b3ab7c61f148f9b3",
-      "source": "prnewswire_financial",
-      "title": "Binance Secures In-Principle Approval in Gelephu Mindfulness City, Plans Asia Hub in Bhutan",
-      "summary": "The regulatory milestone marks a major step toward Binance establishing an Asia hub in Gelephu Mindfulness City, alongside commitments to create jobs and strengthen Bhutan's digital-asset capabilities BANGKOK, Nov. 28, 2026 /PRNewswire/ -- Binance, the leading global financial platform...",
-      "url": "https://www.prnewswire.com/news-releases/binance-secures-in-principle-approval-in-gelephu-mindfulness-city-plans-asia-hub-in-bhutan-302951995.html",
-      "published_at": "2026-11-28T05:42:00Z",
-      "tickers": [],
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-30T02:40:00Z"
-    },
-    {
-      "id": "7319271fde7c5098",
-      "source": "prnewswire",
-      "title": "Labor & Employment Law Firm Zakay Law Group APLC Files a Class Action Lawsuit Against My Tutoring Partners, Alleging Failure to Pay Overtime Wages",
-      "summary": "The lawsuit alleges My Tutoring Partners violated the California Labor Code by failing to provide all wages due. SAN FRANCISCO, Nov. 27, 2026 /PRNewswire/ -- The San Francisco labor law attorneys, at Zakay Law Group, APLC, filed a class action complaint against HTP Services LLC dba My...",
-      "url": "https://www.prnewswire.com/news-releases/labor--employment-law-firm-zakay-law-group-aplc-files-a-class-action-lawsuit-against-my-tutoring-partners-alleging-failure-to-pay-overtime-wages-302949049.html",
-      "published_at": "2026-11-28T04:24:00Z",
-      "tickers": [],
-      "event_type": "lawsuit",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": false,
-      "scanned_at": "2026-11-28T09:29:56Z"
-    },
-    {
-      "id": "9e813ef1c5f85118",
-      "source": "prnewswire",
-      "title": "PHZED Introduces Azubah, a Handmade Plush Fish That Speaks Hope",
-      "summary": "ORLANDO, Fla., Nov. 27, 2026 /PRNewswire/ -- Press her tail, and Azubah speaks. The handmade plush fish from Orlando-based PHZED holds nine original inspirational quotes. She carries the name of founder Glenn D. Glasgow's late mother. Azubah sells for $29.95 at phzed.com. Glasgow, an...",
-      "url": "https://www.prnewswire.com/news-releases/phzed-introduces-azubah-a-handmade-plush-fish-that-speaks-hope-302951983.html",
-      "published_at": "2026-11-28T03:22:00Z",
-      "tickers": [
-        "PHZED"
-      ],
       "event_type": "other",
       "direction": "neutral",
       "news_side": null,
