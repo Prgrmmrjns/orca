@@ -758,9 +758,9 @@
   "stop_loss": 0.08,
   "prefer_open": false,
   "max_open": 6,
-  "last_run": "2026-12-01T09:25:22Z",
+  "last_run": "2026-12-01T09:59:34Z",
   "last_reason": "engine[news_event]: auto=0 ingested=0 fills=0 closed=0 open=1 session=pre",
-  "eur_usd": 1.0918222665786743,
+  "eur_usd": 1.0920606851577759,
   "false_positives": [
     {
       "ticker": "NVDA",

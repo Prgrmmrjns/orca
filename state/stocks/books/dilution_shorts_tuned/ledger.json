@@ -352,7 +352,7 @@
   "stop_loss": null,
   "prefer_open": true,
   "max_open": 8,
-  "last_run": "2026-12-01T09:25:25Z",
+  "last_run": "2026-12-01T09:59:34Z",
   "last_reason": "engine[dilution_shorts_tuned]: auto=0 ingested=0 fills=0 closed=0 open=0 session=pre",
   "max_per_ticker": 1,
   "max_gross_exposure_pct": 0.4,
@@ -361,7 +361,7 @@
   "sizing": "fixed",
   "score_ref": 10.0,
   "strategy_config_path": "config/strategies/dilution_shorts_tuned.yaml",
-  "eur_usd": 1.0918222665786743,
+  "eur_usd": 1.0920606851577759,
   "extended_hours_extra_slippage_pct": 0.0,
   "allow_extended_hours": false
 }
