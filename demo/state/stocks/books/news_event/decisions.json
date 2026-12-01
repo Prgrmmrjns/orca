@@ -831,7 +831,38 @@
       "agent": "rule:news_event",
       "prefer_open": false,
       "decided_at": "2026-12-01T03:39:27Z",
-      "status": "pending"
+      "status": "closed",
+      "fill": {
+        "ticker": "FFR",
+        "side": "long",
+        "entry_day": "2026-12-01",
+        "exit_day": "2026-12-01",
+        "entry_usd": 0.56,
+        "exit_usd": 0.5152,
+        "shares": 97.035704,
+        "hold_days": 2,
+        "exit_reason": "stop_loss",
+        "entry_session": "open",
+        "exit_session": "pre",
+        "session": "pre",
+        "entry_cost_eur": 0.2489,
+        "exit_cost_eur": 0.2289,
+        "entry_cost_pct": 0.005,
+        "exit_cost_pct": 0.005,
+        "pnl_eur": -4.46,
+        "pnl_pct_net": -9.0,
+        "reason": "[news_event/bullish_news_long] event=mna_deal surprise=None gap=None guidance=none headline=FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in Rob \u2192 long 2d",
+        "rule_tags": [
+          "news_event",
+          "bullish_news_long",
+          "news_event",
+          "mna_deal"
+        ],
+        "rule_name": "bullish_news_long",
+        "decision_id": "news_event-FFR-2026-12-01T03:39:27Z-878e79",
+        "book_id": "news_event",
+        "closed_at": "2026-12-01T09:23:56Z"
+      }
     },
     {
       "id": "news_event-FF-2026-12-01T03:39:27Z-6fb58b",
@@ -862,8 +893,56 @@
       "agent": "rule:news_event",
       "prefer_open": false,
       "decided_at": "2026-12-01T03:39:27Z",
+      "status": "filled",
+      "fill": {
+        "time": "2026-12-01T09:23:56Z",
+        "ticker": "FF",
+        "side": "buy",
+        "price_usd": 2.86,
+        "shares": 18.976521,
+        "notional_eur": 49.71,
+        "cost_eur": 0.2485,
+        "cost_pct": 0.005,
+        "session": "open",
+        "quote_fx": 1.0918222665786743,
+        "reason": "[news_event/bullish_news_long] event=mna_deal surprise=None gap=None guidance=none headline=FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in Rob \u2192 long 2d",
+        "note": "filled at regular-session open",
+        "decision_id": "news_event-FF-2026-12-01T03:39:27Z-6fb58b",
+        "book_id": "news_event"
+      }
+    },
+    {
+      "id": "news_event-LIND-2026-12-01T09:24:31Z-b73039",
+      "book_id": "news_event",
+      "ticker": "LIND",
+      "side": "long",
+      "size": 0.05,
+      "hold": 2,
+      "reason": "[news_event/bullish_news_long] event=acquisition_target surprise=None gap=None guidance=none headline=Lindblad Expeditions Announces Agreement to be Acquired by Advance \u2192 long 2d",
+      "confidence": 1.0,
+      "stop_loss": 0.08,
+      "take_profit": null,
+      "trailing_stop": null,
+      "exit_at_close": false,
+      "delay_minutes": 0,
+      "rule_name": "bullish_news_long",
+      "rule_tags": [
+        "news_event",
+        "bullish_news_long",
+        "news_event",
+        "acquisition_target",
+        "news_long"
+      ],
+      "surprise_pct": null,
+      "gap_pct": null,
+      "guidance": "none",
+      "news_event_type": "acquisition_target",
+      "news_id": "068a9546a54b5af8",
+      "agent": "rule:news_event",
+      "prefer_open": false,
+      "decided_at": "2026-12-01T09:24:31Z",
       "status": "pending"
     }
   ],
-  "updated_at": "2026-12-01T03:39:27Z"
+  "updated_at": "2026-12-01T09:24:32Z"
 }

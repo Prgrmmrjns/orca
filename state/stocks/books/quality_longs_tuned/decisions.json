@@ -535,7 +535,23 @@
       "agent": "rule:quality_longs_tuned",
       "prefer_open": true,
       "decided_at": "2026-12-01T03:39:32Z",
-      "status": "pending"
+      "status": "filled",
+      "fill": {
+        "time": "2026-12-01T09:24:01Z",
+        "ticker": "FFR",
+        "side": "buy",
+        "price_usd": 0.56,
+        "shares": 98.357588,
+        "notional_eur": 50.45,
+        "cost_eur": 0.2522,
+        "cost_pct": 0.005,
+        "session": "open",
+        "quote_fx": 1.0918222665786743,
+        "reason": "[quality_longs_tuned/quality_longs] event=mna_deal surprise=None gap=None guidance=none headline=FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in Rob \u2192 long 5d",
+        "note": "filled at regular-session open",
+        "decision_id": "quality_longs_tuned-FFR-2026-12-01T03:39:32Z-ffa652",
+        "book_id": "quality_longs_tuned"
+      }
     },
     {
       "id": "quality_longs_tuned-FF-2026-12-01T03:39:32Z-46bed7",
@@ -566,7 +582,23 @@
       "agent": "rule:quality_longs_tuned",
       "prefer_open": true,
       "decided_at": "2026-12-01T03:39:32Z",
-      "status": "pending"
+      "status": "filled",
+      "fill": {
+        "time": "2026-12-01T09:24:01Z",
+        "ticker": "FF",
+        "side": "buy",
+        "price_usd": 2.86,
+        "shares": 19.23516,
+        "notional_eur": 50.39,
+        "cost_eur": 0.2519,
+        "cost_pct": 0.005,
+        "session": "open",
+        "quote_fx": 1.0918222665786743,
+        "reason": "[quality_longs_tuned/quality_longs] event=mna_deal surprise=None gap=None guidance=none headline=FF EAI Robotics Ecosystem (FFR) Announces FF OmniMind Ranks No. 1 Overall in Rob \u2192 long 5d",
+        "note": "filled at regular-session open",
+        "decision_id": "quality_longs_tuned-FF-2026-12-01T03:39:32Z-46bed7",
+        "book_id": "quality_longs_tuned"
+      }
     },
     {
       "id": "quality_longs_tuned-LIND-2026-12-01T03:39:32Z-d6da5f",
@@ -598,7 +630,23 @@
       "agent": "rule:quality_longs_tuned",
       "prefer_open": true,
       "decided_at": "2026-12-01T03:39:32Z",
-      "status": "pending"
+      "status": "filled",
+      "fill": {
+        "time": "2026-12-01T09:24:02Z",
+        "ticker": "LIND",
+        "side": "buy",
+        "price_usd": 40.330002,
+        "shares": 1.361096,
+        "notional_eur": 50.28,
+        "cost_eur": 0.2514,
+        "cost_pct": 0.005,
+        "session": "open",
+        "quote_fx": 1.0918222665786743,
+        "reason": "[quality_longs_tuned/quality_longs] event=acquisition_target surprise=None gap=None guidance=none headline=Lindblad Expeditions Announces Agreement to be Acquired by Advance \u2192 long 5d",
+        "note": "filled at regular-session open",
+        "decision_id": "quality_longs_tuned-LIND-2026-12-01T03:39:32Z-d6da5f",
+        "book_id": "quality_longs_tuned"
+      }
     },
     {
       "id": "quality_longs_tuned-SJE-2026-12-01T03:39:33Z-ccd53f",
