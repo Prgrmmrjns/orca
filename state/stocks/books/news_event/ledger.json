@@ -10,8 +10,8 @@
   "start_date": "2026-11-10",
   "start_capital_eur": 1000.0,
   "eur_usd_start": 1.1154489517211914,
-  "cash_eur": 940.9834586162157,
-  "equity_eur": 988.78,
+  "cash_eur": 891.3409811162157,
+  "equity_eur": 987.48,
   "positions": {
     "FF": {
       "ticker": "FF",
@@ -46,9 +46,47 @@
       ],
       "decision_id": "news_event-FF-2026-12-01T03:39:27Z-6fb58b",
       "book_id": "news_event",
-      "mark_usd": 2.75,
-      "mark_eur": 2.5187,
-      "unrealized_pnl_pct": -3.8462
+      "mark_usd": 2.700000047683716,
+      "mark_eur": 2.4729,
+      "unrealized_pnl_pct": -5.5944
+    },
+    "LIND": {
+      "ticker": "LIND",
+      "side": "long",
+      "shares": 1.325515,
+      "entry_usd": 40.509998,
+      "entry_eur": 37.265149,
+      "quote_fx": 1.087074637413025,
+      "entry_notional_eur": 49.4,
+      "entry_cost_eur": 0.247,
+      "entry_cost_pct": 0.005,
+      "size": 0.05,
+      "entry_day": "2026-12-02",
+      "entry_time": "2026-12-02T11:39:42Z",
+      "entry_session": "open",
+      "session": "open",
+      "exit_day": "2026-12-04",
+      "hold_days": 2,
+      "stop_loss": 0.08,
+      "take_profit": null,
+      "trailing_stop": null,
+      "exit_at_close": false,
+      "trail_extreme": 40.63999938964844,
+      "rule_name": "bullish_news_long",
+      "reason": "[news_event/bullish_news_long] event=acquisition_target surprise=None gap=None guidance=none headline=Lindblad Expeditions Announces Agreement to be Acquired by Advance \u2192 long 2d",
+      "confidence": 1.0,
+      "rule_tags": [
+        "news_event",
+        "bullish_news_long",
+        "news_event",
+        "acquisition_target",
+        "news_long"
+      ],
+      "decision_id": "news_event-LIND-2026-12-01T09:24:31Z-b73039",
+      "book_id": "news_event",
+      "mark_usd": 40.36000061035156,
+      "mark_eur": 37.1272,
+      "unrealized_pnl_pct": -0.3703
     }
   },
   "pending": [
@@ -152,32 +190,6 @@
       ],
       "prefer_open": false,
       "decided_at": "2026-11-24T22:56:58Z",
-      "status": "pending",
-      "book_id": "news_event"
-    },
-    {
-      "id": "news_event-LIND-2026-12-01T09:24:31Z-b73039",
-      "ticker": "LIND",
-      "side": "long",
-      "size": 0.05,
-      "hold_days": 2,
-      "stop_loss": 0.08,
-      "take_profit": null,
-      "trailing_stop": null,
-      "exit_at_close": false,
-      "delay_minutes": 0,
-      "rule_name": "bullish_news_long",
-      "reason": "[news_event/bullish_news_long] event=acquisition_target surprise=None gap=None guidance=none headline=Lindblad Expeditions Announces Agreement to be Acquired by Advance \u2192 long 2d",
-      "confidence": 1.0,
-      "rule_tags": [
-        "news_event",
-        "bullish_news_long",
-        "news_event",
-        "acquisition_target",
-        "news_long"
-      ],
-      "prefer_open": false,
-      "decided_at": "2026-12-01T09:24:31Z",
       "status": "pending",
       "book_id": "news_event"
     }
@@ -662,6 +674,13 @@
       "spy_eur": 1003.18,
       "cash_eur": 940.98,
       "n_open": 1
+    },
+    {
+      "day": "2026-12-02",
+      "equity_eur": 987.48,
+      "spy_eur": 1016.25,
+      "cash_eur": 891.34,
+      "n_open": 2
     }
   ],
   "spy_history": [
@@ -748,6 +767,12 @@
       "spy_eur": 1003.18,
       "spy_usd": 732.92,
       "eur_usd": 1.09333
+    },
+    {
+      "day": "2026-12-01",
+      "spy_eur": 1016.25,
+      "spy_usd": 739.05,
+      "eur_usd": 1.08829
     }
   ],
   "cost_pct": 0.005,
@@ -758,9 +783,9 @@
   "stop_loss": 0.08,
   "prefer_open": false,
   "max_open": 6,
-  "last_run": "2026-12-01T09:59:34Z",
-  "last_reason": "engine[news_event]: auto=0 ingested=0 fills=0 closed=0 open=1 session=pre",
-  "eur_usd": 1.0920606851577759,
+  "last_run": "2026-12-02T11:40:47Z",
+  "last_reason": "engine[news_event]: auto=0 ingested=0 fills=0 closed=0 open=2 session=pre",
+  "eur_usd": 1.087074637413025,
   "false_positives": [
     {
       "ticker": "NVDA",

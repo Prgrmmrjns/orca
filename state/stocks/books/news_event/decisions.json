@@ -941,7 +941,23 @@
       "agent": "rule:news_event",
       "prefer_open": false,
       "decided_at": "2026-12-01T09:24:31Z",
-      "status": "pending"
+      "status": "filled",
+      "fill": {
+        "time": "2026-12-02T11:39:42Z",
+        "ticker": "LIND",
+        "side": "buy",
+        "price_usd": 40.509998,
+        "shares": 1.325515,
+        "notional_eur": 49.4,
+        "cost_eur": 0.247,
+        "cost_pct": 0.005,
+        "session": "open",
+        "quote_fx": 1.087074637413025,
+        "reason": "[news_event/bullish_news_long] event=acquisition_target surprise=None gap=None guidance=none headline=Lindblad Expeditions Announces Agreement to be Acquired by Advance \u2192 long 2d",
+        "note": "filled at regular-session open",
+        "decision_id": "news_event-LIND-2026-12-01T09:24:31Z-b73039",
+        "book_id": "news_event"
+      }
     }
   ],
   "updated_at": "2026-12-01T09:24:32Z"
