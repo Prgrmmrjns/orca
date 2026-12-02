@@ -1,6 +1,6 @@
 {
   "mode": "paper",
-  "as_of": "2026-12-02T08:34:26Z",
+  "as_of": "2026-12-02T21:45:32Z",
   "as_of_et": "2026-12-02 02:47 ET",
   "forward_test_start": "2026-11-10",
   "spy_above_ma50": false,
@@ -3737,6 +3737,36 @@
       "rule_tags": [],
       "suggested_side": null,
       "suggested_hold": null
+    },
+    {
+      "ticker": "CACI",
+      "name": "CACI",
+      "cal_date": "2026-12-02",
+      "gap_pct": 7.7163,
+      "last": 679.13,
+      "prev_close": 630.47998046875,
+      "rel_vol": 2.743,
+      "adv20_usd": 121664770.03479004,
+      "avg_dollar_volume": 121664770.03479004,
+      "spy_above_ma50": false,
+      "session": "after",
+      "headline": "CACI to Host Investor Day on February 18, 2027",
+      "news_event_type": "other_8k",
+      "news_direction": "bullish",
+      "news_side": null,
+      "news_actionable": true,
+      "news_source": "prnewswire",
+      "news_id": "628e6e44eaf2d670",
+      "filing_url": "https://www.prnewswire.com/news-releases/caci-to-host-investor-day-on-february-18-2027-302954354.html",
+      "rule_tags": [
+        "bigmove",
+        "other_8k",
+        "bigmove_unified_v1"
+      ],
+      "source": "bigmove_move_trigger",
+      "suggested_side": null,
+      "suggested_hold": 5,
+      "as_of": "2026-12-02T21:45:06Z"
     }
   ],
   "news_merged_at": "2026-12-02T17:04:42Z"
