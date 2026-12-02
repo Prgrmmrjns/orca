@@ -11,7 +11,7 @@
   "start_capital_eur": 1000.0,
   "eur_usd_start": 1.1168192625045776,
   "cash_eur": 699.4233582380759,
-  "equity_eur": 1018.24,
+  "equity_eur": 1020.0,
   "positions": {
     "KITT": {
       "ticker": "KITT",
@@ -46,9 +46,9 @@
       ],
       "decision_id": "quality_longs_tuned-KITT-2026-11-24T22:57:03Z-2683fe",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 0.7549999952316284,
-      "mark_eur": 0.6877,
-      "unrealized_pnl_pct": -0.1323
+      "mark_usd": 0.7609500288963318,
+      "mark_eur": 0.6931,
+      "unrealized_pnl_pct": 0.6548
     },
     "CII": {
       "ticker": "CII",
@@ -84,9 +84,9 @@
       ],
       "decision_id": "quality_longs_tuned-CII-2026-11-24T22:57:04Z-516c80",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 23.139999389648438,
-      "mark_eur": 21.0782,
-      "unrealized_pnl_pct": 7.678
+      "mark_usd": 23.190000534057617,
+      "mark_eur": 21.1238,
+      "unrealized_pnl_pct": 7.9107
     },
     "CCG": {
       "ticker": "CCG",
@@ -158,9 +158,9 @@
       ],
       "decision_id": "quality_longs_tuned-FFR-2026-12-01T03:39:32Z-ffa652",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 0.609749972820282,
-      "mark_eur": 0.5585,
-      "unrealized_pnl_pct": 8.8839
+      "mark_usd": 0.6000999808311462,
+      "mark_eur": 0.5496,
+      "unrealized_pnl_pct": 7.1607
     },
     "FF": {
       "ticker": "FF",
@@ -195,9 +195,9 @@
       ],
       "decision_id": "quality_longs_tuned-FF-2026-12-01T03:39:32Z-46bed7",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 2.7200000286102295,
-      "mark_eur": 2.4912,
-      "unrealized_pnl_pct": -4.8951
+      "mark_usd": 2.8399999141693115,
+      "mark_eur": 2.6012,
+      "unrealized_pnl_pct": -0.6993
     },
     "LIND": {
       "ticker": "LIND",
@@ -233,9 +233,9 @@
       ],
       "decision_id": "quality_longs_tuned-LIND-2026-12-01T03:39:32Z-d6da5f",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 40.349998474121094,
-      "mark_eur": 36.9566,
-      "unrealized_pnl_pct": 0.0496
+      "mark_usd": 40.35499954223633,
+      "mark_eur": 36.9611,
+      "unrealized_pnl_pct": 0.062
     }
   },
   "pending": [
@@ -636,8 +636,8 @@
     },
     {
       "day": "2026-12-02",
-      "equity_eur": 1018.24,
-      "spy_eur": 1019.91,
+      "equity_eur": 1020.0,
+      "spy_eur": 1020.54,
       "cash_eur": 699.42,
       "n_open": 6
     }
@@ -735,9 +735,9 @@
     },
     {
       "day": "2026-12-02",
-      "spy_eur": 1019.91,
-      "spy_usd": 739.43,
-      "eur_usd": 1.08495
+      "spy_eur": 1020.54,
+      "spy_usd": 739.33,
+      "eur_usd": 1.08413
     }
   ],
   "cost_pct": 0.005,
@@ -748,7 +748,7 @@
   "stop_loss": null,
   "prefer_open": true,
   "max_open": 15,
-  "last_run": "2026-12-02T16:08:17Z",
+  "last_run": "2026-12-02T16:51:46Z",
   "last_reason": "engine[quality_longs_tuned]: auto=0 ingested=0 fills=0 closed=0 open=6 session=open",
   "max_per_ticker": 1,
   "max_gross_exposure_pct": 0.75,
@@ -757,7 +757,7 @@
   "sizing": "fixed",
   "score_ref": 10.0,
   "strategy_config_path": "config/strategies/quality_longs_tuned.yaml",
-  "eur_usd": 1.0849517583847046,
+  "eur_usd": 1.0841283798217773,
   "extended_hours_extra_slippage_pct": 0.0,
   "allow_extended_hours": false
 }
