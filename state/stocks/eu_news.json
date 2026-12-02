@@ -1,6 +1,1322 @@
 {
   "items": [
     {
+      "id": "b9e69fa2991d9ed1",
+      "source": "wso_nachrichten",
+      "title": "Gestorben im Alter von 96: Warren Buffett ist tot, doch die Legende lebt!",
+      "summary": "Im hohen Alter von 96 ist Warren Buffett nach Angaben von Berkshire Hathaway am Dienstag verstorben. An der Wall Street wird er jedoch auf ewig weiterleben.",
+      "url": "https://www.wallstreet-online.de/nachricht/21777812-gestorben-alter-96-warren-buffett-tot-legende-lebt",
+      "published_at": "2026-12-02T06:02:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "83e7918b563a13b8",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: GFT Technologies Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur GFT Technologies Aktie im \u00dcberblick. 5 Analysten empfehlen die GFT Technologies Aktie zu kaufen. 2 Analysten empfehlen die GFT Technologies Aktie zu halten. Die Mehrheit der Analysten stuft die GFT Technologies Aktie mit kaufen ein. Das durchschnittliche Kursziel der GFT Technologies Aktie betr\u00e4gt 29,33\u20ac. Die GFT Technologies Aktie hat somit ein Aufw\u00e4rtspotential",
+      "url": "https://www.wallstreet-online.de/nachricht/21777941-aktie-kaufen-verkaufen-gft-technologies-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "a25411f1ae7e675a",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: MS Industrie Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur MS Industrie Aktie im \u00dcberblick. 5 Analysten empfehlen die MS Industrie Aktie zu kaufen. Die Mehrheit der Analysten stuft die MS Industrie Aktie mit kaufen ein. Das durchschnittliche Kursziel der MS Industrie Aktie betr\u00e4gt 2,00\u20ac. Die MS Industrie Aktie hat somit ein Aufw\u00e4rtspotential von +60,64 %. Analysten und Kursziele f\u00fcr die MS Industrie Aktie",
+      "url": "https://www.wallstreet-online.de/nachricht/21777938-aktie-kaufen-verkaufen-ms-industrie-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "e82d88910d99270b",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: GEA Group Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur GEA Group Aktie im \u00dcberblick. 15 Analysten empfehlen die GEA Group Aktie zu halten. 8 Analysten empfehlen die GEA Group Aktie zu kaufen. Die Mehrheit der Analysten stuft die GEA Group Aktie mit halten ein. Das durchschnittliche Kursziel der GEA Group Aktie betr\u00e4gt 73,18\u20ac. Die GEA Group Aktie hat somit ein Aufw\u00e4rtspotential von +4,28 %. Analysten und Kursziele",
+      "url": "https://www.wallstreet-online.de/nachricht/21777935-aktie-kaufen-verkaufen-gea-group-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "1ad355931c7c2b80",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: Fraport Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur Fraport Aktie im \u00dcberblick. 6 Analysten empfehlen die Fraport Aktie zu kaufen. 4 Analysten empfehlen die Fraport Aktie zu halten. 1 Analyst empfiehlt die Fraport Aktie zu verkaufen. Die Mehrheit der Analysten stuft die Fraport Aktie mit kaufen ein. Das durchschnittliche Kursziel der Fraport Aktie betr\u00e4gt 70,50\u20ac. Die Fraport Aktie hat somit ein Aufw\u00e4rtspotential",
+      "url": "https://www.wallstreet-online.de/nachricht/21777932-aktie-kaufen-verkaufen-fraport-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "a17b94423f0a1aba",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: Fresenius Medical Care Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur Fresenius Medical Care Aktie im \u00dcberblick. 9 Analysten empfehlen die Fresenius Medical Care Aktie zu verkaufen. 7 Analysten empfehlen die Fresenius Medical Care Aktie zu halten. 1 Analyst empfiehlt die Fresenius Medical Care Aktie zu kaufen. Die Mehrheit der Analysten stuft die Fresenius Medical Care Aktie mit verkaufen ein. Das durchschnittliche Kursziel der",
+      "url": "https://www.wallstreet-online.de/nachricht/21777929-aktie-kaufen-verkaufen-fresenius-medical-care-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [
+        "ENI.MI"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "982f52becc7d02cc",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: CTS Eventim Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur CTS Eventim Aktie im \u00dcberblick. 15 Analysten empfehlen die CTS Eventim Aktie zu kaufen. 1 Analyst empfiehlt die CTS Eventim Aktie zu halten. Die Mehrheit der Analysten stuft die CTS Eventim Aktie mit kaufen ein. Das durchschnittliche Kursziel der CTS Eventim Aktie betr\u00e4gt 93,40\u20ac. Die CTS Eventim Aktie hat somit ein Aufw\u00e4rtspotential von +45,77 %. Analysten",
+      "url": "https://www.wallstreet-online.de/nachricht/21777926-aktie-kaufen-verkaufen-cts-eventim-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "0651f616e8df4c42",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: Enel Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur Enel Aktie im \u00dcberblick. 3 Analysten empfehlen die Enel Aktie zu verkaufen. 3 Analysten empfehlen die Enel Aktie zu kaufen. 2 Analysten empfehlen die Enel Aktie zu halten. Das durchschnittliche Kursziel der Enel Aktie betr\u00e4gt 9,13\u20ac. Die Enel Aktie hat somit ein Abw\u00e4rtspotential von -7,24 %. Analysten und Kursziele f\u00fcr die Enel Aktie",
+      "url": "https://www.wallstreet-online.de/nachricht/21777923-aktie-kaufen-verkaufen-enel-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [
+        "ENEL.MI"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "44cb9316325b0dad",
+      "source": "wso_nachrichten",
+      "title": "Ex-Date-Update: Ex-Dividende am 02.12.2026: Diese Aktien sollten Anleger kennen",
+      "summary": "Wer auf Dividenden achtet, sollte diese Aktien heute im Blick behalten: Sie handeln ex Dividende und k\u00f6nnen entsprechend mit Dividendenabschlag reagieren.",
+      "url": "https://www.wallstreet-online.de/nachricht/21777920-ex-date-update-ex-dividende-02-12-2026-aktien-anleger-kennen",
+      "published_at": "2026-12-02T06:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "201d6c652ce7bc2e",
+      "source": "wso_nachrichten",
+      "title": "Siemens and ALSO sign partner agreement",
+      "summary": "ALSO Holding AG / Key word(s): Alliance Siemens and ALSO sign partner agreement 02-Dec-2026 / 06:59 CET/CEST Release of an ad hoc announcement pursuant to Art. 53 LR The issuer is solely responsible for the content of this announcement. Emmen, Switzerland, 2 December 2026",
+      "url": "https://www.wallstreet-online.de/nachricht/21777947-siemens-and-sign-partner-agreement",
+      "published_at": "2026-12-02T05:59:05Z",
+      "tickers": [
+        "SIE.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "big_contract",
+      "direction": "bullish",
+      "news_side": "long",
+      "actionable": true,
+      "eu_category": "contract",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "78c981c84640da9c",
+      "source": "wso_nachrichten",
+      "title": "Siemens und ALSO unterzeichnen Partnerschaftsvereinbarung",
+      "summary": "ALSO Holding AG / Schlagwort(e): Kooperation Siemens und ALSO unterzeichnen Partnerschaftsvereinbarung 02.12.2026 / 06:59 CET/CEST Ver\u00f6ffentlichung einer Ad-hoc-Mitteilung gem\u00e4ss Art. 53 KR F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. Emmen, Schweiz,",
+      "url": "https://www.wallstreet-online.de/nachricht/21777944-siemens-unterzeichnen-partnerschaftsvereinbarung",
+      "published_at": "2026-12-02T05:59:05Z",
+      "tickers": [
+        "SIE.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "df3e953fb30c443b",
+      "source": "wso_nachrichten",
+      "title": "Politischer Klimawandel: von Madrid \u00fcber Br\u00fcssel bis Stockholm",
+      "summary": "Der wievielte Kompromiss zur Rente das nun ist, der verk\u00fcndet wurde, spiegelt in jedem Fall wieder, wie sehr sich die SPD noch mehr als die CDU an ihre letzten W\u00e4hlerkohorten klammert. In Spanien haben nicht zuf\u00e4llig die \u00fcber 65 rot und schwarz (dort blau) gew\u00e4hlt und die unter 34 Vox. Rentenroulette. Scharf kritisiert Wirtschaftsweise Monika Der Beitrag Politischer Klimawandel: von Madrid",
+      "url": "https://www.wallstreet-online.de/nachricht/21777911-politischer-klimawandel-madrid-bruessel-stockholm",
+      "published_at": "2026-12-02T05:52:40Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "ad867d8305cada96",
+      "source": "wso_nachrichten",
+      "title": "DAX-FLASH: Leichter Anstieg erwartet - Gute Tech-Vorgaben",
+      "summary": "FRANKFURT (dpa-AFX) - Der Dax d\u00fcrfte zur Wochenmitte mit einem kleinen Plus starten. Der Broker IG taxierte den deutschen Leitindex gut zweieinhalb Stunden vor dem Xetra-Start 0,2 Prozent h\u00f6her auf 25.605 Punkte. Der erste Erholungsversuch \u00fcber 25.600 Punkte war am Montag zun\u00e4chst gescheitert. Bei aktuell 25.638 Punkten d\u00fcrfte die 50-Tage-Linie Widerstand leisten. Die Vorgaben sind recht",
+      "url": "https://www.wallstreet-online.de/nachricht/21777902-dax-flash-leichter-anstieg-erwartet-tech-vorgaben",
+      "published_at": "2026-12-02T05:49:04Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "d6731b348728a558",
+      "source": "wso_nachrichten",
+      "title": "Doppeltes Kaufsignal: Palantir hat das Erfolgsrezept f\u00fcr den KI-Boom gefunden",
+      "summary": "Gleich zwei Investmentbanken sprechen sich f\u00fcr einen Kauf der Palantir-Aktie aus. Analysten sehen einen kaum kopierbaren Vorteil.",
+      "url": "https://www.wallstreet-online.de/nachricht/21774857-doppeltes-kaufsignal-palantir-erfolgsrezept-ki-boom-gefunden",
+      "published_at": "2026-12-02T05:45:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "38ba759f37841bb7",
+      "source": "wso_nachrichten",
+      "title": "Pistorius dankt deutschen Soldaten f\u00fcr Einsatz in Litauen",
+      "summary": "VILNIUS (dpa-AFX) - Verteidigungsminister Boris Pistorius hat den schon an der Nato-Ostflanke stationierten deutschen Soldaten f\u00fcr ihren Einsatz gedankt. \"\u00dcber Jahrzehnte haben unsere Verb\u00fcndeten mit Stationierungen auf deutschem Boden f\u00fcr unsere Freiheit und Sicherheit geb\u00fcrgt. Heute \u00fcbernehmen wir Verantwortung an der Ostflanke unseres B\u00fcndnisses\", sagte der SPD-Politiker bei einer Adventsfeier",
+      "url": "https://www.wallstreet-online.de/nachricht/21777884-pistorius-dankt-deutschen-soldaten-einsatz-litauen",
+      "published_at": "2026-12-02T05:42:44Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "60ed050677da4f4b",
+      "source": "wso_nachrichten",
+      "title": "Ausl\u00e4ndische Forscher zieht es nach Berlin und M\u00fcnchen",
+      "summary": "BONN (dpa-AFX) - Die gro\u00dfen Universit\u00e4tsst\u00e4dte Berlin und M\u00fcnchen bleiben f\u00fcr ausl\u00e4ndische Wissenschaftler bevorzugte Wahl f\u00fcr Forschungsaufenthalte in Deutschland. Das zeigt das aktuelle \"Humboldt-Ranking\" der Alexander von Humboldt-Stiftung, das der Deutschen Presse-Agentur vorliegt. Daf\u00fcr wurden die von der Stiftung gef\u00f6rderten Gastaufenthalte an deutschen Hochschulen und au\u00dferuniversit\u00e4ren",
+      "url": "https://www.wallstreet-online.de/nachricht/21777881-auslaendische-forscher-berlin-muenchen",
+      "published_at": "2026-12-02T05:42:43Z",
+      "tickers": [
+        "INGA.AS",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "24d645c1e7aeaaa7",
+      "source": "wso_nachrichten",
+      "title": "Dobrindt will mehr Geld von L\u00e4ndern f\u00fcr Nachrichtendienste",
+      "summary": "HAMBURG/BERLIN (dpa-AFX) - Vor der Innenministerkonferenz in Hamburg fordert Bundesinnenminister Alexander Dobrindt (CSU) die L\u00e4nder auf, sich st\u00e4rker an den Kosten f\u00fcr die Nachrichtendienste zu beteiligen. \"Bund und L\u00e4nder haben gemeinsam die Aufgabe, die Nachrichtendienste besser personell wie finanziell auszustatten und noch st\u00e4rker in die Abwehr hybrider Bedrohungen zu investieren\", sagte",
+      "url": "https://www.wallstreet-online.de/nachricht/21777887-dobrindt-geld-laendern-nachrichtendienste",
+      "published_at": "2026-12-02T05:42:37Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "4509f190494664bd",
+      "source": "wso_nachrichten",
+      "title": "Keith Liscio of Excelsior Franchise Center Named Influential Broker of the Year by the Franchise Brokers Association",
+      "summary": "Voted on by FBA franchise members and franchise brokers, the award honors upholding the highest standards in franchising while driving industry engagement, thought leadership and community impact Schenectady, New York--(Newsfile Corp. - December 2, 2026) - Keith Liscio, President of Excelsior Franchise Center, has been named Influential Broker of the Year by the Franchise Brokers Association",
+      "url": "https://www.wallstreet-online.de/nachricht/21777875-keith-liscio-of-excelsior-franchise-center-named-influential-broker-of-the-year-by-the-franchise-brokers-association",
+      "published_at": "2026-12-02T05:41:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "33a0558de437ab3e",
+      "source": "wso_nachrichten",
+      "title": "ROUNDUP: Nvidia-Chef mit Ged\u00e4chtnisl\u00fccken in Kongress-Befragung",
+      "summary": "WASHINGTON (dpa-AFX) - Nvidia-Chef Jensen Huang hat bei einer Befragung im US-Kongress zu Chipverk\u00e4ufen nach China und seinen au\u00dferehelichen Aff\u00e4ren laut beteiligten Abgeordneten h\u00e4ufig auf Ged\u00e4chtnisl\u00fccken verwiesen. \"Der h\u00e4ufigste Satz, den wir immer und immer wieder geh\u00f6rt haben, war entweder \"Ich kann mich nicht erinnern\" oder \"Ich wei\u00df nicht\"\", sagte danach etwa der Vorsitzende des",
+      "url": "https://www.wallstreet-online.de/nachricht/21777869-roundup-nvidia-chef-gedaechtnisluecken-kongress-befragung",
+      "published_at": "2026-12-02T05:35:04Z",
+      "tickers": [
+        "INGA.AS",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "f6842971ace04d62",
+      "source": "wso_nachrichten",
+      "title": "Robustes globales Wachstum spricht f\u00fcr weiter steigenden DAX",
+      "summary": "istock DAX Kapitalmarkt Neues ideas Magazin: Kostenlos spannende Analysen, Wissensbeitr\u00e4ge und Trends an Kapitalm\u00e4rkten entdecken Bitte beachten Sie die rechtlichen Hinweise. Aktueller Link",
+      "url": "https://sg-zerti.de/t.php?id=274772&portal=wallstreet-online&target=https%3A%2F%2Fwww.ideas-magazin.de%2F2026%2Fausgabe-296%2Fmaerkte%2Fglobales-wachstum-spricht-fuer-steigenden-dax%2F%3Futm_source%3Dwallstreet-online%26utm_medium%3Dnews%26utm_campaign%3Dideas-magazin%26utm_content%3Daktien-indizes%26utm_term%3D20261202&sig=f147361137d2e48d2f493c701bf294810a8fb34351872e11fba99582d1a689f0",
+      "published_at": "2026-12-02T05:30:19Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "30f9cc4e78a3233c",
+      "source": "wso_nachrichten",
+      "title": "\u00c4rztepr\u00e4sident will unn\u00f6tige Arztbesuche sanktionieren",
+      "summary": "BERLIN (dpa-AFX) - \u00c4rztepr\u00e4sident Klaus Reinhardt pl\u00e4diert daf\u00fcr, Patienten mittelfristig f\u00fcr unn\u00f6tige Arztbesuche zur Kasse zu bitten. \"Denkbar ist, dass ein \u00fcber die Kassen abzurechnender Betrag f\u00e4llig wird, wenn Patienten den vereinbarten Behandlungspfad verlassen und doch noch einen zweiten Facharzt oder einen weiteren Hausarzt aufsuchen\", sagte der Pr\u00e4sident der Bundes\u00e4rztekammer der",
+      "url": "https://www.wallstreet-online.de/nachricht/21777854-aerztepraesident-unnoetige-arztbesuche-sanktionieren",
+      "published_at": "2026-12-02T05:28:14Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "ff08f6269e7f455a",
+      "source": "wso_nachrichten",
+      "title": "Koblenzer Oberb\u00fcrgermeister: Kommunen d\u00fcrfen nicht wieder Leidtragende sein",
+      "summary": "MAINZ/KOBLENZ (dpa-AFX) - Der Koblenzer Oberb\u00fcrgermeister David Langner blickt mit Zur\u00fcckhaltung auf die von der rheinland-pf\u00e4lzischen Landesregierung angek\u00fcndigte Aufstockung des Kommunalen Finanzausgleichs (KFA). \"Wir m\u00fcssen gucken, was bei uns am Ende ankommt\", sagte der SPD-Politiker der Deutschen Presse-Agentur in Mainz. Es m\u00fcsse betrachtet werden, was das etwa f\u00fcr St\u00e4dte und Kreise",
+      "url": "https://www.wallstreet-online.de/nachricht/21777851-koblenzer-oberbuergermeister-kommunen-leidtragende",
+      "published_at": "2026-12-02T05:27:53Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "d8b954c4a7731e82",
+      "source": "wso_nachrichten",
+      "title": "IAB-Forscher: Autobranche verliert monatlich 4.000 Jobs",
+      "summary": "N\u00dcRNBERG (dpa-AFX) - Die deutsche Autoindustrie einschlie\u00dflich ihrer Zulieferer verliert derzeit nach Angaben des Arbeitsmarktforschers Enzo Weber vom Institut f\u00fcr Arbeitsmarkt- und Berufsforschung (IAB) in N\u00fcrnberg jeden Monat 4.000 Arbeitspl\u00e4tze. Die meisten Arbeitspl\u00e4tze gingen jedoch nicht durch Entlassungswellen oder Personalabbau verloren, sondern durch nicht vollzogene Neueinstellungen,",
+      "url": "https://www.wallstreet-online.de/nachricht/21777845-iab-forscher-autobranche-verliert-monatlich-4-000-jobs",
+      "published_at": "2026-12-02T05:23:57Z",
+      "tickers": [
+        "INGA.AS",
+        "ABBN.SW"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "fc932f7a66342992",
+      "source": "wso_nachrichten",
+      "title": "Spielwarenbranche rechnet mit gutem Weihnachtsgesch\u00e4ft",
+      "summary": "N\u00dcRNBERG (dpa-AFX) - Trotz der weiterhin verhaltenen Kauflaune blickt die Spielwarenbranche zuversichtlich auf das Weihnachtsgesch\u00e4ft. \"Wir gehen mit Optimismus in den Endspurt\", sagte der Gesch\u00e4ftsf\u00fchrer des Handelsverbands Spielwaren (BVS), Steffen Kahnt. Die Branche erwarte in diesem Jahr wieder ein Umsatzplus. Das Weihnachtsgesch\u00e4ft ist f\u00fcr die Spielwarenbranche traditionell besonders",
+      "url": "https://www.wallstreet-online.de/nachricht/21777821-spielwarenbranche-rechnet-gutem-weihnachtsgeschaeft",
+      "published_at": "2026-12-02T05:18:23Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "b4d14978fb6f7feb",
+      "source": "wso_nachrichten",
+      "title": "Heizen bleibt teuer: DIW fordert mehr Geb\u00e4udesanierungen",
+      "summary": "BERLIN/ESSEN (dpa-AFX) - Angesichts weiterhin hoher Heizkosten fordert das Deutsche Institut f\u00fcr Wirtschaftsforschung (DIW) mehr energetische Geb\u00e4udesanierungen. Wie aus dem W\u00e4rmemonitor des DIW hervorgeht, verbrauchen die energetisch am schlechtesten aufgestellten Geb\u00e4ude pro Quadratmeter sechsmal so viel Energie wie die effizientesten. In schlechter ausgestatteten Geb\u00e4uden wohnen demnach",
+      "url": "https://www.wallstreet-online.de/nachricht/21777833-heizen-bleibt-teuer-diw-gebaeudesanierungen",
+      "published_at": "2026-12-02T05:18:12Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "e37e80c7cb3e8c60",
+      "source": "wso_nachrichten",
+      "title": "Keine Verbesserung f\u00fcr Lieferfahrer: EU-Frist verpasst",
+      "summary": "BERLIN (dpa-AFX) - Vorerst keine Verbesserungen f\u00fcr Fahrradkuriere oder Essenslieferanten: Deutschland hat die bis zum 2. Dezember gesetzte Frist zur Umsetzung der EU-Plattformrichtlinie offiziell verpasst. \"Die Arbeiten zur Umsetzung der EU-Richtlinie zur Verbesserung der Arbeitsbedingungen in der Plattformarbeit dauern an\", erkl\u00e4rte ein Sprecher des Arbeitsministeriums auf Anfrage der Deutschen",
+      "url": "https://www.wallstreet-online.de/nachricht/21777824-verbesserung-lieferfahrer-eu-frist-verpasst",
+      "published_at": "2026-12-02T05:17:51Z",
+      "tickers": [
+        "INGA.AS",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "91cb0628461990de",
+      "source": "wso_nachrichten",
+      "title": "Gewerkschaft fordert Ersatzproduktion f\u00fcr K\u00f6lner Ford-Werk",
+      "summary": "K\u00d6LN (dpa-AFX) - Nachdem das Ford -Management das Produktionsende f\u00fcr das K\u00f6lner Werk im Jahr 2028 bekanntgegeben hat, m\u00f6chten Arbeitnehmervertreter die Entscheidung in Gespr\u00e4chen mit der Gesch\u00e4ftsf\u00fchrung kippen. \"Ford sucht weiterhin einen Standort f\u00fcr die Herstellung eines Elektroautos - da w\u00e4re K\u00f6ln ideal f\u00fcr\", sagte der Sprecher der IG Metall bei Ford K\u00f6ln, David L\u00fcdtke, der dpa.",
+      "url": "https://www.wallstreet-online.de/nachricht/21777836-gewerkschaft-ersatzproduktion-koelner-ford-werk",
+      "published_at": "2026-12-02T05:17:30Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "76be0fe005d7ed42",
+      "source": "wso_nachrichten",
+      "title": "Jahrelanges Warten vorbei: Sparkassen starten Google Pay",
+      "summary": "BERLIN (dpa-AFX) - Kunden der Sparkassen k\u00f6nnen k\u00fcnftig auch mit Google Pay bezahlen. Von sofort an l\u00e4sst sich die Sparkassen-Card in der digitalen Geldb\u00f6rse Google Wallet hinterlegen, wie der Deutsche Sparkassen- und Giroverband (DSGV) mitteilte. Damit k\u00f6nnen Kunden mit kompatiblen Android-Smartphones, Tablets und Smartwatches (Wear OS) mobil bezahlen. Zahlungen im station\u00e4ren Handel werden",
+      "url": "https://www.wallstreet-online.de/nachricht/21777827-jahrelanges-warten-vorbei-sparkassen-starten-google-pay",
+      "published_at": "2026-12-02T05:17:09Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "ef473b950b9f3597",
+      "source": "wso_nachrichten",
+      "title": "'Schlag ins Gesicht': \u00d6konomen kritisieren Rentenpl\u00e4ne",
+      "summary": "BERLIN (dpa-AFX) - Mit deutlicher Kritik haben \u00d6konomen auf den sich abzeichnenden Kompromiss der schwarz-roten Koalition im Rentenstreit reagiert. Aus Sicht des Wirtschaftsweisen Martin Werding kommen die diskutierten Einschnitte bei der abschlagsfreien Fr\u00fchrente nach 45 Beitragsjahren viel zu sp\u00e4t. \"Der demographische Druck im System steigt bis 2035. Dann sind die Babyboomer vollst\u00e4ndig",
+      "url": "https://www.wallstreet-online.de/nachricht/21777830-schlag-gesicht-oekonomen-kritisieren-rentenplaene",
+      "published_at": "2026-12-02T05:16:38Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "8aaa16f0212daa16",
+      "source": "wso_nachrichten",
+      "title": "Angriff auf AWS & Google!: Diesen Glanz hat Nvidia nicht verloren \u2013 Cerebras-Aktie hebt ab!",
+      "summary": "Nvidia l\u00e4sst die Muskeln spielen: Eine mehrj\u00e4hrige Partnerschaft mit dem KI-Chip-Spezialisten Cerebras sorgt f\u00fcr ein Kursfeuerwerk. Die Allianz k\u00f6nnte den milliardenschweren Inferenzmarkt aufmischen.",
+      "url": "https://www.wallstreet-online.de/nachricht/21775301-angriff-aws-google-glanz-nvidia-verloren-cerebras-aktie-hebt-ab",
+      "published_at": "2026-12-02T05:15:00Z",
+      "tickers": [
+        "ALV.DE",
+        "RWE.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "579c3e1cfb3ade7c",
+      "source": "wso_nachrichten",
+      "title": "EQS-News: DexForce pr\u00e4sentiert AI Structured Light Camera und Robotics Solutions auf der SPS 2026",
+      "summary": "EQS-News: DexForce / Schlagwort(e): Produkteinf\u00fchrung/Sonstiges DexForce pr\u00e4sentiert AI Structured Light Camera und Robotics Solutions auf der SPS 2026 02.12.2026 / 06:10 CET/CEST F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. N\u00dcRNBERG, Deutschland, 2. Dezember 2026 /PRNewswire/ --&nbsp;DexForce",
+      "url": "https://www.wallstreet-online.de/nachricht/21777815-eqs-news-dexforce-praesentiert-ai-structured-light-camera-robotics-solutions-sps-2026",
+      "published_at": "2026-12-02T05:10:22Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "d6cff9b565b96a23",
+      "source": "wso_nachrichten",
+      "title": "Moderna, Krebsimpfstoff und ein neuer Partner: Was hinter dem Plattform-Boom steckt",
+      "summary": "Moderna treibt die Krebsforschung voran, Emyria gewinnt Compass Pathways als Studienpartner. Was Plattformmodelle im Biotech interessant macht. Moderna meldet wieder Gewinne, seine mRNA-Technologie liefert positive Phase-3-Daten in der Krebsmedizin. Gleichzeitig gewinnt das australische Biotech-Unternehmen Emyria einen neuen internationalen Partner: Compass Pathways. Hinter beiden Entwicklungen",
+      "url": "https://www.wallstreet-online.de/nachricht/21777803-moderna-krebsimpfstoff-partner-plattform-boom-steckt",
+      "published_at": "2026-12-02T05:08:00Z",
+      "tickers": [
+        "CPG.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "d812b0dc037e4ed4",
+      "source": "wso_nachrichten",
+      "title": "EQS-News: WEKA und NVIDIA erweitern ihre Zusammenarbeit, um Unternehmensanalysen f\u00fcr das AI-Zeitalter zu beschleunigen und zu skalieren.",
+      "summary": "EQS-News: WEKA / Schlagwort(e): Sonstiges/Vereinbarung WEKA und NVIDIA erweitern ihre Zusammenarbeit, um Unternehmensanalysen f\u00fcr das AI-Zeitalter zu beschleunigen und zu skalieren. 02.12.2026 / 06:05 CET/CEST F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich. WEKA geh\u00f6rt zu den ersten Speicherpartnern",
+      "url": "https://www.wallstreet-online.de/nachricht/21777800-eqs-news-weka-nvidia-erweitern-zusammenarbeit-unternehmensanalysen-ai-zeitalter-beschleunigen-skalieren",
+      "published_at": "2026-12-02T05:05:22Z",
+      "tickers": [
+        "RWE.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "8c956bb02a30b556",
+      "source": "wso_nachrichten",
+      "title": "EQS-News: WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era",
+      "summary": "EQS-News: WEKA / Key word(s): Agreement/Miscellaneous WEKA and NVIDIA Expand Collaboration to Accelerate and Scale Enterprise Analytics for the AI Era 02.12.2026 / 06:05 CET/CEST The issuer is solely responsible for the content of this announcement. WEKA Named Among the Initial Storage Partners for the New NVIDIA Reference",
+      "url": "https://www.wallstreet-online.de/nachricht/21777797-eqs-news-weka-and-nvidia-expand-collaboration-to-accelerate-and-scale-enterprise-analytics-for-the-ai-era",
+      "published_at": "2026-12-02T05:05:22Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "fcf2330f47201f2d",
+      "source": "wso_nachrichten",
+      "title": "Evotec-Aktie mit +16% \u2013 jetzt kaufen oder Ruhe bewahren?",
+      "summary": "Die Evotec-Aktie hat um +8,29% auf 2,794 \u20ac zugelegt und steht damit wieder an der Oberkante ihrer j\u00fcngsten Unterst\u00fctzungszone. Der RSI liefert ein erstes bullisches Signal, beim MACD steht die Best\u00e4tigung noch aus. Ob sich aus dem Kurssprung eine gr\u00f6\u00dfere Erholung entwickelt, d\u00fcrfte sich zun\u00e4chst um 2,85 \u20ac entscheiden. Chartanalyse zur Evotec-Aktie Die Evotec-Aktie befindet sich seit Ende",
+      "url": "https://www.wallstreet-online.de/nachricht/21777890-evotec-aktie-16-kaufen-ruhe-bewahren",
+      "published_at": "2026-12-02T05:05:13Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "9899519a4c3722cf",
+      "source": "wso_nachrichten",
+      "title": "TAGESVORSCHAU: Termine am 2. Dezember 2026",
+      "summary": "FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine am Mittwoch, den 2. Dezember ^ TERMINE UNTERNEHMEN 07:00 DEU: Aurubis, Jahreszahlen (endg\u00fcltig) (10.00 Bilanz-Pk, 14.00 Analystencall) 07:30 ESP: Inditex, 9Monatszahlen 22:00 USA: Salesforce, Q3-Zahlen TERMINE UNTERNEHMEN OHNE ZEITANGABE USA: Snowflake, Q3-Zahlen TERMINE KONJUNKTUR POL: Zentralbank, Zinsentscheid 08:30 CHE:",
+      "url": "https://www.wallstreet-online.de/nachricht/21777794-tagesvorschau-termine-2-dezember-2026",
+      "published_at": "2026-12-02T05:05:09Z",
+      "tickers": [
+        "ITX.MC"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "70ef6bfd8e7a93b8",
+      "source": "wso_nachrichten",
+      "title": "WOCHENVORSCHAU: Termine bis 15. Dezember 2026",
+      "summary": "FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Dienstag, den 15. Dezember ^ --------------------------------------------------------------------------------------- MITTWOCH, DEN 2. DEZEMBER TERMINE UNTERNEHMEN 07:00 DEU: Aurubis, Jahreszahlen (endg\u00fcltig) (10.00 Bilanz-Pk, 14.00 Analystencall) 07:30 ESP: Inditex, 9Monatszahlen 22:00 USA: Salesforce, Q3-Zahlen TERMINE UNTERNEHMEN",
+      "url": "https://www.wallstreet-online.de/nachricht/21777791-wochenvorschau-termine-15-dezember-2026",
+      "published_at": "2026-12-02T05:05:08Z",
+      "tickers": [
+        "ITX.MC"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "6a7f387b80082d03",
+      "source": "wso_nachrichten",
+      "title": "DexForce pr\u00e4sentiert AI Structured Light Camera und Robotics Solutions auf der SPS 2026",
+      "summary": "N\u00dcRNBERG, Deutschland, 2. Dezember 2026 /PRNewswire/ --&nbsp;DexForce feierte auf der SPS 2026 sein internationales Messedeb\u00fct und pr\u00e4sentierte industrielle Bildverarbeitung, simulationsbasiertes Training und koordinierte Roboterl\u00f6sungen. Die&nbsp;XEMA AI Structured Light Camera feierte ihr Deb\u00fct im Ausland. Durch die Kombination von KI-Algorithmen mit strukturierter",
+      "url": "https://www.wallstreet-online.de/nachricht/21777776-dexforce-praesentiert-ai-structured-light-camera-robotics-solutions-sps-2026",
+      "published_at": "2026-12-02T05:03:00Z",
+      "tickers": [
+        "INGA.AS",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "50240742096a7d68",
+      "source": "wso_nachrichten",
+      "title": "Stavian HighTech Infrastructure Receives License to Deploy Vietnam's First Privately Owned International Submarine Cable",
+      "summary": "HANOI, Vietnam, Dec. 2, 2026 /PRNewswire/ -- Stavian HighTech Infrastructure, a member of Stavian Group, has officially received the License for the Installation of Submarine Telecommunications Cables from the Ministry of Science and Technology of Vietnam, authorizing the deployment of the MViSTA international submarine cable system, Vietnam's first privately owned international submarine cable",
+      "url": "https://www.wallstreet-online.de/nachricht/21777779-stavian-hightech-infrastructure-receives-license-to-deploy-vietnam-s-first-privately-owned-international-submarine-cable",
+      "published_at": "2026-12-02T05:02:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "9f29dbc00340c2c6",
+      "source": "wso_nachrichten",
+      "title": "Zum Tod von Warren Buffett | Tichys B\u00f6rsenwecker am 2. Dezember 2026",
+      "summary": "An Tagen wie diesen holt einen die Chronistenpflicht ein. Heute Nacht ist Warren Buffet im Alter von 96 Jahren gestorben. Aus diesem Grund startet der B\u00f6rsenwecker heute gleich mit einem Nachruf auf diesen legend\u00e4ren Investor. Wir werfen einen Blick auf sein Leben, sein Unternehmen Berkshire Hathaway und die wichtigsten Lehren f\u00fcr Investoren. Abonnieren Sie Tichys Der Beitrag Zum Tod von Warren",
+      "url": "https://www.wallstreet-online.de/nachricht/21777767-tod-warren-buffett-tichys-boersenwecker-2-dezember-2026",
+      "published_at": "2026-12-02T05:00:01Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "a1e47d79e873e0a0",
+      "source": "wso_nachrichten",
+      "title": "OSCAL to Showcase Diverse Products at GITEX GLOBAL 2026, Connecting with More Opportunities",
+      "summary": "DUBAI, UAE, Dec. 2, 2026 /PRNewswire/ -- At GITEX GLOBAL 2026, one of the Middle East's leading technology exhibitions, global tech companies and industry partners gather to explore market expansion and international business opportunities. From December 8 to 11, 2026,&nbsp;OSCAL, a smart technology brand focused on outdoor lifestyle solutions, will showcase its latest lineup in Dubai, UAE,",
+      "url": "https://www.wallstreet-online.de/nachricht/21777782-oscal-to-showcase-diverse-products-at-gitex-global-2026-connecting-with-more-opportunities",
+      "published_at": "2026-12-02T05:00:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:00:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "2a2d9d0f533bf189",
+      "source": "wso_nachrichten",
+      "title": "WEKA und NVIDIA erweitern ihre Zusammenarbeit, um Unternehmensanalysen f\u00fcr das AI-Zeitalter zu beschleunigen und zu skalieren.",
+      "summary": "WEKA geh\u00f6rt zu den ersten Speicherpartnern f\u00fcr die neue NVIDIA Reference Architecture zur Datenverarbeitung und bringt AI-f\u00e4hige Analysen in bestehende Unternehmensdatenumgebungen. WASHINGTON und CAMPBELL, Kalifornien, 2. Dezember 2026 /PRNewswire/ -- von der NVIDIA GTC DC 2026 -- WEKA, das Unternehmen f\u00fcr AI-Daten- und Speicherinfrastruktur, gab heute bekannt, dass es zu den ersten",
+      "url": "https://www.wallstreet-online.de/nachricht/21777773-weka-nvidia-erweitern-zusammenarbeit-unternehmensanalysen-ai-zeitalter-beschleunigen-skalieren",
+      "published_at": "2026-12-02T05:00:00Z",
+      "tickers": [
+        "RWE.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:54:07Z",
+      "region": "EU"
+    },
+    {
+      "id": "c21fe2ac17497bd7",
+      "source": "wso_nachrichten",
+      "title": "Karlsruhe urteilt zu Gr\u00fcnen-Klage gegen Minister-Alleingang",
+      "summary": "KARLSRUHE/BERLIN (dpa-AFX) - Das Bundesverfassungsgericht entscheidet am Mittwoch (14.00 Uhr) \u00fcber eine Klage der Gr\u00fcnen-Bundestagsfraktion gegen Bundeslandwirtschaftsminister Alois Rainer (CSU). Die Gr\u00fcnen sehen Rechte des Bundestags dadurch verletzt, dass der Minister im Sommer 2025 eine Verordnung abgeschafft hatte, ohne das Parlament zu beteiligen. Die Stoffstrombilanzverordnung war 2018",
+      "url": "https://www.wallstreet-online.de/nachricht/21777743-karlsruhe-urteilt-gruenen-klage-minister-alleingang",
+      "published_at": "2026-12-02T04:50:08Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:48:14Z",
+      "region": "EU"
+    },
+    {
+      "id": "bbb80ee40672270d",
+      "source": "wso_nachrichten",
+      "title": "Kabinett beschlie\u00dft voraussichtlich Spritpreisdeckel",
+      "summary": "BERLIN (dpa-AFX) - Das Bundeskabinett will am Mittwoch voraussichtlich einen Spritpreisdeckel auf den Weg bringen. Dabei geht es um eine Verordnung sowie Gesetzes\u00e4nderungen, denen neben dem Bundestag auch der Bundesrat zustimmen muss. Vor der Befassung im Kabinett waren in der Abstimmung innerhalb der Bundesregierung allerdings noch Fragen offen. SPD-gef\u00fchrte Ministerien wie das Finanzministerium",
+      "url": "https://www.wallstreet-online.de/nachricht/21777752-kabinett-beschliesst-voraussichtlich-spritpreisdeckel",
+      "published_at": "2026-12-02T04:50:07Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:48:14Z",
+      "region": "EU"
+    },
+    {
+      "id": "3d709b836479b516",
+      "source": "wso_nachrichten",
+      "title": "Au\u00dfenminister der Nato-Staaten beraten \u00fcber Bedrohungen",
+      "summary": "BR\u00dcSSEL (dpa-AFX) - Die Au\u00dfenminister der Nato-Staaten beraten an diesem Mittwoch (9.30 Uhr) in Br\u00fcssel \u00fcber m\u00f6gliche weitere Ma\u00dfnahmen zum Schutz des B\u00fcndnisgebiets vor russischen Angriffen. Hintergrund sind unter anderem die j\u00fcngsten Luftraumverletzungen durch russische Marschflugk\u00f6rper in Polen sowie zahlreiche Sabotageakte und Cyberangriffe. An dem Treffen mit US-Au\u00dfenminister Marco",
+      "url": "https://www.wallstreet-online.de/nachricht/21777746-aussenminister-nato-staaten-beraten-bedrohungen",
+      "published_at": "2026-12-02T04:50:06Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:42:09Z",
+      "region": "EU"
+    },
+    {
+      "id": "9eb28ab35e7dead0",
+      "source": "wso_nachrichten",
+      "title": "Innenministerkonferenz: Sabotageschutz und Abschiebungen",
+      "summary": "HAMBURG (dpa-AFX) - Die Innenministerkonferenz von Bund und L\u00e4ndern (IMK) besch\u00e4ftigt sich bei ihrer Herbstsitzung mit Cyberattacken, Sabotage und anderen Gefahren aus dem Grenzbereich zwischen Innerer Sicherheit und Verteidigung. Die Chefinnen und Chefs der Innenressorts wollen bei dem dreit\u00e4gigen Treffen in Hamburg, das am Mittwochabend beginnt, dar\u00fcber beraten, wie R\u00fcstungsunternehmen und",
+      "url": "https://www.wallstreet-online.de/nachricht/21777758-innenministerkonferenz-sabotageschutz-abschiebungen",
+      "published_at": "2026-12-02T04:50:05Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:42:09Z",
+      "region": "EU"
+    },
+    {
+      "id": "dd626cf23c2ac17f",
+      "source": "wso_nachrichten",
+      "title": "Deutsche Bahn zieht Bilanz zu Aktionsplan f\u00fcr mehr Sicherheit",
+      "summary": "BERLIN (dpa-AFX) - Knapp zehn Monate nach der Vorstellung eines Aktionsplans f\u00fcr mehr Sicherheit auf der Schiene zieht die Deutsche Bahn am Mittwoch (12.00 Uhr) Bilanz. Bundesverkehrsminister Steffen Bilger (CDU) und Martin Seiler, Personalvorstand der Deutschen Bahn, informieren \u00fcber die umgesetzten Ma\u00dfnahmen und geben einen Ausblick auf das kommende Jahr. Nach dem t\u00f6dlichen Angriff auf",
+      "url": "https://www.wallstreet-online.de/nachricht/21777755-deutsche-bahn-bilanz-aktionsplan-sicherheit",
+      "published_at": "2026-12-02T04:50:04Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-02T05:42:09Z",
+      "region": "EU"
+    },
+    {
+      "id": "3999fce4ffdca265",
+      "source": "wso_nachrichten",
+      "title": "BVB trifft im DFB-Pokal auf die Eintracht, Bayer auf RB",
+      "summary": "BERLIN (dpa-AFX) - Der aktuelle Bundesliga-Spitzenreiter Borussia Dortmund will mit einem Sieg bei Eintracht Frankfurt ins Viertelfinale des DFB-Pokals einziehen. Die Dortmunder m\u00fcssen beim Spiel an diesem Mittwoch (20.45 Uhr/ARD und Sky) aber auf den Griechen Konstantinos Karetsas verzichten. Der 19-J\u00e4hrige verletzte sich bei der ersten Bundesliga-Niederlage der Dortmunder in der laufenden Saison",
+      "url": "https://www.wallstreet-online.de/nachricht/21777749-bvb-trifft-dfb-pokal-eintracht-bayer-rb",
+      "published_at": "2026-12-02T04:50:03Z",
+      "tickers": [
+        "BAYN.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:42:09Z",
+      "region": "EU"
+    },
+    {
+      "id": "56e7fc48f399d9de",
+      "source": "wso_nachrichten",
+      "title": "Er war immer da: Warren Buffett ist tot",
+      "summary": "Berkshire Hathaway teilte in der Nacht auf Mittwoch (MEZ) mit, dass ihr langj\u00e4hriger Chef friedlich verstorben sei. Der New Yorker B\u00f6rsenriese, den Buffett aus einem maroden Textilbetrieb zu einem der wertvollsten Unternehmen der Welt formte, verlor damit seinen Gr\u00fcnder und wichtigsten Architekten. Warren Edward Buffett wurde am 30. August 1930 in Omaha, Nebraska, geboren \u2013 Der Beitrag Er",
+      "url": "https://www.wallstreet-online.de/nachricht/21777728-da-warren-buffett-tot",
+      "published_at": "2026-12-02T04:47:20Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:42:09Z",
+      "region": "EU"
+    },
+    {
+      "id": "3d38957598be1acf",
+      "source": "eqs_google",
+      "title": "AIXTRON SE beschlie\u00dft Aktienr\u00fcckkaufprogramm f\u00fcr aktienbasierte Verg\u00fctungsprogramme | Ad-hoc - EQS News",
+      "summary": "AIXTRON SE beschlie\u00dft Aktienr\u00fcckkaufprogramm f\u00fcr aktienbasierte Verg\u00fctungsprogramme | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOMnpTTWRueUc0Nl9kY1JhaFRTWFE3Sml2a19BNWtsWWVnQlBzdWg5WlFjQzhlSVoyTzJ4dWNnMUdoQ2dpX0lYeDFnUDVISVJuTkNmY0FwaTNCMjNiZExHbVFjblM2WkJpcS1XNHZlbkdtRENMaEp3aXJMTWFyYWU2NGZlRkx2ZWFLY09TY2VubHo3NC1kMGNtN1hySnRVWUNMbi16dXk0NHZpYnJ1Y2w4V1dYSWZEQmZVd0lFY2tqQjk1bmYtaUNGNnluYThfd3BtNWxERWI5X0JCcGo0djdmTUliaXZrRXRXU3o3SS1DRS0wZ0hlTU9KNEg3dTlPd1dNdENJdVFORVVDdlJjVGFRb01NZUJiNjd4ckFyYi1UU3hidw?oc=5",
+      "published_at": "2026-12-02T03:51:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "7d3f60208f8eb241",
+      "source": "eqs_google",
+      "title": "AIXTRON unterzeichnet Vereinbarung zum Erwerb des ALD-Unternehmens ISAC Research | Ad-hoc - EQS News",
+      "summary": "AIXTRON unterzeichnet Vereinbarung zum Erwerb des ALD-Unternehmens ISAC Research | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZGNVWDZqdlRDRE5XTk1weWdWZWpzZWRHb2V4b0FmNkxFY1dCWDRHVE9DS3BYcURaeFZEMjhyMklQVmphNW53RWc5UktodVhNQlZCc0ROLU5xRmtHR1U3WF9YWTl6M01hdDRZN1h2TlpsdlVjME1wamtWbWMxRk12Tmh2ejVZdlp4M19mUmZKX3h6b212MTBVbEpJYkpySTRJdVdEd3Y3aklWR3BLd1c0MVRlcGNfOTQ0WVJhYmRaaVVBc0hpcHlqUERINDJodjN6TFJLUmRzXzhYa19TeGFENUI5V2Q2Q2lORzJLc0p1OEpvVGN5cFZiamFYX01VV05DYTYxTExDb090NktkUlNnMkRWVWZBZ2xE?oc=5",
+      "published_at": "2026-12-02T03:07:00Z",
+      "tickers": [
+        "RWE.DE"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "45cb1c5a553c8a53",
+      "source": "yahoo_eu",
+      "title": "DoktorABC started Adventskalender in Deutschland: 24 T\u00fcrchen, 12 Technikpreise und einen Volkswagen T-Roc R-Line zu gewinnen",
+      "summary": "DoktorABC, eine der f\u00fchrenden deutschen Telemedizin-Plattformen, hat heute seine Adventskalender-Aktion in Deutschland gestartet. Vom 1. bis zum 24. Dezember 2026 k\u00f6nnen Teilnehmer unter funnel.doktorabc.com/advent/calendars t\u00e4glich ein T\u00fcrchen \u00f6ffnen. Jedes ge\u00f6ffnete T\u00fcrchen bringt ein Los f\u00fcr den Hauptgewinn, einen brandneuen Volkswagen T-Roc R-Line im Wert von rund 38.000 Euro, der am 25. Dezember verlost wird. Zus\u00e4tzlich werden in vier Produktverlosungen jeweils ein iPhone 18 Pro, eine Apple",
+      "url": "https://de.finance.yahoo.com/nachrichten/doktorabc-started-adventskalender-deutschland-24-195000633.html?.tsrc=rss",
+      "published_at": "2026-12-01T19:50:00Z",
+      "tickers": [
+        "VOW3.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "7f783bda30a43c50",
+      "source": "yahoo_eu",
+      "title": "Deutsche Bank w\u00e4hlt Elliptic zur Unterst\u00fctzung des On-Chain-Risikomanagements f\u00fcr ihren Verwahrungsdienst f\u00fcr digitale Verm\u00f6genswerte aus",
+      "summary": "NEW YORK, December 01, 2026--Elliptic, das auf On-Chain-Risiko- und Compliance-L\u00f6sungen spezialisierte Unternehmen, gab heute bekannt, dass die Deutsche Bank sich f\u00fcr die On-Chain-Risikoanalysel\u00f6sungen von Elliptic entschieden hat, um das Risikomanagement im Rahmen ihres Risikomanagement-Frameworks f\u00fcr digitale Verm\u00f6genswerte zu unterst\u00fctzen, einschlie\u00dflich der neuen Verwahrungsl\u00f6sung f\u00fcr digitale Verm\u00f6genswerte f\u00fcr institutionelle und Firmenkunden. Die Deutsche Bank hatte die Einf\u00fchrung am 16.",
+      "url": "https://de.finance.yahoo.com/nachrichten/deutsche-bank-w%C3%A4hlt-elliptic-unterst%C3%BCtzung-181500085.html?.tsrc=rss",
+      "published_at": "2026-12-01T18:15:00Z",
+      "tickers": [
+        "DBK.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "dc7537e5b0248a83",
+      "source": "eqs_google",
+      "title": "Insider-Verkauf bei GEA Group f\u00fcr 3,6 Millionen Euro - Investing.com Deutsch",
+      "summary": "Insider-Verkauf bei GEA Group f\u00fcr 3,6 Millionen Euro &nbsp;&nbsp; Investing.com Deutsch",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjE4SHc4OVpHYkZjMTJ4YjBRck1xVlFMSHoxZDlGYi1Ta2pMeHVkTVZVNVZOUWZGNS1LV1g3YUVKcmctZ2E3elktR2pxWVVVOHpfZHl5S1I5b0NiTGpSMVRuaHI4aHhub0lZN2YyUFBNN2h2UXNNZy1QX2NwOE55Zjl2Tnc5M1RsazNNbjhscmNoNHAxWlZBQ1FUc3VKRENXcHlEZTBJelhLVVQzWnhWc0h5WjU?oc=5",
+      "published_at": "2026-12-01T17:02:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:45:14Z",
+      "region": "EU"
+    },
+    {
+      "id": "672271313a231df3",
+      "source": "eqs_google",
+      "title": "Corestate Capital Holding S.A.: Beabsichtigte Verl\u00e4ngerung der Laufzeit der Super Senior Notes und Kapitalisierung der Zinsen unter den Senior Notes | Ad-hoc - EQS News",
+      "summary": "Corestate Capital Holding S.A.: Beabsichtigte Verl\u00e4ngerung der Laufzeit der Super Senior Notes und Kapitalisierung der Zinsen unter den Senior Notes | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPcWRMTDd4SWxqMjhxVmUwWU1BMnF1WGNYbHM2M1dtS1BjYTFoQ0NsRjFxWGctVlZqSkRpbEd2b1NqU1ZwYjE4VHU0STBLOHlSZGk0NjliTV8yWU9PbUdzVERCX0lRYms0blJpWHlxalgxeDkwNy1YMlJFXzRrLXh5SGxJQ3hjMHBtRHhvQmlOV3hyRGFMZmZJeG9ucVhNeVNCMmZfbnl0eVR0UjNHbVgxbF9xcllHeE93aVd4ZC11R1pTRmVUWGxyNlNHRnFBYUcxdEl6X0VXc01aTkhFdG83bm9aVndGSGViQ3dGRS03ZXA3ak5VbEd5bVotc3lJbVBFOC1nT2I4NnlxSHhCZ21HbzA1ZFBuTGstMjBoRG1DU3FDOHlRdnJXeGRwUENRN1R2T3pKRkwtcWVISWJsY3A4WEFjcm92QjdxTWRyOUM3a0poMW5qT0Q0S3JSWllrSlQtSGVGRVBfM0JnMng0X29taDBR?oc=5",
+      "published_at": "2026-12-01T16:54:00Z",
+      "tickers": [
+        "INGA.AS",
+        "ENI.MI"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "d77a860b92992fe6",
+      "source": "eqs_google",
+      "title": "Gerresheimer AG ernennt Dr. Michael Quirmbach zum Vorstandsvorsitzenden | Ad-hoc - EQS News",
+      "summary": "Gerresheimer AG ernennt Dr. Michael Quirmbach zum Vorstandsvorsitzenden | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPakVxX2owTzhoWDI4UGdjMHVSQlZCTkkwb2J4T0d2RndrNTZyUkZIZFhsSHYzeWtrNkUwaVNwV29fUzItRGRGdGxXRm9XcHlKWmtFYnpYTHFCVDRTU19fR241M2JsOVVGazJ6R0txdWRMX3BnT2lvM1RHX0VpaVk2R0FVczR0S244TW1Bb3lXX0V0SE5ERWoyOW0xYlJDZUsxMW9ZTlhTWnp2X2ZrSnhJaHp1THRfOXZieUwyRWs0dnRTWE5LRGQ2QUxDbml5U2d5ZW83dXRseS0xeWZKVkc0WlRWQ2pJRDhsQnZ0NHhkRjhsMXNBdGVyVmJubm5BRlNzUEx1OVFrMzNPd0U?oc=5",
+      "published_at": "2026-12-01T16:00:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:51:08Z",
+      "region": "EU"
+    },
+    {
+      "id": "bc1f15bb3589c265",
+      "source": "yahoo_eu",
+      "title": "Golf-Produktion in Mexiko: Betriebsrat droht mit Blockade",
+      "summary": "Der Betriebsrat von Volkswagen kn\u00fcpft die Verlagerung der Golf-Produktion nach Mexiko an ein Modernisierungsprojekt im Stammwerk. \"Wir haben immer gesagt: Der Verbrenner-Golf geht hier nur raus, weil wir die Fabrik f\u00fcr die Gamechanger-Verfahren umfangreich umbauen m\u00fcssen\", sagte VW -Betriebsratschefin Daniela Cavallo auf einer Betriebsversammlung. Wenn dieser Ansatz in Wolfsburg nicht komme, dann gehe das Modell auch nicht nach Mexiko. Geplant ist die Verlagerung nac",
+      "url": "https://de.finance.yahoo.com/nachrichten/golf-produktion-mexiko-betriebsrat-droht-154352864.html?.tsrc=rss",
+      "published_at": "2026-12-01T15:43:52Z",
+      "tickers": [
+        "VOW3.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "1994a4d2255849f3",
+      "source": "yahoo_eu",
+      "title": "Novo Nordisk: BofA stuft auf \u201eUnderperform\u201c ab und senkt Kursziel auf 285 DKK",
+      "summary": "Investing.com \u2013 F\u00fcr Aktion\u00e4re von Novo Nordisk kommt der n\u00e4chste D\u00e4mpfer: Die Bank of America hat den d\u00e4nischen Pharmakonzern am Dienstag auf \u201eUnderperform\u201c abgestuft und das Kursziel von 350 auf 285 d\u00e4nische Kronen gekappt. Ausschlaggebend ist die geringe Sichtbarkeit des k\u00fcnftigen Wachstums.",
+      "url": "https://de.finance.yahoo.com/nachrichten/novo-nordisk-bofa-stuft-underperform-153854338.html?.tsrc=rss",
+      "published_at": "2026-12-01T15:38:54Z",
+      "tickers": [
+        "RO.SW",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "deaa27ef9fcb4794",
+      "source": "eqs_google",
+      "title": "Amtsgericht er\u00f6ffnet Insolvenzverfahren in Eigenverwaltung der PANDION AG sowie weiterer Tochtergesellschaften | Ad-hoc - EQS News",
+      "summary": "Amtsgericht er\u00f6ffnet Insolvenzverfahren in Eigenverwaltung der PANDION AG sowie weiterer Tochtergesellschaften | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSUZsVmk5SG9paXVBdEI1ckY2dFNyYlUzNS1kenhYV09SYXJlQkNydks2NkZ5dXMyLWtKN29xMEF6MUNNSHV4aVFvN1hsNl94R2ZuYUwySENBUlFEX0VNTGhBajI0Yzlfb2xYSmtGQmdZNnhEb1lrT0lVWTcxR2JDb1BiaDZYbWFwNkRvUHZGYUVfYmI3RWlONWFVckdrMWFFVmVhMWd3QWdDRVIyY3VTZVVqU1g1RHVfTmpsVVg5SVI3YmFOSThvbm4tN3BoMnZ4MTNqNzUtQU9ybUN1T2duOXBQS0R6NUp4SlNTOVR2QlJmSWxuV3A5LTRZT1hhcFJENlRYZ293T3diUXFsMUtrR3NJT1lSdw?oc=5",
+      "published_at": "2026-12-01T14:47:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "462d129642791c89",
+      "source": "yahoo_eu",
+      "title": "Trade Republic zahlt 5 Prozent Zinsen \u2013 doch diese Haken gibt es",
+      "summary": "Trade Republic zahlt Neukunden in Deutschland ab sofort f\u00fcnf Prozent Zinsen aufs Tagesgeld, aber nur auf bis zu 20.000 Euro und nur bis zum 1. Februar 2027. Es ist der h\u00f6chste Satz in der aktuellen Verivox-Auswertung der Aktionsangebote. Bei 50.000 Euro \u00fcber vier Monate bringen Chase und ING mit vier Prozent mehr Zinsen.",
+      "url": "https://www.businessinsider.de/wirtschaft/trade-republic-zahlt-5-prozent-zinsen-doch-es-gibt-haken/3610xnb/?.tsrc=rss",
+      "published_at": "2026-12-01T13:53:26Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:00Z",
+      "region": "EU"
+    },
+    {
+      "id": "05a2adea9d284fb0",
+      "source": "eqs_google",
+      "title": "INDUS Holding Aktiengesellschaft: Geplanter Wechsel im Vorstandsvorsitz | Ad-hoc - EQS News",
+      "summary": "INDUS Holding Aktiengesellschaft: Geplanter Wechsel im Vorstandsvorsitz | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaWVvQlRzX2tQVWZTRzlUdzlTc19XbHZiUFExQ1Jydi1IeDROTTR6TUpIeU03WHlpek1ob2lpdEhXRTF0ZnYtNVA4ZDdaQndjOVRIc0twZlBSNVFjRjVaeXUzMFM5aFVPMWJ6MG03aFY3RldDclFmN01QdTl0X0V5VEszT04wNnRkYVVyWFJ3Y1JVQUdOb0VjWmlMcTBQLVVOLVRJZXZpelhtbXgwRkU3RmVUTmRhM3hwakR4MEpRMHlhMWxUU0Fhd3ltV2FoVFZTR1B5Zk9sTDhpRzRYNzUzdnphUzVfc1lnQVV6WlNER0g2WmR4MnFHU3N5Y3l6OGpDUVdQRmRfVGt2SFE?oc=5",
+      "published_at": "2026-12-01T12:09:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "7dc8f5b092311e58",
+      "source": "eqs_google",
+      "title": "LEWAG Holding AG senkt Ergebnisprognose f\u00fcr das Gesch\u00e4ftsjahr 2026 | Ad-hoc - EQS News",
+      "summary": "LEWAG Holding AG senkt Ergebnisprognose f\u00fcr das Gesch\u00e4ftsjahr 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTnlXT3Nvb1hhVTM4ak1TLWN0VnZOZ3lMblpLMUZmNEpSdG9iTGMyMnB2ZXVHcE1QN3VDM1dvci1JZThGamh0b1JBRXJYZ25PZWFudW5ETkdEdFJ1azF2UTdnRXdnTDJKMEdRZzZYdmxmRnEwNmtRSmw5WUxjOU1CY1RSM0lRdkl2bmI1Z2tuNl9zTUtNNk5TMTNic0xYQzNBVkd3NjdTSXRSV1oxR3p2aF94RmROS3htVU9ZOEhBcG1fWUtoUHJPdnBXZGwyeENfQ25ZWHZHY1FJNzhLSHkyaVViTVhWdWhWTjBpWGZYajd5MmpPR1N2M3NWbUsxWXRkSkhIOW1JRVA?oc=5",
+      "published_at": "2026-12-01T11:53:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "9f109ef6e3ff4808",
+      "source": "eqs_google",
+      "title": "LEWAG Holding AG senkt Ergebnisprognose f\u00fcr das Gesch\u00e4ftsjahr 2026 | Ad-hoc - EQS News",
+      "summary": "LEWAG Holding AG senkt Ergebnisprognose f\u00fcr das Gesch\u00e4ftsjahr 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSlF2U3BsaWNCazhRTkpLUmIwajFNRC1Mc2d4OW0xbk45MmRFbWdLSDNOeTJ0N1J6NDZ4S09pQXlkUUFYZUR0dExYRjgyUGNPT2Z3TmNaT1lVZWRfdlNMYXl1cHVwYVZXNkpXRFRtdnp0eUNKSUE2bldPRVR4WGxNbkR5WXNBeS1SVWwya1ZKd1Y5V1NBRk9ZV1VHaHZSUnR0bnBlWERmbjItTlNOeXFyRXEyM0RMZ2pCUXNpWHI4aE9LVFJqc3F5VXV4SUxNYmNzQmRSOUI5RHJKbTlVbFVUSVJn?oc=5",
+      "published_at": "2026-12-01T11:53:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:51:08Z",
+      "region": "EU"
+    },
+    {
+      "id": "235b013f301821af",
+      "source": "eqs_google",
+      "title": "LEWAG Holding AG Lowers Earnings Forecast for Fiscal Year 2026 | Ad-hoc - EQS News",
+      "summary": "LEWAG Holding AG Lowers Earnings Forecast for Fiscal Year 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ2Q1ZEZzd29iVS0wT1Mwekg0TktKQmROa0JIcTVzU2FNNjZPRXlDWUE3dWZ3TmxHX3ZNRDF5YXl6Rml0ZXFYazE0WUt2djNJVnNZMzcxQ0hvdXlGYUxSTHNHVTM2TlRZdWJndktKTGhJZTVmZVlNSXRqNUhUdk5EVWdmRXBjZzBIbV9DNFJPOVJmMld2NzR2ZDNFQ25tNUVDdG1NWU1TMmZOSTlYbU9MU3BSUmdoNExacVg5ci1VTFJMc3hFcnVRek5ZTGR5Q0xWa0QxYTR3U096dw?oc=5",
+      "published_at": "2026-12-01T11:53:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-02T05:51:08Z",
+      "region": "EU"
+    },
+    {
+      "id": "94c68e92fc6fc504",
+      "source": "eqs_google",
+      "title": "RH\u00d6N-KLINIKUM Aktiengesellschaft: Asklepios Kliniken GmbH & Co. KGaA \u00fcbermittelt f\u00f6rmliches Squeeze-out-Verlangen und legt Barabfindung f\u00fcr die \u00dcbertragung der Aktien der Minderheitsaktion\u00e4re fest | Ad-hoc - EQS News",
+      "summary": "RH\u00d6N-KLINIKUM Aktiengesellschaft: Asklepios Kliniken GmbH & Co. KGaA \u00fcbermittelt f\u00f6rmliches Squeeze-out-Verlangen und legt Barabfindung f\u00fcr die \u00dcbertragung der Aktien der Minderheitsaktion\u00e4re fest | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNdHBjMVFOMzhzWkZPN1JDcGpWMjFWOUY4Yy1ta3hBQy1XREJVVmJGejZPU3lsUjNFLXd3d0sxSjZxTGtCTkVnOUV3RUxhcHdJVFF2bnUtWkhVakhZRlFaM3hLX2FPem9Bdm00cmJsOGRuWVFzalM3MGRfa2FNQnZja2NaelNhMkFEYkx1TlVzb29QQ1JQRG1wZllMM1Y3c09PS3JFTUZJemxBY0stV1VJd3dsSUMyNlk2YjJBUTJvSG0xZ3QzZlJWdFRXbXgzUVAyT2plWDFKOWNlSXhxMlA4Zm8tbThvOVVvR1pHUDNFM0tTMXNpV3NncXoxOTNoZzNwVWVHUUdzVl9qdEJ6T1NGZTlVQlJHYkdLb3RxVUdPYnloT0NvcDREUnJoaXJZd1llM2JqMVBuWmdhbkoxdHBRbXdDQnVQN1ZLUlJscDRyZU9kcHpicUlyaFVRSG81UGxxUUI1WjJ0WmdwejdJTEFLdDhreWFXeE96cFkxZVhIQXJybEN2ZXRKS09hNVAxSFVXc01vZlpDNUpPWVJzMWczTmZ5Y3JtQ2x4QTNqX0tHQWFic2hWLWc?oc=5",
+      "published_at": "2026-12-01T11:28:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "mna",
+      "direction": "bullish",
+      "news_side": "long",
+      "actionable": true,
+      "eu_category": "mna",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
+      "id": "64a72e677faf13d2",
+      "source": "eqs_google",
+      "title": "GEA Aktie Prognose: CEO Klebert verkauft Aktien f\u00fcr 3,58 Mio. Euro - Warnsignal vor dem Abschied oder Routine? - AktienCheck.de",
+      "summary": "GEA Aktie Prognose: CEO Klebert verkauft Aktien f\u00fcr 3,58 Mio. Euro - Warnsignal vor dem Abschied oder Routine? &nbsp;&nbsp; AktienCheck.de",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZGVrbVk1TS1IalNBeW5iSU42WUY4dGlreXJrU1lfUnhNR29pempqQWFWUGtnLW9jcUpnQWQ3bENlRzhYSi1SYnJwelhQanlLaGFOR2JpR3NLTzd2aFNmUmVUejdTWnRPRlBlTDFiWjJQbkYwLWs4VlB2VDVTX1dLeXRfUFNvSE5tOC1wRjN6ck4zVnFHYXF4NVlySUlzWU1VN2ZIbG1FR28wQTJSQVJj?oc=5",
+      "published_at": "2026-12-01T11:17:15Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:45:14Z",
+      "region": "EU"
+    },
+    {
+      "id": "efba46d4a57e0e3f",
+      "source": "yahoo_eu",
+      "title": "AKTIE IM FOKUS: Bayer stark - Neben Astrazeneca Favorit von Bank of America",
+      "summary": "Die Aktien von Bayer haben sich am Dienstag mit plus 3 Prozent wieder auf ihr Jahreshoch von 57,84 Euro zubewegt. Die Leverkusener kamen im gro\u00dfen Pharma-Ausblick f\u00fcr 2027 der Bank of America (BofA) gut weg. Sie sind gemeinsam mit Astrazeneca die Favoriten des Analysten Sachin Jain.",
+      "url": "https://de.finance.yahoo.com/nachrichten/aktie-fokus-bayer-stark-neben-110127828.html?.tsrc=rss",
+      "published_at": "2026-12-01T11:01:27Z",
+      "tickers": [
+        "AZN.L",
+        "BAYN.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-02T06:03:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "3b6634b80bdb3698",
+      "source": "eqs_google",
+      "title": "REINET INVESTMENTS S.C.A. SHARE BUYBACK PROGRAMME \u2013 UPDATE 01 December 2026 | Ad-hoc - EQS News",
+      "summary": "REINET INVESTMENTS S.C.A. SHARE BUYBACK PROGRAMME \u2013 UPDATE 01 December 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTHhuYnFabnlyakRNNWNRcW1IQ0VobFVGSUthUlpmZDRNeU9ZVzhZRGtqcXJJV0dWSkhCdnFaai1SU19BZW9qTThuQ01Wc3ZBTWhHR1BscUxXS3FCQ01iQTJtN0RhdUxpREtkc2p3c3NiYnFidG5rZWdKN0RmdzVMVnhPbW5tQjdfck82V1kzS2tqdjNGa3FUeFhoVlNtVmNmdGt3dDM4TUFwXzZKRXBtVDlZLWl0ZFZGTVpPb0NIYlVHdDN2LWt4cUN3eHdKWHI4TGg1RllDVXc5LS1kWndDZHNxOXB1VFU?oc=5",
+      "published_at": "2026-12-01T06:11:34Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:51:08Z",
+      "region": "EU"
+    },
+    {
+      "id": "7ff033622ad95d5e",
+      "source": "eqs_google",
+      "title": "CSG Aktie: RBC kappt Kursziel fast um die H\u00e4lfte - Finanztrends",
+      "summary": "CSG Aktie: RBC kappt Kursziel fast um die H\u00e4lfte &nbsp;&nbsp; Finanztrends",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTWhVSzZMNjVjaWJKOXpEaHRDMVFsaU1EYmU3MGgwZnhOc1RCU054dy1NS21OLTJad3lldTQzanFzSXlZaFp5eEFjNkZnYm5NR2w1d1NRMkl2aDhGU3BqMG05bHIwWHhkMmE1WnNNYlFNam9Vd1BMRmFXa0E5ckk1ckxRaV8?oc=5",
+      "published_at": "2026-12-01T06:04:10Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:58Z",
+      "region": "EU"
+    },
+    {
+      "id": "6c9d4493112c6556",
+      "source": "yahoo_eu",
+      "title": "BSW in Sachsen will Klarheit \u00fcber Zukunft von Volkswagen in Zwickau",
+      "summary": "Das BSW im S\u00e4chsischen Landtag pocht auf Klarheit \u00fcber die Zukunft von Volkswagen am Standort Zwickau. Die s\u00e4chsische Regierung verf\u00fcge nach eigener Auskunft weder \u00fcber konkrete Erkenntnisse zur Fahrzeugproduktion in Zwickau 2030 noch \u00fcber Kenntnisse zu Kriterien, nach denen Volkswagen k\u00fcnftig Modelle und Produktionsvolumina auf seine Standorte verteilen will, teilte die Fraktion und zog damit ein Fazit aus der Antwort auf eine Kleine Anfrage des Abgeordneten Bernd Rudolph.",
+      "url": "https://de.finance.yahoo.com/nachrichten/bsw-sachsen-will-klarheit-%C3%BC-050841166.html?.tsrc=rss",
+      "published_at": "2026-12-01T05:08:41Z",
+      "tickers": [
+        "VOW3.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "d98d27ff3efaa8a8",
+      "source": "eqs_google",
+      "title": "Cherry SE: Vorl\u00e4ufige Zahlen f\u00fcr das erste Quartal 2026 | Ad-hoc - EQS News",
+      "summary": "Cherry SE: Vorl\u00e4ufige Zahlen f\u00fcr das erste Quartal 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVEdmYmxnQU13OHJzQzVzV2FZLUNDd1ZqcF9BbWJTb3JrMXpXY0FINTFrUkI1YkxPTWZ0TGFTdVNhbUEtX0VUeWVHeWdzU0ZuOWlLUm1NUmpzOTNOaV9uTTUyOFYtbENfMWxjWXhwQlVjZ21Janc2Z0VKVVZaa0dUQWlhN3ZnN19lRTc1RmFGWEpzMHBSS3FBQ1JSMFl1TU10eWlKdzZ6UndtUFg4ZG1WV0ozUFVqTzl5aUxUd3BHaWRGSFR3Qnpvdy1WMTFGQQ?oc=5",
+      "published_at": "2026-12-01T04:43:15Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:51:08Z",
+      "region": "EU"
+    },
+    {
       "id": "495909b6c09066a4",
       "source": "wso_nachrichten",
       "title": "TIGR SHAREHOLDER NOTICE: Faruqi & Faruqi, LLP Reminds UP Fintech Investors of Securities Class Action Lawsuit Deadline on December 28, 2026",
@@ -563,6 +1879,25 @@
       "region": "EU"
     },
     {
+      "id": "763a08c6afc8bd0c",
+      "source": "eqs_google",
+      "title": "Gerresheimer AG schlie\u00dft Verkauf des Primary Packaging Plastics Gesch\u00e4fts noch im Gesch\u00e4ftsjahr 2026 ab | Ad-hoc - EQS News",
+      "summary": "Gerresheimer AG schlie\u00dft Verkauf des Primary Packaging Plastics Gesch\u00e4fts noch im Gesch\u00e4ftsjahr 2026 ab | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOTjZDUzEwR3ZhN3BxS3duRGJ6U0lDaFpwNnduU2xLTjlZSFNmeG5QTGRqSWJSUV9IRGtCcWprZ09lMFR6UnhNRnBIeE1iRkpBZXRPYkNUdTB0STVJeVc5bDN4R1NrOFRzVWNvc2ExMHU5bWFNeGxyOWloVktXTmZwbXF2LVhaQk9Hd1ZFcGhkemgtNFE3eWdXNmV0Z3ExVDhZUkxqMWttSTN2ZVJ0NmVsM0RCUTc3a2VuSk9rX2JYbzdYc3lFNU9YaXRrT0tOenpoaEFhUUN0ajBYZzV1UVQtdmJLTC1mU2h5WHBoT3pZX1VBVnhoME1aWmEybTVxeHlYa05oUS1hamNoX1ZRMkU4TDdhRDNodmotdjliR0NSeTc2eW9FNy1YaFNyc3FCRzlVMEwxeWdQRTFPU3c?oc=5",
+      "published_at": "2026-11-30T19:39:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
+      "region": "EU"
+    },
+    {
       "id": "aa4e7fa8790e77a4",
       "source": "eqs_google",
       "title": "Rocket Lab Aktie: Mizuho setzt das Kursziel auf 40 Dollar - B\u00f6rse Express",
@@ -576,7 +1911,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:38Z",
+      "scanned_at": "2026-12-02T05:57:03Z",
       "region": "EU"
     },
     {
@@ -596,6 +1931,25 @@
       "actionable": true,
       "eu_category": "other_8k",
       "scanned_at": "2026-11-30T21:16:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "555da2a2fe601a66",
+      "source": "eqs_google",
+      "title": "edding Aktiengesellschaft: Prognoseanpassung f\u00fcr das Gesch\u00e4ftsjahr 2026 | Ad-hoc - EQS News",
+      "summary": "edding Aktiengesellschaft: Prognoseanpassung f\u00fcr das Gesch\u00e4ftsjahr 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQTBFajY2LUxpVnA4X2doRzhtT2NRYnFjS2cxQzQ0dWNIdC1OZ1FnWVRjLWtFbUxpUnRTaExFSkR4YWEyNnJwZ2Mxb2xjUE9SOTVUMHZ3NHBGNXhkd0RTNVR0Y0syUzVKT3lLaUFWNUVoeGNxQTMwZjZlc1p1ZjRRWlZJWTZfaFVoTV9hczVkRTFhMHpacjhENjhqaGZ0cW1XSDZPeWdVTXpqWnJQb1lDZmd6TVFfMkpmTUpIclJKcmhaZktKal9FUkMtNVVWQ0p6MzJ1d2hnUXBIaVhuUTBrSXIwX0I?oc=5",
+      "published_at": "2026-11-30T17:11:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:51:08Z",
       "region": "EU"
     },
     {
@@ -631,7 +1985,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -651,7 +2005,7 @@
       "news_side": "short",
       "actionable": true,
       "eu_category": "offering",
-      "scanned_at": "2026-11-30T21:16:38Z",
+      "scanned_at": "2026-12-02T06:02:57Z",
       "region": "EU"
     },
     {
@@ -668,7 +2022,27 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:38Z",
+      "scanned_at": "2026-12-02T06:02:58Z",
+      "region": "EU"
+    },
+    {
+      "id": "c0c4a97d59aacc74",
+      "source": "yahoo_eu",
+      "title": "Allianz erh\u00f6ht Verzinsung f\u00fcr Lebensversicherungen",
+      "summary": "Frohe Kunde f\u00fcr die Millionenschar der Lebensversicherungskunden in Deutschland: Die Zinsen in der popul\u00e4rsten Form der privaten Altersvorsorge werden im kommenden Jahr im Schnitt voraussichtlich steigen. Marktf\u00fchrer Allianz Leben k\u00fcndigt f\u00fcr die seit einigen Jahren \u00fcblichen kapitalmarktnahen Vertr\u00e4ge mit abgespeckter Garantie einen Sprung der Gesamtverzinsung auf 4,1 Prozent an. \"Eine starke Zinsmarke ist wieder da\", sagte der f\u00fcr das Privatkundengesch\u00e4ft zust\u00e4ndige Vorstand Volk",
+      "url": "https://de.finance.yahoo.com/nachrichten/allianz-erh%C3%B6ht-verzinsung-f%C3%BCr-lebensversicherungen-103317376.html?.tsrc=rss",
+      "published_at": "2026-11-30T10:33:17Z",
+      "tickers": [
+        "ALV.DE",
+        "GSK.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -687,7 +2061,26 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "f21cb52d4e91212a",
+      "source": "yahoo_eu",
+      "title": "H\u00f6here Lebensversicherungszinsen - Allianz \u00fcber vier Prozent",
+      "summary": "In der Lebensversicherung ist von Tiefzinsen keine Rede mehr. Und die Einf\u00fchrung des gef\u00f6rderten Altersvorsorgedepots wird die Gesch\u00e4fte von Versicherungen und Banken wahrscheinlich befl\u00fcgeln.",
+      "url": "https://de.finance.yahoo.com/nachrichten/h%C3%B6here-lebensversicherungszinsen-allianz-%C3%BC-vier-101735499.html?.tsrc=rss",
+      "published_at": "2026-11-30T10:17:35Z",
+      "tickers": [
+        "ALV.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -704,7 +2097,24 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:38Z",
+      "scanned_at": "2026-12-02T06:02:58Z",
+      "region": "EU"
+    },
+    {
+      "id": "6f00668329f31d16",
+      "source": "eqs_google",
+      "title": "InTiCa Systems SE: InTiCa Systems SE beschlie\u00dft Antrag auf Er\u00f6ffnung eines Insolvenzverfahrens \u2013 Verlust in H\u00f6he der H\u00e4lfte des Grundkapitals \u2013 Prognose f\u00fcr 2026 wird zur\u00fcckgenommen | Ad-hoc - EQS News",
+      "summary": "InTiCa Systems SE: InTiCa Systems SE beschlie\u00dft Antrag auf Er\u00f6ffnung eines Insolvenzverfahrens \u2013 Verlust in H\u00f6he der H\u00e4lfte des Grundkapitals \u2013 Prognose f\u00fcr 2026 wird zur\u00fcckgenommen | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNZ1pFVTZ1RDdTS0JNNWt6RFdtVFVGVmdoSUl3cEE2ZWwyVTE4SXNGbmNOQW00TmlhNkx4X0ZRa1REdGtFV0JmNGJDczhaV0xNXzl0TmtxT2RPUm5SQUZlQVZIYk1ONEJLZW5VWElBc2lKd2d2Z2xNN0l5S21ZcXJFTHI4OEYxaXEyTEFtQXFDZU9ucU8tYllFRDRlZTBJcVNsUElpblNXakU0c0h2R3ZLRHZINUpTRG91Tlk5d0JhSGlvdGx0QkdWbW1LaDdvbmx0eEFKSGdMRnpmOXVHUEZScmo3WHhjdjR2Q0VENTNfbHdBSGJaaEFCcDFzVjB3aHFHamhWTU1uNmJWOGRSTjBpTWctbzh2bFFyX2dkcHV3N3htdExMOWptOWZKMktKQUFaZGdOalhya1RJSzl6RWp3d3hHbEo4dEhEc2NxeURONXhRYWh0cUpNQzBac3ota0UzODdWZWhGMktiUmtrOE5ORk5QQzM0NGFtTm1lNDY3VGxlUGdhbWZ0SUlEejFJd3lIQWxaVG8tRkw5aF84bmpmNQ?oc=5",
+      "published_at": "2026-11-30T09:41:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:02:56Z",
       "region": "EU"
     },
     {
@@ -721,7 +2131,24 @@
       "news_side": "short",
       "actionable": true,
       "eu_category": "offering",
-      "scanned_at": "2026-11-30T21:16:37Z",
+      "scanned_at": "2026-12-02T05:51:08Z",
+      "region": "EU"
+    },
+    {
+      "id": "37b98064872f545c",
+      "source": "eqs_google",
+      "title": "EPH Group AG: EPH Group AG f\u00fchrt Kapitalerh\u00f6hung nicht durch | Ad-hoc - EQS News",
+      "summary": "EPH Group AG: EPH Group AG f\u00fchrt Kapitalerh\u00f6hung nicht durch | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNT3BEVnBiV0EwelpLV3h0RnFld29tWFdralFfdjlVYmZXRnJPcHdNVmkzNGVZUEpsUlIxTlZuLS1fd0JHNGZNN3hvb2FlOGtUZHA5UkhkNnpiUTAwWG1wQjZpZnhFdDM3MzBSLTdJclgtMUNVamZhTk9BLS10dUFaa3Q4XzFOaUdnZWZHY09GSVp6STVsZzFTQ0xUWXdMUXBaUGFLbUhqM0NuTGJoN29OcGVuTXh4RW1LYTdQSFJWZTJiR3E1OFhjYXFhNnBTc190bl91T0w5QkFQOWd6N3M2WmZKWmVGWERLcWxsd2U0bndURWlaZGJXUWpMTDFFUGM?oc=5",
+      "published_at": "2026-11-30T09:04:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "offering",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "eu_category": "offering",
+      "scanned_at": "2026-12-02T06:02:56Z",
       "region": "EU"
     },
     {
@@ -740,7 +2167,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
       "region": "EU"
     },
     {
@@ -759,7 +2186,27 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
+      "region": "EU"
+    },
+    {
+      "id": "8220dcdbcd06c6f2",
+      "source": "yahoo_eu",
+      "title": "AXA vs. Allianz: 5,1 % Dividende oder mehr Qualit\u00e4t? Welche Aktie ich 2027 kaufen w\u00fcrde!",
+      "summary": "AXA oder Allianz? Welche Versicherungsaktie bietet 2027 mehr Dividende, Wachstum und Kurspotenzial? Mein Favorit im Vergleich. Der Artikel AXA vs. Allianz: 5,1 % Dividende oder mehr Qualit\u00e4t? Welche Aktie ich 2027 kaufen w\u00fcrde! ist zuerst erschienen auf Aktienwelt360.",
+      "url": "https://www.aktienwelt360.de/2026/11/30/axa-vs-allianz-51-dividende-oder-mehr-qualitaet-welche-aktie-ich-2027-kaufen-wuerde/?.tsrc=rss",
+      "published_at": "2026-11-30T07:45:48Z",
+      "tickers": [
+        "ALV.DE",
+        "CS.PA"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:02Z",
       "region": "EU"
     },
     {
@@ -779,7 +2226,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -798,7 +2245,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
+      "scanned_at": "2026-12-02T06:02:57Z",
       "region": "EU"
     },
     {
@@ -817,7 +2264,48 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "422bdd601ddbc5e8",
+      "source": "yahoo_eu",
+      "title": "Wenn du am Montag 900 Euro in die Allianz-Aktie investierst \u2026",
+      "summary": "Die gegenw\u00e4rtige Dividendenrendite von 3,7 % ist nett, aber entscheidend sind die Voraussetzungen f\u00fcr weitere Dividendensteigerungen. Der Artikel Wenn du am Montag 900 Euro in die Allianz-Aktie investierst \u2026 ist zuerst erschienen auf Aktienwelt360.",
+      "url": "https://www.aktienwelt360.de/2026/11/28/wenn-du-am-montag-900-euro-in-die-allianz-aktie-investierst/?.tsrc=rss",
+      "published_at": "2026-11-28T11:00:45Z",
+      "tickers": [
+        "ALV.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:00Z",
+      "region": "EU"
+    },
+    {
+      "id": "ffd18fab848a0424",
+      "source": "yahoo_eu",
+      "title": "Goldpreis Prognose nach dem Einbruch: Was Goldman, UBS und Co. jetzt f\u00fcr 2027 erwarten",
+      "summary": "Investing.com - Wer Gold kauft, verzichtet auf Zinsen. Solange Sparb\u00fccher und Staatsanleihen kaum etwas abwerfen, kostet dieser Verzicht wenig. Steigen die Zinsen deutlich \u00fcber die Inflation, wird er teuer. An diesem Zusammenhang h\u00e4ngt jede ernsthafte Goldpreis-Prognose, und an ihm ist der Goldpreis in diesem Herbst abgest\u00fcrzt.",
+      "url": "https://de.finance.yahoo.com/nachrichten/goldpreis-prognose-einbruch-goldman-ubs-091009623.html?.tsrc=rss",
+      "published_at": "2026-11-28T09:10:09Z",
+      "tickers": [
+        "INGA.AS",
+        "ENI.MI",
+        "UBSG.SW"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -839,7 +2327,27 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:40Z",
+      "scanned_at": "2026-12-02T06:03:03Z",
+      "region": "EU"
+    },
+    {
+      "id": "a3498219fe1ac9e0",
+      "source": "yahoo_eu",
+      "title": "Neben Dividende & R\u00fcckk\u00e4ufen: 3 Dinge, die ich 2027 bei der Allianz-Aktie beobachte!",
+      "summary": "Bei der Allianz-Aktie beobachte ich im neuen B\u00f6rsenjahr 2027 so einige Dinge. Hier ist die Auswahl von drei Aspekten, die meiner Meinung nach sehr wichtig sind! Der Artikel Neben Dividende & R\u00fcckk\u00e4ufen: 3 Dinge, die ich 2027 bei der Allianz-Aktie beobachte! ist zuerst erschienen auf Aktienwelt360.",
+      "url": "https://www.aktienwelt360.de/2026/11/28/neben-dividende-rueckkaeufen-3-dinge-die-ich-2027-bei-der-allianz-aktie-beobachte/?.tsrc=rss",
+      "published_at": "2026-11-28T07:02:14Z",
+      "tickers": [
+        "ALV.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -1458,7 +2966,27 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
+      "region": "EU"
+    },
+    {
+      "id": "25a9a05a558d6469",
+      "source": "yahoo_eu",
+      "title": "ANALYSE-FLASH: JPMorgan hebt Ziel f\u00fcr Allianz auf 475 Euro - 'Neutral'",
+      "summary": "Die US-Bank JPMorgan hat das Kursziel f\u00fcr Allianz von 460 auf 475 Euro angehoben, aber die Einstufung auf \"Neutral\" belassen. Nach der Outperformance der Versicherer 2026 bleiben die Experten um Farooq Hanif vorsichtig f\u00fcr das kommende Jahr, wie sie am Donnerstag in ihrem gro\u00dfen Branchenausblick schrieben. Die Bewertungen auf Rekordniveau w\u00fcrden nicht durch entsprechend steigende Ergebnissch\u00e4tzungen getragen. Obendrein sei das Preisumfeld f\u00fcr Schaden/Unfall-Versicherung in der R\u00fcckversicherung u",
+      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jpmorgan-hebt-ziel-133007650.html?.tsrc=rss",
+      "published_at": "2026-11-27T13:30:07Z",
+      "tickers": [
+        "ALV.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -1513,7 +3041,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -1532,7 +3060,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -1551,7 +3079,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
       "region": "EU"
     },
     {
@@ -1573,7 +3101,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
       "region": "EU"
     },
     {
@@ -1610,7 +3138,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -1632,7 +3160,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
       "region": "EU"
     },
     {
@@ -1652,7 +3180,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -1671,7 +3199,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -1690,7 +3218,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -1851,6 +3379,23 @@
       "actionable": true,
       "eu_category": "other_8k",
       "scanned_at": "2026-11-30T21:16:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "920e4a3114a958af",
+      "source": "eqs_google",
+      "title": "Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner | Ad-hoc - EQS News",
+      "summary": "Stabilus SE: Aufsichtsrat verl\u00e4ngert Vertrag mit Vorstandsvorsitzendem Dr. Michael B\u00fcchsner | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOX213VDljMXl1S0g5Q2J6M0NxLUdLalc4TWozd19fdGFVSWJZbVpsRElzbzg2WVlXWXVROEJJX2FOWXhLYlFZb2ZkM2tmaFBZeThFYXFBbU0xWXgyTTNmZzM1VndXanQ0VkZzNHhteDI3Tzl1S1dUTFJZWEUycktMSWpISng5NDd2VkNsN0Z4U1Qtd0lSbFo1V01BcDd0azNhd3JvU0JRYUx1eDRBcnBHRHdVb0Zib2lLS2w4SC1WcS1vTHlnOGEycmdzQlE1TXBjZmpNUGpOcDJCdWIwVnhPbk1FUlh2cTRkOTdxQTY2UWtacXBwYmdCTVF3b3lfSmpLQVlBRXIwSVFaNnRQSE9RdkV5SVllWTVBQkU5dXJhYU8yZnIybUxF?oc=5",
+      "published_at": "2026-11-26T18:05:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-02T05:51:08Z",
       "region": "EU"
     },
     {
@@ -2288,7 +3833,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -2358,7 +3903,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -2378,7 +3923,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:43Z",
+      "scanned_at": "2026-12-02T05:42:16Z",
       "region": "EU"
     },
     {
@@ -2395,7 +3940,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:11Z",
+      "scanned_at": "2026-12-02T06:02:56Z",
       "region": "EU"
     },
     {
@@ -2432,7 +3977,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T05:42:17Z",
       "region": "EU"
     },
     {
@@ -2452,7 +3997,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:43Z",
+      "scanned_at": "2026-12-02T05:42:16Z",
       "region": "EU"
     },
     {
@@ -2471,7 +4016,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -2490,7 +4035,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -2530,7 +4075,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -2567,7 +4112,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -2626,7 +4171,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:40Z",
+      "scanned_at": "2026-12-02T06:03:03Z",
       "region": "EU"
     },
     {
@@ -2647,7 +4192,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:45Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -3402,7 +4947,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -3422,7 +4967,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -3441,7 +4986,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T05:45:20Z",
       "region": "EU"
     },
     {
@@ -3635,7 +5180,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:17Z",
+      "scanned_at": "2026-12-02T06:03:03Z",
       "region": "EU"
     },
     {
@@ -3655,7 +5200,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:40Z",
+      "scanned_at": "2026-12-02T06:02:59Z",
       "region": "EU"
     },
     {
@@ -3676,7 +5221,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T05:42:17Z",
       "region": "EU"
     },
     {
@@ -3696,7 +5241,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -4408,7 +5953,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:38Z",
+      "scanned_at": "2026-12-02T06:02:58Z",
       "region": "EU"
     },
     {
@@ -4524,7 +6069,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:02Z",
       "region": "EU"
     },
     {
@@ -4580,7 +6125,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -4811,7 +6356,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T05:42:16Z",
       "region": "EU"
     },
     {
@@ -4871,6 +6416,26 @@
       "region": "EU"
     },
     {
+      "id": "49cc0f8254bb86e9",
+      "source": "eqs_google",
+      "title": "RWE Aktie: Analyst hebt Rating auf Outperform und Kursziel auf 75,60 Euro - Goldesel.de",
+      "summary": "RWE Aktie: Analyst hebt Rating auf Outperform und Kursziel auf 75,60 Euro &nbsp;&nbsp; Goldesel.de",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlhIZXpFWDRuVjRPLThTaGJFdDF2WHp1eG91TzM2VWxNUzFteWE5eERleTJncnhlTEViNVhJSUlxQU5DTEdvcjRmTVREMUZYa0ZNZlRmUWhVcTN5NHBPdFltT1ZlVFB3NHVVdlBEZUV5YUxwS0lWYm9CQ0I3YkNxSHFyZ0RLVktTNGx4Nmg3V2Mycm9mX2F1U1pud25LREVHUkRNSmJB?oc=5",
+      "published_at": "2026-11-24T08:09:00Z",
+      "tickers": [
+        "RWE.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-02T06:02:58Z",
+      "region": "EU"
+    },
+    {
       "id": "e83b25f38d5f3a05",
       "source": "yahoo_eu",
       "title": "ABB unterst\u00fctzt die Skalierung industrieller KI mit dem weltweit ersten Motor mit integrierter Intelligenz",
@@ -4887,7 +6452,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -4909,7 +6474,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -4985,7 +6550,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T05:42:17Z",
       "region": "EU"
     },
     {
@@ -5042,7 +6607,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
+      "scanned_at": "2026-12-02T06:03:00Z",
       "region": "EU"
     },
     {
@@ -5085,7 +6650,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -5720,7 +7285,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -5796,7 +7361,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:17Z",
+      "scanned_at": "2026-12-02T06:03:03Z",
       "region": "EU"
     },
     {
@@ -5851,7 +7416,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
+      "scanned_at": "2026-12-02T05:42:17Z",
       "region": "EU"
     },
     {
@@ -5927,7 +7492,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
+      "scanned_at": "2026-12-02T06:03:01Z",
       "region": "EU"
     },
     {
@@ -5947,1588 +7512,12 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
-      "region": "EU"
-    },
-    {
-      "id": "c2a4225c6b9289cc",
-      "source": "eqs_google",
-      "title": "centrotherm international AG verbucht Gro\u00dfauftrag und hebt seine Prognose f\u00fcr das Gesch\u00e4ftsjahr 2026 an | Ad-hoc - EQS News",
-      "summary": "centrotherm international AG verbucht Gro\u00dfauftrag und hebt seine Prognose f\u00fcr das Gesch\u00e4ftsjahr 2026 an | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRU1KcjFnc3J6b3FaM01OTktTS0JoMUpTWXQ4VnlVUlc3LVVWQXpRUWo4anRDdHV3LXhJQ1p1dHoxTGstN2kxSERkWXBadTFpNHZhdVVqQnE1bVBIaTdvYUJUYzR4NTIzVlFRWTcyUGp3eXBfRHNGRFhES0lieVhGSGpGWXlaZkVhV3I3dlpEaUxoQ21odVBDSVVnSktVV0VWMU4wTHZmUmVtRnBIOVRzUWpkUHJBTnRQR3FOLVBFanJMc1BJdjNqd0Y1Uk5ETHBFVWdzYjd1SmFYR1g0OFc4bDRVVzdrdlhhMmtPVTNIeDVtRFVnN1NUZEZ0MzVCODRFTl9Ud2RaekVwdHJD?oc=5",
-      "published_at": "2026-11-23T09:34:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "contract",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "contract",
-      "scanned_at": "2026-11-23T20:05:49Z",
-      "region": "EU"
-    },
-    {
-      "id": "3a7bac0b859b86ef",
-      "source": "yahoo_eu",
-      "title": "ANALYSE-FLASH: Deutsche Bank Research hebt Ziel f\u00fcr RWE auf 67 Euro  - 'Buy'",
-      "summary": "Deutsche Bank Research hat das Kursziel f\u00fcr RWE von 65 auf 67 Euro angehoben und die Einstufung auf \"Buy\" belassen. Nach zwei Jahren deutlicher Outperformance des europ\u00e4ischen Versorgersektors erwarte er weitere positive Entwicklungen, schrieb James Brand in seinem am Montag vorliegenden Branchenkommentar. Ein starker Gewinnzyklus habe eingesetzt, und die Konsenssch\u00e4tzungen f\u00fcr die Gewinne einiger integrierter Energieversorger erschienen zu niedrig./rob/edh/ag",
-      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-deutsche-bank-research-084901780.html?.tsrc=rss",
-      "published_at": "2026-11-23T08:49:01Z",
-      "tickers": [
-        "DBK.DE",
-        "RWE.DE",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:41Z",
-      "region": "EU"
-    },
-    {
-      "id": "38457dc4e3f2fd3b",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Bayers Glyphosat-Sammelvergleich von Richter genehmigt",
-      "summary": "Es ist ein weiterer wichtiger Fortschritt f\u00fcr den Agrarchemie- und Pharmakonzern Bayer zur Beilegung der US-Rechtsstreitigkeiten rund um den Unkrautvernichter Roundup mit dem Wirkstoff Glyphosat. Der 7,25 Milliarden Dollar (6,6 Mrd Euro) schwere Sammelvergleich mit Zehntausenden Kl\u00e4gern in den USA ist von einem Richter abschlie\u00dfend gebilligt worden. Der Vergleich sei \"fair, vern\u00fcnftig und angemessen\", schrieb Richter Timothy Boyer im Bundesstaat Missouri in seiner Entscheidung. Di",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-bayers-glyphosat-sammelvergleich-richter-084237660.html?.tsrc=rss",
-      "published_at": "2026-11-23T08:42:37Z",
-      "tickers": [
-        "BAYN.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "5eb5c584b18cd305",
-      "source": "yahoo_eu",
-      "title": "ANALYSE-FLASH: Jefferies bel\u00e4sst Bayer auf 'Hold' - Ziel 48,50 Euro",
-      "summary": "Das Analysehaus Jefferies hat Bayer mit einem Kursziel von 48,50 Euro auf \"Hold\" belassen. Die Genehmigung des Glyphosat-Sammelvergleichs durch ein US-Gericht betreffe fast alle aktuellen und m\u00f6glichen k\u00fcnftigen Klagen in den USA zu dem Unkrautvernichter und begrenze die Zahlungen f\u00fcr einen Zeitraum von bis zu 21 Jahren, schrieb Michael Leuchten am Sonntag. Zusammen mit dem Urteil des Obersten Gerichtshofs im Fall Durnell verringere das die Unsicherheit der langfristigen Glyphosat",
-      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jefferies-bel%C3%A4sst-bayer-083504360.html?.tsrc=rss",
-      "published_at": "2026-11-23T08:35:04Z",
-      "tickers": [
-        "BAYN.DE",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "a6a8b8cc3074e38c",
-      "source": "yahoo_eu",
-      "title": "AKTIEN IM FOKUS: KI-Werte versuchen Stabilisierung - Kaufempfehlung f\u00fcr Infineon",
-      "summary": "Aktien aus dem deutschen Technologiesektor versuchen am Montag nach den j\u00fcngsten Branchen-Turbulenzen eine Erholung. F\u00fcr den Kurs von Infineon , der am Freitag um fast acht Prozent abgesackt war, ging es im fr\u00fchen Xetra-Handel um 2,6 Prozent nach oben - mitunter auch gest\u00fctzt auf eine Kaufempfehlung des Analysehauses Rothschild & Co Redburn.",
-      "url": "https://de.finance.yahoo.com/nachrichten/aktien-fokus-ki-werte-versuchen-081948011.html?.tsrc=rss",
-      "published_at": "2026-11-23T08:19:48Z",
-      "tickers": [
-        "IFX.DE",
-        "EOAN.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:17Z",
-      "region": "EU"
-    },
-    {
-      "id": "bf01397b173d3ecb",
-      "source": "yahoo_eu",
-      "title": "Tausende legen bei BMW und Thyssenkrupp in Leipzig die Arbeit nieder",
-      "summary": "Im Metall-Tarifkonflikt haben sich nach Gewerkschaftsangaben mehrere tausend Besch\u00e4ftigte an Warnstreiks in Leipzig beteiligt. Im BMW-Werk und bei Thyssenkrupp Automotive sei die Produktion in der Fr\u00fchschicht f\u00fcr mehrere Stunden gestoppt worden, teilte die IG Metall mit. Auch f\u00fcr die Sp\u00e4tschicht seien Arbeitsniederlegungen geplant.",
-      "url": "https://de.finance.yahoo.com/nachrichten/tausende-legen-bmw-thyssenkrupp-leipzig-080711894.html?.tsrc=rss",
-      "published_at": "2026-11-23T08:07:11Z",
-      "tickers": [
-        "BMW.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
-      "region": "EU"
-    },
-    {
-      "id": "63aea32071975df9",
-      "source": "yahoo_eu",
-      "title": "ABB will deutsche Firma Ziehl-Abegg f\u00fcr 2,65 Milliarden Dollar kaufen",
-      "summary": "Das Schweizer Technologieunternehmen ABB expandiert in Deutschland. Der deutsche Ventilatoren- und Motorenhersteller Ziehl-Abegg soll f\u00fcr einen Unternehmenswert von 2,65 Milliarden Dollar \u00fcbernommen werden, teilte ABB am Montag in Z\u00fcrich mit. Der Konzern erweitert damit sein Angebot f\u00fcr Heizungs-, L\u00fcftungs- und Klimaanlagen sowie industrielle K\u00fchlsysteme. Die ABB-Aktie legte im vorb\u00f6rslichen Handel gut ein Prozent zu.",
-      "url": "https://de.finance.yahoo.com/nachrichten/abb-will-deutsche-firma-ziehl-074448294.html?.tsrc=rss",
-      "published_at": "2026-11-23T07:44:48Z",
-      "tickers": [
-        "RWE.DE",
-        "ABBN.SW"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:42Z",
-      "region": "EU"
-    },
-    {
-      "id": "c86dad3137673cf8",
-      "source": "yahoo_eu",
-      "title": "ANALYSE-FLASH: JPMorgan bel\u00e4sst Bayer auf 'Overweight' - Ziel 61 Euro",
-      "summary": "Die US-Bank JPMorgan hat die Einstufung f\u00fcr Bayer mit einem Kursziel von 61 Euro auf \"Overweight\" belassen. Die richterliche Genehmigung des Glyphosat-Sammelvergleichs sei ein weiterer Schritt, den finanziellen Schaden des Themas einzud\u00e4mmen, schrieb Richard Vosser am Sonntag. Er rechnet mit einer Outperformance der Aktie um rund 5 Prozent am Montag./rob/ag/gl",
-      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jpmorgan-bel%C3%A4sst-bayer-072000683.html?.tsrc=rss",
-      "published_at": "2026-11-23T07:20:00Z",
-      "tickers": [
-        "BAYN.DE",
-        "RWE.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "608f5ebd5a7bddf6",
-      "source": "eqs_google",
-      "title": "Newron st\u00e4rkt IP-Portfolio f\u00fcr Evenamide | Ad-hoc - EQS News",
-      "summary": "Newron st\u00e4rkt IP-Portfolio f\u00fcr Evenamide | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnQtQ1h1VEl1eFFSMEtiOUExVmNYVnMyQ1VJUzNPeXdmQkMzeVZDaVFXRUFUU0xab0JJclNiOTRBQjBpaXJOQmdxVk1tZDJ6X0Y5R1drQkxHT1hXR2tXVVgta0l2SW9UU1Bta2pkMlRnSDZaY0JYRFBtcGZXdmtmMmZrTzVDTS0yOVlXZnRnNk5GTkxxdWtlSmdVZVhiZ2dzTUlOdk14WHl1MEhFWEVNT0s4XzlGQmhC?oc=5",
-      "published_at": "2026-11-23T06:00:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:11Z",
-      "region": "EU"
-    },
-    {
-      "id": "227a5023ef78ff5d",
-      "source": "eqs_google",
-      "title": "Newron st\u00e4rkt IP-Portfolio f\u00fcr Evenamide | Ad-hoc - EQS News",
-      "summary": "Newron st\u00e4rkt IP-Portfolio f\u00fcr Evenamide | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHJZS1NKUUdlTFNzV0dXb1ZNYjgwbEZCUTJlaHVDNUVKcFlsbmtEZDRXVzZVUU1yMHEwWjliajlMWEY2RGFZby0wZnRCdTFjdWdtdTUxM2hTSFA4Q1VpSTEwR29HY0RyVDMzX3lvWk5KNi1xTU5ZdzVrdHFjWE9SSmRsSkVNTjRpNlhWUjBoOC0xbWJobGQtSHpkWmRZZkVBSzg4dWhZRlI0QmNZMEloNmZQeERTc250?oc=5",
-      "published_at": "2026-11-23T06:00:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "2fd935a7b56dfad4",
-      "source": "eqs_google",
-      "title": "Julius Baer Group Ltd. Interim Management Statement f\u00fcr die ersten zehn Monate 2026* - EQS News",
-      "summary": "Julius Baer Group Ltd. Interim Management Statement f\u00fcr die ersten zehn Monate 2026* &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPT0FMczY1WWZCZ2RTSTU0dWQ5YXIyYUl2UVliMWJsdGxVWUNPRlZBTmF6RkxyMjVaZE9heE03OUFjODR2T3BzZWtPMk5UcjhiOUJYSVdtNWFLX3VnNG5WU0hnT0N2WDVhTnVZQ1VlbEo5MnhVM290eEJhblF0T0FOTFZwMGNYVmFGNU1OQ3g0TTRPMFBJRC1DRG5OOTNXTUh6MXhjSW9GU2JfUVF4RE9BRllIMUZFSy1vdkRtUEhleS1sVU1QUVdvVnVxUktzcXRGVFFjMzFiQVRodFdmRG0yXzN4UTNUZW00UjJ6VDZCM002MXFOcTV0X0FSRVFIVzA?oc=5",
-      "published_at": "2026-11-23T05:59:00Z",
-      "tickers": [
-        "BA.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:49Z",
-      "region": "EU"
-    },
-    {
-      "id": "b4c34dc18be09aa8",
-      "source": "eqs_google",
-      "title": "Julius Baer Group Ltd. Interim Management Statement f\u00fcr die ersten zehn Monate 2026* - EQS News",
-      "summary": "Julius Baer Group Ltd. Interim Management Statement f\u00fcr die ersten zehn Monate 2026* &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb1NRQlN0UzJOUnhUQkw1RTFkQmxxUFp0Q3pJdmhZU21HLUktZGU3aXlVWDZsaktCeGVFakJHb3N0aTdHT0tSUnNjSFpuQnptOS1jY29IcW9UdExodzA5N0ZWUVpmajY3Z0FsX1RKT2I1S3JENnBLRm9xeGc5QXpYdEV5WUw1OWtwd24wM0JaVUp0OWk5ODFOREl1a3Zza3RESVJoaG5EcnV6SHZEc0UyR1U4Snl4Z1ZQV3dVQUFVcUNUV2NNSXlBNnNueVZydlVmV1BYdDk5SQ?oc=5",
-      "published_at": "2026-11-23T05:59:00Z",
-      "tickers": [
-        "BA.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "afad166e0a352d4d",
-      "source": "eqs_google",
-      "title": "Julius Baer Group Ltd. Interim Management Statement f\u00fcr die ersten zehn Monate 2026* - EQS News",
-      "summary": "Julius Baer Group Ltd. Interim Management Statement f\u00fcr die ersten zehn Monate 2026* &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcmJPMXlqWDVMMXdqeGFrUVBhQlhrbkQ2ejVMWGpNVVRLTG1WTktxS3dOU2Z3VEpNdmtlZldidTRYdDEyaDVmSG5IZllOT2hYMl9od2ppTHl2aW1wQXJUMU0wcUkxa2tXQkZJVUg1WmswWWUyV1lDMV9HMUszVTZvVXBmOV9taUljR1ExQ1pwdUpISDhkSFQ2azZyUnF2d2hfMjgyalhrY3l6Z0N1RUYwR3l1QUxteUF1aktBTEVfYW5DR0M5cDY3bmYxWWVvaVdSSFJrZXo2b0k?oc=5",
-      "published_at": "2026-11-23T05:59:00Z",
-      "tickers": [
-        "BA.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "64818566aafd7c18",
-      "source": "yahoo_eu",
-      "title": "Siemens-Chef: China k\u00f6nnte US-KI-Firmen das Gesch\u00e4ft verderben",
-      "summary": "K\u00fcnstliche Intelligenz ist f\u00fcr Siemens-Chef Roland Busch \"die gr\u00f6\u00dfte Wette in der Geschichte der Menschheit\". Und es ist nicht ausgemacht, dass sie sich f\u00fcr die gro\u00dfen Akteure rechnet - auch wegen der chinesischen Konkurrenz. \"Da wird Geld reingepumpt ohne Ende\", sagte er der Deutschen Presse-Agentur und der Finanz-Nachrichtenagentur dpa-AFX. \"Wir wissen, KI hat einen Wert. Aber was passiert, wenn die chinesischen Modelle, die sehr viel billiger sind, genauso gut werden? Was ist d",
-      "url": "https://de.finance.yahoo.com/nachrichten/siemens-chef-china-k%C3%B6nnte-us-051838313.html?.tsrc=rss",
-      "published_at": "2026-11-23T05:18:38Z",
-      "tickers": [
-        "SIE.DE",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:07:02Z",
-      "region": "EU"
-    },
-    {
-      "id": "5f61a4e6508fab48",
-      "source": "yahoo_eu",
-      "title": "Siemens-Chef zum KI-Wettkampf: \u00abDas ist jetzt das Endspiel\u00bb",
-      "summary": "Siemens-Chef Roland Busch warnt vor Europas Regulierung und staunt \u00fcber Chinas Innovationstempo. Warum Deutschland dennoch nicht chancenlos ist und was daf\u00fcr passieren muss.",
-      "url": "https://de.finance.yahoo.com/nachrichten/siemens-chef-ki-wettkampf-endspiel-031505742.html?.tsrc=rss",
-      "published_at": "2026-11-23T03:15:05Z",
-      "tickers": [
-        "SIE.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:07:02Z",
-      "region": "EU"
-    },
-    {
-      "id": "91297bb9631a1f5d",
-      "source": "yahoo_eu",
-      "title": "Wie bei Volkswagen der Streit ums Sparen eskaliert ist",
-      "summary": "Nullrunden, Arbeitszeit, Zulagen: Volkswagen will bei den anstehenden Tarifverhandlungen massiv Einsparungen durchsetzen, die IG Metall h\u00e4lt dagegen. Ein Blick zur\u00fcck zeigt, wie der Streit eskalierte.",
-      "url": "https://de.finance.yahoo.com/nachrichten/volkswagen-streit-ums-sparen-eskaliert-030030450.html?.tsrc=rss",
-      "published_at": "2026-11-23T03:00:30Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:54Z",
-      "region": "EU"
-    },
-    {
-      "id": "4dcb3393403c2c9d",
-      "source": "yahoo_eu",
-      "title": "Siemens-Chef Busch sieht sich f\u00fcr weitere gro\u00dfe \u00dcbernahmen ger\u00fcstet",
-      "summary": "Der Technologiekonzern Siemens will sein Wachstum auch durch weitere \u00dcbernahmen vorantreiben. \"Das haben wir in der Vergangenheit gemacht. Und das machen wir auch weiter\", sagte Konzernchef Roland Busch im Gespr\u00e4ch mit der Deutschen Presse-Agentur und der Finanz-Nachrichtenagentur dpa-AFX. Dabei k\u00f6nnen die M\u00fcnchner auch gro\u00dfe Zuk\u00e4ufe stemmen. \"Die Gr\u00f6\u00dfenordnung ist nicht das Thema. Auch wenn es um zehn Milliarden geht\", so Busch. \"Wenn wir ein Zielunternehmen haben, wo wir Synergi",
-      "url": "https://de.finance.yahoo.com/nachrichten/siemens-chef-busch-sieht-f%C3%BCr-025034667.html?.tsrc=rss",
-      "published_at": "2026-11-23T02:50:34Z",
-      "tickers": [
-        "SIE.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:07:02Z",
-      "region": "EU"
-    },
-    {
-      "id": "a3a1c1f6843b04c5",
-      "source": "yahoo_eu",
-      "title": "Metaller-Warnstreiks im Norden werden fortgesetzt",
-      "summary": "Nach Warnstreiks am Freitag hat die IG Metall K\u00fcste weitere 24-st\u00fcndige Arbeitsniederlegungen in Norddeutschland angek\u00fcndigt, die teilweise am Sonntagabend und in der Nacht beginnen sollen. Das teilte der Bezirk K\u00fcste mit, der f\u00fcr Nordniedersachsen, Bremen, Hamburg, Schleswig-Holstein und Mecklenburg-Vorpommern zust\u00e4ndig ist.",
-      "url": "https://de.finance.yahoo.com/nachrichten/metaller-warnstreiks-norden-fortgesetzt-114430833.html?.tsrc=rss",
-      "published_at": "2026-11-22T11:44:30Z",
-      "tickers": [
-        "MBG.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:07:02Z",
-      "region": "EU"
-    },
-    {
-      "id": "e2a98a30cfa20066",
-      "source": "eqs_google",
-      "title": "Insider-Trades: Directors' Dealings \u2013 Die wichtigsten Transaktionen - KW 47/26 - wallstreetONLINE",
-      "summary": "Insider-Trades: Directors' Dealings \u2013 Die wichtigsten Transaktionen - KW 47/26 &nbsp;&nbsp; wallstreetONLINE",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYUpFbWNOeDQzNVZtYlFfNk9ZLUlQMUtRMFlUeTN5WTJ5dmltRjBpWDB3c1ZtbWg4LW93QVVMLVpFdkFFb196ejlRc1dIWl9MNlFMVkRJMERtbko3U0ZKSnVVbHJPMDdSOTM1NXpYdl9FRk1ZXzZBeVl6eGhteGpOVlJfM0hieW5XTGJjOThNRFNmOUJmVDZpNTFKci1WUTNMTmR0OEFvNVUxdDhqV1RWaFhwbkZjU2tzUGxjLQ?oc=5",
-      "published_at": "2026-11-22T10:00:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "5c55a17cc1468d33",
-      "source": "yahoo_eu",
-      "title": "Adyen-H\u00e4ndler k\u00f6nnen nun Klarna im KI-Agent-Checkout anbieten",
-      "summary": "NEW YORK, November 22, 2026--Klarna (NYSE: KLAR), das Netzwerk f\u00fcr den Finanzalltag, und Adyen (AMS: ADYEN) gaben heute bekannt, dass K\u00e4ufer nun mit Klarna bezahlen k\u00f6nnen, wenn ein KI-Agent den Bezahlvorgang f\u00fcr sie \u00fcber Adyen Agentic \u00fcbernimmt. Klarna ist die erste Zahlungsoption neben Kreditkarten, die in Adyen Agentic, der Agentic-Commerce-Suite von Adyen, verf\u00fcgbar ist. H\u00e4ndler, die Klarna bereits \u00fcber Adyen anbieten, k\u00f6nnen diese Option ohne zus\u00e4tzlichen Integrationsaufwand aktivieren.",
-      "url": "https://de.finance.yahoo.com/nachrichten/adyen-h%C3%A4ndler-k%C3%B6nnen-klarna-ki-042200695.html?.tsrc=rss",
-      "published_at": "2026-11-22T04:22:00Z",
-      "tickers": [
-        "ADYEN.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "da1dd82d6632702e",
-      "source": "yahoo_eu",
-      "title": "UBS warnt vor weiterer Goldschw\u00e4che \u2013 Trendwende bei Zinserwartungen d\u00fcrfte erst sp\u00e4ter einsetzen",
-      "summary": "Investing.com - Gold k\u00f6nnte bis in das erste Quartal 2027 hinein weiter unter Druck geraten. Grund daf\u00fcr sind robuste Daten vom US-Arbeitsmarkt sowie eine \u00fcber den Markterwartungen liegende Inflation, die die Erwartungen weiterer Zinserh\u00f6hungen durch die US-Notenbank Federal Reserve verst\u00e4rkt haben. Dies geht aus einer aktuellen Mitteilung der Strategen von UBS hervor.",
-      "url": "https://de.finance.yahoo.com/nachrichten/ubs-warnt-weiterer-goldschw%C3%A4che-trendwende-182039442.html?.tsrc=rss",
-      "published_at": "2026-11-21T18:20:39Z",
-      "tickers": [
-        "INGA.AS",
-        "UBSG.SW"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:41Z",
-      "region": "EU"
-    },
-    {
-      "id": "ce8e65dc480b919e",
-      "source": "eqs_google",
-      "title": "Allgeier SE confirms rumors regarding sale process for the Evora Group | Ad-hoc - EQS News",
-      "summary": "Allgeier SE confirms rumors regarding sale process for the Evora Group | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX0JBamNha3lXajFkZkJaM1hzYzhWdXJoNDc1M0lFSWgtWDFCSzVnRFQ2WEloYlNKMUtVdGthVzluVXRnNy1KS3BudnNRTTJ0Q1E2RzJMa09mV0ZuZnNMZUNxTmdUeXBIaGFkdlg4VFkzS29XREFOVEl2RXYwUFNnblNTajFtX21HMEN1U0F2TzVwQnItU2NYSXVXX0o2anNtbzlNSjB0OUVGQ0lPdnJXYWd4YVljbE9CNktKbFd5a2tDVll4bFdwRmdCVm5YOHN5NVVPdjN2RzNldy1sLWFreW9DVVE?oc=5",
-      "published_at": "2026-11-20T22:50:48Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:17Z",
-      "region": "EU"
-    },
-    {
-      "id": "c30fae4c522c8649",
-      "source": "eqs_google",
-      "title": "TAKKT AG: TAKKT passt Jahresprognose 2026 nach Cyberangriff an | Ad-hoc - EQS News",
-      "summary": "TAKKT AG: TAKKT passt Jahresprognose 2026 nach Cyberangriff an | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTHFpRzRXR3ZvLUExYmI3Sl9mbnJtbWcwUUFIc0hlZDdBUkdVOUVJdTB5S2JzRjVLckoxblJlbVpPNEljaE9XV2JkSkZlUEhqRVNreHB5alloamw2ZlFjNGo1czJpVGo1dnVRUjBPb1l0SnFYQVJZTkNRaWVSTk9kRzlvNXp1QjBCVzRZUUM3ZURwN3RSTHZnekc0ZV9TazhJaENzRUdZRFZtdDBHai1WT1R4elRWRVZETG14bGROdVFvYk85WkhTMDVvUmNVUDJCSkRobW43Ykg?oc=5",
-      "published_at": "2026-11-20T18:26:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "db673c0ff1ccee16",
-      "source": "eqs_google",
-      "title": "Allgeier SE best\u00e4tigt Ger\u00fcchte zu Verkaufsprozess f\u00fcr die Evora-Gruppe | Ad-hoc - EQS News",
-      "summary": "Allgeier SE best\u00e4tigt Ger\u00fcchte zu Verkaufsprozess f\u00fcr die Evora-Gruppe | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNdTNRTlFzYk1vSzlPZS02Y3JycERjbFVQdUdGeHd0Y3hqMUVBSi15akxnYzlNZW5CVGtUZVFYRTM3UE9FdEFhajFqOXNSa29EWHdJT0JaNy1UVDV3U3VxdkxGOE51eXlGRlBydlFpem03VFBhbmFqZUlWNEVMSGphTk8yT2FhSU53Y2lvUXI4Y3NITHEwbUxYdGVja1R6Q1VmQkpPanVmcmlhOUVKOTNYeDhncnhWZllxOXIxTTljb3BZVmlfT1hZd3lWY244eFBrQnJudjJiQk5fMFRNMTVLZlQ1WXZDNlFGcF9NdXpSUXAyNEFHS3QzLUtxSF9UbVN6RDN1NXYyVXpuVXJ2RzFB?oc=5",
-      "published_at": "2026-11-20T18:03:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "26b0a564884a3c71",
-      "source": "eqs_google",
-      "title": "Allgeier SE best\u00e4tigt Ger\u00fcchte zu Verkaufsprozess f\u00fcr die Evora-Gruppe | Ad-hoc - EQS News",
-      "summary": "Allgeier SE best\u00e4tigt Ger\u00fcchte zu Verkaufsprozess f\u00fcr die Evora-Gruppe | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQlhWZjI4TGRKaHBLTGgtODhnNFlLVFBpbWJzenJqZVJpZGtKaGxCQkN0X2JobVNFYmtLeUFsejNoMzl0dGF5UVJlOUdxR3VHRFllTjRDWkdMY2g2TkpmMG5NeFNuNEZRVTZDQ3RkWG5GRlVIV3FBQy1OcmczZDlRQVRzYkNUbWRmbUdkR09HdTBCTDcwOU5GOUFGeXFkMnlzMGlkWldwU2ZtTjA5Zk1SQmVLUXF2ZkpoaEFPSFlMaUtvYndZRS1Gem5naEloMjNvMXlmVjNETTc3YVV5Uy1fMktSQTROQVpJ?oc=5",
-      "published_at": "2026-11-20T18:03:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "a94597c8e16979bd",
-      "source": "yahoo_eu",
-      "title": "Visa erweitert Agentic Ready, um vertrauensw\u00fcrdigen KI-gest\u00fctzten Handel weltweit voranzubringen",
-      "summary": "SAN FRANCISCO, November 20, 2026--Visa (NYSE: V), ein weltweit f\u00fchrendes Unternehmen im digitalen Zahlungsverkehr, dehnt sein Programm Visa Agentic Ready auf das Akzeptanz-\u00d6kosystem aus. Als Teil von Visa Intelligent Commerce unterst\u00fctzt das erweiterte Programm H\u00e4ndler, Zahlungsdienstleister (PSPs) und Acquirer dabei, sich auf Transaktionen vorzubereiten, die von KI-Agenten initiiert werden, und an der n\u00e4chsten Entwicklungsphase des Handels teilzuhaben. Zum Start nehmen mehr als 140 Unternehmen",
-      "url": "https://de.finance.yahoo.com/nachrichten/visa-erweitert-agentic-ready-um-175900215.html?.tsrc=rss",
-      "published_at": "2026-11-20T17:59:00Z",
-      "tickers": [
-        "ADYEN.AS",
-        "RWE.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "ee001992e8c17846",
-      "source": "wso_nachrichten",
-      "title": "Der B\u00f6rsen-Tag: DAX verliert \u00fcber 2 Prozent \u2013 Infineon und Jenoptik brechen ein",
-      "summary": "Rote Vorzeichen an den B\u00f6rsen: Deutsche Indizes verlieren \u00fcber zwei Prozent, US-Standardwerte halten sich besser. Bei Einzelaktien reicht die Spanne von Kursspr\u00fcngen bis zu heftigen Einbr\u00fcchen.",
-      "url": "https://www.wallstreet-online.de/nachricht/21725997-boersen-tag-dax-verliert-2-prozent-infineon-jenoptik-brechen",
-      "published_at": "2026-11-20T16:50:46Z",
-      "tickers": [
-        "IFX.DE",
-        "EOAN.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "2cd50c94d5ebad36",
-      "source": "wso_nachrichten",
-      "title": "AKTIEN IM FOKUS 3: Anthropic verliert nach IPO-Tag - KI-Titel weiter unter Druck",
-      "summary": "(neu: \u00dcberschrift, aktuelle Kurse, m\u00f6gliche Gr\u00fcnde f\u00fcr Anthropic-Schw\u00e4che) FRANKFURT/NEW YORK/AMSTERDAM (dpa-AFX) - Die Vorab-Euphorie vom Donnerstag wegen des Rekord-B\u00f6rsengangs (IPO) von Anthropic ist am Freitag in eine neue Verkaufswelle gekippt. Auch die Aktien des KI-Konzerns, die sich am ersten Handelstag trotz Verlusten gegen\u00fcber dem ersten Kurs klar \u00fcber dem Ausgabepreis gehalten",
-      "url": "https://www.wallstreet-online.de/nachricht/21725964-aktien-fokus-3-anthropic-verliert-ipo-tag-ki-titel-druck",
-      "published_at": "2026-11-20T16:49:57Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "7de986a51668f00b",
-      "source": "wso_nachrichten",
-      "title": "US-Anleihen: Deutliche Kursgewinne - 10-Jahresrendite f\u00e4llt unter 5 Prozent",
-      "summary": "NEW YORK (dpa-AFX) - Die anhaltende Talfahrt an der US-Technologieb\u00f6rse Nasdaq hat die US-Anleihekurse nach oben getrieben. Der Terminkontrakt f\u00fcr zehnj\u00e4hrige Staatspapiere (T-Note-Future) stieg um 0,69 Prozent auf 106,61 Punkte. Die Rendite der zehnj\u00e4hrigen Anleihe sank unter 5 Prozent. Sie fiel um 0,10 Prozentpunkte auf 4,95 Prozent. Die Hoffnung auf einen Stimmungsumschwung im zuletzt",
-      "url": "https://www.wallstreet-online.de/nachricht/21725961-us-anleihen-deutliche-kursgewinne-10-jahresrendite-faellt-5-prozent",
-      "published_at": "2026-11-20T16:49:11Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "2b1bf088c1383a4b",
-      "source": "wso_nachrichten",
-      "title": "Aktien Frankfurt Schluss: Dax f\u00e4llt unter 25.000 Punkte - Schwache Tech-Werte",
-      "summary": "FRANKFURT (dpa-AFX) - Der Dax hat seine Verlustserie am Freitag beschleunigt fortgesetzt und auf sechs Handelstage ausgeweitet. Der deutsche Leitindex fiel unter die Marke von 25.000 Punkten, nachdem er in der Vorwoche noch ein Rekordhoch bei knapp 27.002 Z\u00e4hlern erreicht hatte. Zum Handelsende notierte der Dax praktisch auf seinem Tagestief 2,60 Prozent im Minus bei 24.802,78 Punkten. Damit",
-      "url": "https://www.wallstreet-online.de/nachricht/21725967-aktien-frankfurt-schluss-dax-faellt-25-000-punkte-schwache-tech-werte",
-      "published_at": "2026-11-20T16:48:20Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "117c8a1f553012c4",
-      "source": "wso_nachrichten",
-      "title": "Gericht verbietet Nachhaltigkeitsangabe auf Pfanni-Klo\u00dfteig",
-      "summary": "HAMBURG (dpa-AFX) - Das Landgericht Hamburg hat dem britischen Konsumg\u00fcterkonzern Unilever eine Nachhaltigkeitsangabe auf der Verpackung eines Teigs f\u00fcr Kartoffelkl\u00f6\u00dfe untersagt. Das Gericht begr\u00fcndete das Urteil damit, dass die Verpackung Verbraucher nicht dar\u00fcber aufkl\u00e4re, was sich hinter der Formulierung des \"nachhaltigen Anbaus\" verberge. Diese sei unscharf und vielschichtig, und der",
-      "url": "https://www.wallstreet-online.de/nachricht/21725970-gericht-verbietet-nachhaltigkeitsangabe-pfanni-klossteig",
-      "published_at": "2026-11-20T16:47:49Z",
-      "tickers": [
-        "ULVR.L",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "7897dc30465eb335",
-      "source": "wso_nachrichten",
-      "title": "'Gen Z regelt': Tausende protestieren in Berlin",
-      "summary": "BERLIN (dpa-AFX) - Knapp drei Wochen nach den ersten gro\u00dfen Jugendprotesten bundesweit haben erneut Tausende junge Menschen in Berlin demonstriert. Rund 4.000 junge Menschen beteiligten sich nach Polizeiangaben an einem Protestzug der Gruppe \"Gen Z regelt\". Friedlich zogen sie in der N\u00e4he des Alexanderplatzes in Berlin-Mitte los und \u00fcber Friedrichshain bis nach Kreuzberg. Ein Sprecher von \"Gen",
-      "url": "https://www.wallstreet-online.de/nachricht/21725973-gen-z-regelt-tausende-protestieren-berlin",
-      "published_at": "2026-11-20T16:47:23Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "b5700d6f12ccf075",
-      "source": "wso_nachrichten",
-      "title": "Borussen-Duell mit gegens\u00e4tzlichen Ausgangslagen",
-      "summary": "M\u00d6NCHENGLADBACH (dpa-AFX) - Mit neuem Schwung nach der L\u00e4nderspielpause will der Tabellenletzte Borussia M\u00f6nchengladbach in der Fu\u00dfball-Bundesliga Punkte im Kampf gegen den Abstieg sammeln. Am zehnten Spieltag kommt es f\u00fcr die Mannschaft von Trainer Alexander Blessin zum Borussen-Duell mit dem BVB aus Dortmund (15.30 Uhr/Sky). W\u00e4hrend die Schwarz-Gelben den Kampf um die Meisterschaft weiter",
-      "url": "https://www.wallstreet-online.de/nachricht/21725976-borussen-duell-gegensaetzlichen-ausgangslagen",
-      "published_at": "2026-11-20T16:47:07Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "0161d869f43b8586",
-      "source": "wso_nachrichten",
-      "title": "EQS-PVR: flatexDEGIRO SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-      "summary": "EQS Voting Rights Announcement: flatexDEGIRO SE flatexDEGIRO SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution 20.11.2026 / 17:46 CET/CEST Dissemination of a Voting Rights Announcement transmitted by EQS News - a service of EQS Group. The issuer is solely",
-      "url": "https://www.wallstreet-online.de/nachricht/21725994-eqs-pvr-flatexdegiro-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution",
-      "published_at": "2026-11-20T16:46:01Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "38bd08f8535ad2ef",
-      "source": "wso_nachrichten",
-      "title": "EQS-PVR: flatexDEGIRO SE: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-      "summary": "EQS Stimmrechtsmitteilung: flatexDEGIRO SE flatexDEGIRO SE: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung 20.11.2026 / 17:46 CET/CEST Ver\u00f6ffentlichung einer Stimmrechtsmitteilung \u00fcbermittelt durch EQS News - ein Service der EQS Group. F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich.",
-      "url": "https://www.wallstreet-online.de/nachricht/21725991-eqs-pvr-flatexdegiro-se-veroeffentlichung-gemaess-40-abs-1-wphg-ziel-europaweiten-verbreitung",
-      "published_at": "2026-11-20T16:46:01Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "13f1b00d9c69e97f",
-      "source": "wso_nachrichten",
-      "title": "EQS-PVR: flatexDEGIRO SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-      "summary": "EQS Voting Rights Announcement: flatexDEGIRO SE flatexDEGIRO SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution 20.11.2026 / 17:45 CET/CEST Dissemination of a Voting Rights Announcement transmitted by EQS News - a service of EQS Group. The issuer is solely",
-      "url": "https://www.wallstreet-online.de/nachricht/21725988-eqs-pvr-flatexdegiro-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution",
-      "published_at": "2026-11-20T16:45:01Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "b948303bb99ab9d2",
-      "source": "wso_nachrichten",
-      "title": "EQS-PVR: flatexDEGIRO SE: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-      "summary": "EQS Stimmrechtsmitteilung: flatexDEGIRO SE flatexDEGIRO SE: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung 20.11.2026 / 17:45 CET/CEST Ver\u00f6ffentlichung einer Stimmrechtsmitteilung \u00fcbermittelt durch EQS News - ein Service der EQS Group. F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich.",
-      "url": "https://www.wallstreet-online.de/nachricht/21725985-eqs-pvr-flatexdegiro-se-veroeffentlichung-gemaess-40-abs-1-wphg-ziel-europaweiten-verbreitung",
-      "published_at": "2026-11-20T16:45:01Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "25cff2b5cd15a9e1",
-      "source": "wso_nachrichten",
-      "title": "Frost & Sullivan Highlights Emerging Growth Opportunities as AI Governance Becomes a Strategic Business Priority",
-      "summary": "New analysis reveals how interoperability, data privacy and digital ethics are reshaping enterprise AI adoption and creating opportunities for innovation and competitive differentiation LONDON, Nov. 20, 2026 /PRNewswire/ -- As enterprises accelerate their adoption of generative AI and autonomous systems, the challenge of governing these technologies responsibly is opening new avenues",
-      "url": "https://www.wallstreet-online.de/nachricht/21725982-frost-sullivan-highlights-emerging-growth-opportunities-as-ai-governance-becomes-a-strategic-business-priority",
-      "published_at": "2026-11-20T16:45:00Z",
-      "tickers": [
-        "INGA.AS",
-        "ENI.MI"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "2546dca506b069a8",
-      "source": "wso_nachrichten",
-      "title": "New Amsterdam Invest realized earlier announced acquisition",
-      "summary": "AMSTERDAM, Nov. 20, 2026 /PRNewswire/ -- New Amsterdam Invest&nbsp;N.V.&nbsp;a commercial real&nbsp;estate company&nbsp;listed on&nbsp;Euronext&nbsp;Amsterdam,&nbsp;confirms the closing of the transaction announced on 6 November 2026. The acquisition of&nbsp;100%&nbsp;of the&nbsp;partnership&nbsp;interests&nbsp;in&nbsp;Tamiami&nbsp;Investments&nbsp;2 Ltd has now been realized. Tamiami&nbsp;Investments&nbsp;2",
-      "url": "https://www.wallstreet-online.de/nachricht/21725979-new-amsterdam-invest-realized-earlier-announced-acquisition",
-      "published_at": "2026-11-20T16:45:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "mna",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "28262b67367c018f",
-      "source": "wso_nachrichten",
-      "title": "CLASS ACTION NOTICE: FMC Corp. Investors Should Contact Block & Leviton to Possibly Recover Losses",
-      "summary": "Boston, Massachusetts--(Newsfile Corp. - November 20, 2026) - Block & Leviton announces to investors that a securities fraud lawsuit has been filed against FMC Corp. (NYSE: FMC) and certain of its executives. Investors who have lost money in their FMC investment should contact the firm to learn more about how they might recover those losses. For more details, visit https://blockleviton.com/cases/fmc.",
-      "url": "https://www.wallstreet-online.de/nachricht/21725949-class-action-notice-fmc-corp-investors-should-contact-block-leviton-to-possibly-recover-losses",
-      "published_at": "2026-11-20T16:45:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "ffbd816a98ee2af6",
-      "source": "wso_nachrichten",
-      "title": "ADFW 2026 pr\u00e4sentiert das bisher gr\u00f6\u00dfte partnergetriebene Programm unter der Leitung von L'IMAD",
-      "summary": "ABU DHABI,&nbsp;VAE, 20. November 2026 /PRNewswire/ --&nbsp;Unter der Schirmherrschaft Seiner Hoheit Scheich&nbsp;Khaled bin Mohamed bin Zayed Al Nahyan, Kronprinz von Abu Dhabi und Vorsitzender des Exekutivrats von Abu Dhabi, hat die Abu Dhabi Finance Week (ADFW), veranstaltet vom internationalen Finanzzentrum Abu Dhabi \u2013 ADGM, das bisher gr\u00f6\u00dfte Programm an partnergef\u00fchrten Aktivit\u00e4ten",
-      "url": "https://www.wallstreet-online.de/nachricht/21725946-adfw-2026-praesentiert-groesste-partnergetriebene-programm-leitung-l-imad",
-      "published_at": "2026-11-20T16:39:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "015ecfe6f867c0d1",
-      "source": "wso_nachrichten",
-      "title": "58,6 Milliarden Dollar f\u00fcr Patriot \u2013 keine Antimonmine in der EU: Was Yugo Metals zeigen muss",
-      "summary": "Bis zu 58,62 Milliarden US-Dollar betr\u00e4gt der Gesamtwert einer mehrj\u00e4hrigen Vereinbarung f\u00fcr Patriot-Abfangraketen von Lockheed Martin. Der Konzern will seine j\u00e4hrliche Produktionskapazit\u00e4t f\u00fcr die PAC-3 MSE bis Ende 2030 etwa verdreifachen. Im Oktober k\u00fcndigte er zudem eine Wartungseinrichtung f\u00fcr diese Raketen in Polen an. Europas Rolle in der transatlantischen Verteidigungsindustrie w\u00e4chst",
-      "url": "https://www.wallstreet-online.de/nachricht/21725937-58-6-milliarden-dollar-patriot-antimonmine-eu-yugo-metals-zeigen-muss",
-      "published_at": "2026-11-20T16:36:15Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "cdce4f6cfee25a3d",
-      "source": "wso_nachrichten",
-      "title": "Rohstoffmesse M\u00fcnchen 2026: R\u00fcckblick und Ausblick mit Organisator Michael T\u00fcrk",
-      "summary": "",
-      "url": "https://www.wallstreet-online.de/video/21725934-rohstoffmesse-muenchen-2026-rueckblick-ausblick-organisator-michael-tuerk",
-      "published_at": "2026-11-20T16:35:45Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "earnings",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "earnings_nosurprise",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "d0bebd662af506ed",
-      "source": "wso_nachrichten",
-      "title": "GESAMT-ROUNDUP: Deutschland und Katar bauen Zusammenarbeit aus",
-      "summary": "BERLIN (dpa-AFX) - Deutschland und Katar haben einen Ausbau ihrer Beziehungen vereinbart und dazu mehrere Abkommen geschlossen. Beim Staatsbesuch des Emirs von Katar, Tamim bin Hamad Al Thani, sagte der Golfstaat nach Angaben der Bundesregierung weitere Investitionen in deutsche Unternehmen von 15 Milliarden Euro in den kommenden f\u00fcnf Jahren zu. Bundeskanzler Friedrich Merz betonte, Deutschland",
-      "url": "https://www.wallstreet-online.de/nachricht/21725916-gesamt-roundup-deutschland-katar-bauen-zusammenarbeit",
-      "published_at": "2026-11-20T16:35:29Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "bceb02f50fd04e66",
-      "source": "wso_nachrichten",
-      "title": "EQS-News: Guangzhou Nansha: GBA's strategic pivot for Asia-Pacific trade",
-      "summary": "EQS-News: South / Key word(s): Miscellaneous Guangzhou Nansha: GBA's strategic pivot for Asia-Pacific trade 20.11.2026 / 17:35 CET/CEST The issuer is solely responsible for the content of this announcement. GUANGZHOU, China, Nov. 20, 2026 /PRNewswire/ -- This is a news report from South.",
-      "url": "https://www.wallstreet-online.de/nachricht/21725928-eqs-news-guangzhou-nansha-gba-s-strategic-pivot-for-asia-pacific-trade",
-      "published_at": "2026-11-20T16:35:21Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "e0fd36b49f2c343c",
-      "source": "wso_nachrichten",
-      "title": "WOCHENVORSCHAU: Termine bis 4. Dezember 2026",
-      "summary": "FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine bis Freitag, den 4. Dezember ^ --------------------------------------------------------------------------------------- MONTAG, DEN 23. NOVEMBER TERMINE UNTERNEHMEN 07:00 CHE: Julius B\u00e4r, Q3-Umsatz 11:00 DEU: Borussia Dortmund, Hauptversammlung, Dortmund 22:00 USA: Hewlett Packard Enterprise, Q4-zahlen TERMINE UNTERNEHMEN OHNE ZEITANGABE",
-      "url": "https://www.wallstreet-online.de/nachricht/21725922-wochenvorschau-termine-4-dezember-2026",
-      "published_at": "2026-11-20T16:35:03Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "4c174029d02a91ee",
-      "source": "wso_nachrichten",
-      "title": "TAGESVORSCHAU: Termine am 23. November 2026",
-      "summary": "FRANKFURT (dpa-AFX) - Wirtschafts- und Finanztermine am Montag, den 23. November ^ TERMINE UNTERNEHMEN 07:00 CHE: Julius B\u00e4r, Q3-Umsatz 11:00 DEU: Borussia Dortmund, Hauptversammlung, Dortmund 22:00 USA: Hewlett Packard Enterprise, Q4-zahlen TERMINE UNTERNEHMEN OHNE ZEITANGABE DEU: BASF, Capital Markets Day USA: Zoom Video Communications, Q3-Zahlen TERMINE KONJUNKTUR 09:15",
-      "url": "https://www.wallstreet-online.de/nachricht/21725925-tagesvorschau-termine-23-november-2026",
-      "published_at": "2026-11-20T16:35:02Z",
-      "tickers": [
-        "BAS.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "7de48f78dace9028",
-      "source": "wso_nachrichten",
-      "title": "ROUNDUP: Berichte \u00fcber Raketenangriff im S\u00fcden Irans",
-      "summary": "TEHERAN (dpa-AFX) - Im Iran hat es erneut Explosionen an der S\u00fcdk\u00fcste des Landes gegeben. Auf der Insel Gheschm am Persischen Golf seien Detonationen zu h\u00f6ren gewesen, berichtete die Nachrichtenagentur Fars. Laut der iranischen Nachrichtenagentur Tasnim schlug eine feindliche Rakete in einem Au\u00dfenbezirk der Stadt auf der Insel Gheschm ein. Sch\u00e4den waren zun\u00e4chst nicht bekannt. Der als \"Vahid\"",
-      "url": "https://www.wallstreet-online.de/nachricht/21725919-roundup-berichte-raketenangriff-sueden-irans",
-      "published_at": "2026-11-20T16:35:01Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "116bdc6c06917e0c",
-      "source": "wso_nachrichten",
-      "title": "Holding(s) in Company",
-      "summary": "Irish Residential Properties REIT plc (IRES) Holding(s) in Company 20-Nov-2026 / 16:34 GMT/BST Standard Form TR-1 Standard form for notification of major holdings NOTIFICATION",
-      "url": "https://www.wallstreet-online.de/nachricht/21725931-holding-s-company",
-      "published_at": "2026-11-20T16:34:23Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "5d7e501ab126ee28",
-      "source": "wso_nachrichten",
-      "title": "Guangzhou Nansha: GBA's strategic pivot for Asia-Pacific trade",
-      "summary": "GUANGZHOU, China, Nov. 20, 2026 /PRNewswire/ -- This is a news report from South. The 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting in Shenzhen is expected to bring new opportunities for the Guangdong-Hong Kong-Macao Greater Bay Area (GBA) to deepen cooperation with Asia-Pacific economies. As the GBA's strategic pivot, Nansha District in",
-      "url": "https://www.wallstreet-online.de/nachricht/21725904-guangzhou-nansha-gba-s-strategic-pivot-for-asia-pacific-trade",
-      "published_at": "2026-11-20T16:33:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "aae43c27bb7e0fdd",
-      "source": "wso_nachrichten",
-      "title": "Polen h\u00e4ngt Deutschland ab: Polnische Aktien: Lohnt sich jetzt der Einstieg an der Warschauer B\u00f6rse",
-      "summary": "Polens Wirtschaft ist 2025 um 3,8 Prozent gewachsen und l\u00e4sst Deutschland damit klar hinter sich. F\u00fcr Martin L\u00fcck, Chefanlagestratege von Franklin Templeton Deutschland, ist das kein Zufall.",
-      "url": "https://www.wallstreet-online.de/video/21725832-polen-haengt-deutschland-ab-polnische-aktien-lohnt-einstieg-warschauer-boerse",
-      "published_at": "2026-11-20T16:31:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "ff1bf5313c10f1f9",
-      "source": "wso_nachrichten",
-      "title": "Trust, talent and accountability define final day of Africa Tech Festival 2026",
-      "summary": "Africa Tech Festival Trust, talent and accountability define final day of Africa Tech Festival 2026 20-Nov-2026 / 17:30 CET/CEST The issuer is solely responsible for the content of this announcement. &nbsp;Africa Tech Festival, the continent\u2019s longest-running and most influential technology",
-      "url": "https://www.wallstreet-online.de/nachricht/21725907-trust-talent-and-accountability-define-final-day-of-africa-tech-festival-2026",
-      "published_at": "2026-11-20T16:30:03Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "3631d7d815ccdb39",
-      "source": "wso_nachrichten",
-      "title": "Education Cannot Wait announces US$52 million to keep 300,000 children learning in Lebanon, Myanmar and South Sudan",
-      "summary": "About 10% of the money is set aside for the next shock, and most of the funding goes to local organisations who know these communities GENEVA, Nov. 20, 2026 /PRNewswire/ -- More than 300,000 children whose lives have been upended by war, floods and displacement in Lebanon, Myanmar and South Sudan will get back to learning, catch up on lost lessons and receive psychosocial support, thanks",
-      "url": "https://www.wallstreet-online.de/nachricht/21725901-education-cannot-wait-announces-us-52-million-to-keep-300-000-children-learning-lebanon-myanmar-and-south-sudan",
-      "published_at": "2026-11-20T16:30:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "016c83ef640586c3",
-      "source": "wso_nachrichten",
-      "title": "Rohstoffpreise \u00dcberblick: Goldpreis, Silberpreis, \u00d6l (Brent/WTI) \u2013 Rohstoffe am 20.11.2026",
-      "summary": "Edelmetalle wie Gold und Silber verlieren heute und stehen unter Verkaufsdruck. Auch der Roh\u00f6lmarkt ist schwach, bei den \u00d6lwerten liegen sowohl WTI-\u00d6l, als auch Brent-\u00d6l im Minus. Der Goldpreis liegt aktuell bei 3.541,73USD pro Feinunze und notiert damit -2,32 % im Minus. Auch der Silberpreis liegt bei 41,43USD pro Feinunze und verzeichnet ein Minus von -3,77 %. Bei den \u00d6lpreisen ergibt",
-      "url": "https://www.wallstreet-online.de/nachricht/21725865-rohstoffpreise-ueberblick-goldpreis-silberpreis-oel-brent-wti-rohstoffe-20-11-2026",
-      "published_at": "2026-11-20T16:30:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "29902ca5a3498d45",
-      "source": "wso_nachrichten",
-      "title": "Deutsche B\u00f6rse-News: \"Rentenanleger werden vorsichtiger\"",
-      "summary": "FRANKFURT (DEUTSCHE-BOERSE AG) - Tiefrot an den Aktienm\u00e4rkten - da sind als sicher geltende Anleihen wieder gefragt. Anleihekurse steigen, Renditen fallen. Im Handel mit Unternehmensanleihen sind vor allem kurzlaufende Bonds gesucht, etwa von Eon. 20. November 2026. FRANKFURT (Deutsche B\u00f6rse). W\u00e4hrend es f\u00fcr Tech-Aktien trotz erfolgreichem Anthropic-B\u00f6rsengang weiter nach unten geht und",
-      "url": "https://www.wallstreet-online.de/nachricht/21725874-deutsche-boerse-news-rentenanleger-vorsichtiger",
-      "published_at": "2026-11-20T16:29:25Z",
-      "tickers": [
-        "DB1.DE",
-        "EOAN.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "acda0b0611767c18",
-      "source": "wso_nachrichten",
-      "title": "Bitcoin rutscht unter 60.000-Dollar-Marke - tiefster Stand seit Anfang Juli",
-      "summary": "FRANKFURT (dpa-AFX) - Der Bitcoin ist am Freitagnachmittag im Zuge des Ausverkaufs von Technologieaktien kr\u00e4ftig gefallen. Der Kurs f\u00fcr die \u00e4lteste und bekannteste Kryptow\u00e4hrung rutschte bis auf 58.700 Dollar und damit auf den niedrigsten Stand seit Anfang Juli ab. Kurz nach 17 Uhr konnte sich der Bitcoin etwas erholen, lag aber mit 59.500 US-Dollar immer noch rund 3.000 Dollar oder rund f\u00fcnf",
-      "url": "https://www.wallstreet-online.de/nachricht/21725868-bitcoin-rutscht-60-000-dollar-marke-tiefster-stand-anfang-juli",
-      "published_at": "2026-11-20T16:26:44Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:28Z",
-      "region": "EU"
-    },
-    {
-      "id": "531add824ed8b391",
-      "source": "yahoo_eu",
-      "title": "K\u00f6nnen sich die deutschen Automobilbauer noch erholen?",
-      "summary": "Die deutsche Automobilindustrie f\u00e4hrt ihre Inlandsinvestitionen zur\u00fcck, was neue Sorgen um ihre Zukunft sch\u00fcrt. Einige Branchenbeobachter sehen immer noch ein kleines Zeitfenster, um den Niedergang aufzuhalten. Doch wie?",
-      "url": "https://www.dw.com/de/k%C3%B6nnen-sich-die-deutschen-automobilbauer-noch-erholen/a-80003359?.tsrc=rss",
-      "published_at": "2026-11-20T15:13:00Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:54Z",
-      "region": "EU"
-    },
-    {
-      "id": "dbd1c896852a44a6",
-      "source": "yahoo_eu",
-      "title": "WDH/ROUNDUP: RAG-Stiftung bedauert Ende \u00dcbernahme-Bem\u00fchungen von BASF um Evonik",
-      "summary": "(Tippfehler in der \u00dcberschrift berichtigt)",
-      "url": "https://de.finance.yahoo.com/nachrichten/wdh-roundup-rag-stiftung-bedauert-150838251.html?.tsrc=rss",
-      "published_at": "2026-11-20T15:08:38Z",
-      "tickers": [
-        "BAS.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "mna",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "60df4103dd0b4049",
-      "source": "yahoo_eu",
-      "title": "ROUNUP: RAG-Stiftung bedauert Ende der \u00dcbernahme-Bem\u00fchungen von BASF um Evonik",
-      "summary": "Die RAG-Stiftung als gr\u00f6\u00dfte Anteilseignerin von Evonik h\u00e4tte einen tieferen Austausch zwischen dem Chemiekonzern und der BASF bez\u00fcglich einer \u00dcbernahme begr\u00fc\u00dft. Am Donnerstag hatte BASF das Bem\u00fchen um Evonik eingestellt und dies unter anderem mit der Ablehnung von zwei unverbindlichen Barangeboten durch den MDax -Konzern begr\u00fcndet. Von der RAG-Stiftung hie\u00df es am Freitag, \"wir bedauern, dass BASF die Bem\u00fchungen um die \u00dcbernahme von Evonik eingestellt h",
-      "url": "https://de.finance.yahoo.com/nachrichten/rounup-rag-stiftung-bedauert-ende-141911887.html?.tsrc=rss",
-      "published_at": "2026-11-20T14:19:11Z",
-      "tickers": [
-        "BAS.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "mna",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "061c2d3c58b38c95",
-      "source": "yahoo_eu",
-      "title": "RAG-Stiftung bedauert Ende der \u00dcbernahme-Bem\u00fchungen von BASF um Evonik",
-      "summary": "Die RAG-Stiftung als gr\u00f6\u00dfte Anteilseignerin von Evonik h\u00e4tte einen tieferen Austausch zwischen dem Chemiekonzern und der BASF bez\u00fcglich einer \u00dcbernahme begr\u00fc\u00dft. Am Donnerstag hatte BASF das Bem\u00fchen um Evonik eingestellt und dies unter anderem mit der Ablehnung von zwei unverbindlichen Barangeboten durch den MDax -Konzern begr\u00fcndet. Von der RAG-Stiftung hie\u00df es am Freitag, \"wir bedauern, dass BASF die Bem\u00fchungen um die \u00dcbernahme von Evonik eingestellt h",
-      "url": "https://de.finance.yahoo.com/nachrichten/rag-stiftung-bedauert-ende-%C3%BCbernahme-134125431.html?.tsrc=rss",
-      "published_at": "2026-11-20T13:41:25Z",
-      "tickers": [
-        "BAS.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "mna",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "dca39edcefab9fc9",
-      "source": "eqs_google",
-      "title": "Bitcoin Group SE: Removal of Management Board member Moritz Eckert | Ad-hoc - EQS News",
-      "summary": "Bitcoin Group SE: Removal of Management Board member Moritz Eckert | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd1pPV2xhdWtiUjdyQzBMRk5wZlJhN3kwckpDb3BSbENkcUpxRkE0X196NjJhb2FGMXdLWWdkRWlkNmJiZkU3SnF6dVYxNGwtb1N6UjY3V29GYlRJS3A2TVl3ZWQzdE0wQ0xMTHpQMll1T2d1YlBOT1lLQU5qZFdJUHFMbExzTWdqU21sUTQ0S2twOWh4WjFqaUx4QVlWZkdNQlNoUVIwTHM2NlJCY1NqbFhSLWc0OTM4RzhNcWRjS0kyNm1iX2pTRGNXVHEyRmpkZDFJUWRHOUp6cDFrS3c?oc=5",
-      "published_at": "2026-11-20T12:57:41Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "18c742569fa6b026",
-      "source": "yahoo_eu",
-      "title": "Bahn passt Verkehrskonzept zwischen Berlin und Hannover an",
-      "summary": "Die Deutsche Bahn versucht mit einem angepassten Verkehrskonzept die Auswirkungen auf Fahrg\u00e4ste w\u00e4hrend der Korridorsanierung zwischen Berlin und Hannover zu minimieren. Mit dem Fahrplanwechsel Mitte Dezember soll sich die Fahrzeit zwischen Wolfsburg und Berlin wegen besserer Umstiegszeiten um 30 Minuten verk\u00fcrzen, in der Gegenrichtung um knapp 15 Minuten, wie die Deutsche Bahn mitteilte.",
-      "url": "https://de.finance.yahoo.com/nachrichten/bahn-passt-verkehrskonzept-zwischen-berlin-085207106.html?.tsrc=rss",
-      "published_at": "2026-11-20T08:52:07Z",
-      "tickers": [
-        "VOW3.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:54Z",
-      "region": "EU"
-    },
-    {
-      "id": "3f12738b03143318",
-      "source": "eqs_google",
-      "title": "Bitcoin Group SE: Abberufung des Vorstandsmitgliedes Moritz Eckert | Ad-hoc - EQS News",
-      "summary": "Bitcoin Group SE: Abberufung des Vorstandsmitgliedes Moritz Eckert | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNamtFT3JtUUtPRmxpVWJjck8tVW82Q0xRM00tajVaeEEtaWZ5TU9FOF9SY0ptWGlQMGNrYWJEQnM4Nm9YYU1Ed2o4WEJzX3BENHltYUpEcmR0bE9kMTdmenZpT2pSYjVIMU9jZDk2aE9hZGtJbVJsQzFMWVZqWU5Dcm9pVEZsa2J6b2RuY004dDlKbXJnVGNZNGlNOXFPd20tUjBFSGVxTS1LWVlOMmZzODdSYUtqWDlIWjVtRXByZHF6dVZ3Umd4WXR4dWRtYXNfOHRsdFVoSTNiYUZHSXhIS25leUhKdkhyNnhKbEdDQU9TcTZSRUJUbFJpcW4wT0EtMk92ZA?oc=5",
-      "published_at": "2026-11-20T08:21:00Z",
-      "tickers": [
-        "ABBN.SW"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:25Z",
-      "region": "EU"
-    },
-    {
-      "id": "5302091b580dbfc9",
-      "source": "eqs_google",
-      "title": "Bitcoin Group SE: Abberufung des Vorstandsmitgliedes Moritz Eckert | Ad-hoc - EQS News",
-      "summary": "Bitcoin Group SE: Abberufung des Vorstandsmitgliedes Moritz Eckert | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbVBFZ1RrWUZBRWFhZDdjRWc4Q2lMaVJJTjJXWC1QUGpZM3pjMkt3cUZsLXNxTDdmOExUd21wamwtVWVrdnhhZDRJQU4wY2M1ZDB2MVlpSVZ5bzhOTkhwODM5WW9JNlV4LXVTM01IVUJGdjZjb1VhOE5zNi1pSnoyZTcxTmdKMFRaWjU3UHBrY0taVEVOWUNUQkJrSlpKMERMQWFXQUt3a24tMzlfSFdSbW0xMXpXUkZpek5iazB6ZXlPbFRIUVhCcl90NUx2MzlkM0pvRUg1UUZobzloUnc?oc=5",
-      "published_at": "2026-11-20T08:21:00Z",
-      "tickers": [
-        "ABBN.SW"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "a64117e01cfa3273",
-      "source": "eqs_google",
-      "title": "Global Health Care AG: Verwaltungsrat schl\u00e4gt Ver\u00e4u\u00dferung der milon-Beteiligung auf Basis eines Eigenkapitalwerts von EUR 23,3 Mio. vor \u2013 Bezugsrecht f\u00fcr alle Aktion\u00e4re | Ad-hoc - EQS News",
-      "summary": "Global Health Care AG: Verwaltungsrat schl\u00e4gt Ver\u00e4u\u00dferung der milon-Beteiligung auf Basis eines Eigenkapitalwerts von EUR 23,3 Mio. vor \u2013 Bezugsrecht f\u00fcr alle Aktion\u00e4re | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPU1hWZDJvYzFsUVhZeWNrT3dVNVFRMkJNV3BoWUJtUjFkN3hBSXR1MURpSURVOG43aTVPdHJqMEdkdDVGYU43WjlzU241S1dtVlJNN3RkZnVWRkl0Um1pUk1EUFJSU2ZHLTNhSUZweWtnZ2dOOGVLWDJtSzZwdDZNNzFkU1V4TUNJTFhwYm52a3hMVWZ4LWxobkhoeGJxM3VMajVSNFdIdUFpc0hkbDUzN19IOVBGN1NfVDZsNEJNLUhRTEJTdXphTzVyTzJ2Q2gwSlF2emgzVFZ4YThjd1g1MW4yU2VPLThzcURtWWFBcGtyNU5sdTFWNVZOTWc3Sm9aT2Jrd3VhVG82ZmtDbGhrVURtcFlTS2phX1BOckg5d2xNY0ZqVUZfWHF6d0dTYmZGeHFPNndCb3hxNHVRSHhQTkUweEx5eUpRZlZ3SlNGc3pQZkFlT3JRY3h1RGVDVThzdEwtTFUwdw?oc=5",
-      "published_at": "2026-11-20T08:00:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "bacb917abc1e2831",
-      "source": "eqs_google",
-      "title": "flatexDEGIRO SE startet Aktienr\u00fcckkaufprogramm von bis zu EUR 100 Millionen | Ad-hoc - EQS News",
-      "summary": "flatexDEGIRO SE startet Aktienr\u00fcckkaufprogramm von bis zu EUR 100 Millionen | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORnd6VWlhdXA5TFVzbkRLTEl3UnBqZzJ6TklBU1lrSU1aVUpDZnFNc3dVdnkyNjNTZUIzV0hPMmFad0ZfWTc4ZEFRZXRwU2lKU2JMVWtadWlldFYwNTdEM0FCV1ltblJNZ0RhMEZjcW85bU5lOHQtU2ljZ1cwanNvOHBNNnZVWFViUTBlS0d0WXZqUGhzOEJPOV9kaFBzRUNKQTN3cDBITXVDWUpwVjgwOGNJV3lXcGZUaHlFblBMVVFVN1lnWURYanhmVjVwNG5JV0hLWnd4OWctM2FjNVhmMXVVMFFJSmZyVHJNczExVk1NUi1SMllvRVhwdE41M2dsXzlVV0lyMEpYRmo2M0hPc0d2WQ?oc=5",
-      "published_at": "2026-11-20T07:28:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "c208f72f76b79221",
-      "source": "yahoo_eu",
-      "title": "Allianz vor Aktiensplit? Was mit der Aktie und Dividende 2027 passieren w\u00fcrde!",
-      "summary": "Allianz-Split 2027? Die Dividende k\u00f6nnte je Aktie halbiert erscheinen. Doch was plant das Management tats\u00e4chlich \u2013 und welche Folgen? Der Artikel Allianz vor Aktiensplit? Was mit der Aktie und Dividende 2027 passieren w\u00fcrde! ist zuerst erschienen auf Aktienwelt360.",
-      "url": "https://www.aktienwelt360.de/2026/11/20/allianz-vor-aktiensplit-was-mit-der-aktie-und-dividende-2027-passieren-wuerde/?.tsrc=rss",
-      "published_at": "2026-11-20T07:15:38Z",
-      "tickers": [
-        "ALV.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-24T19:28:53Z",
-      "region": "EU"
-    },
-    {
-      "id": "6144bad832808323",
-      "source": "yahoo_eu",
-      "title": "Tarifstreit bei VW: Was auf Besch\u00e4ftigte zukommen k\u00f6nnte",
-      "summary": "Nullrunden, l\u00e4ngere Arbeitszeiten und gestrichene Zulagen: VW verlangt von seiner Belegschaft deutliche Zugest\u00e4ndnisse in der anstehenden Tarifrunde. Was steckt hinter dem Forderungskatalog?",
-      "url": "https://de.finance.yahoo.com/nachrichten/tarifstreit-vw-besch%C3%A4ftigte-zukommen-k%C3%B6nnte-031505956.html?.tsrc=rss",
-      "published_at": "2026-11-20T07:01:54Z",
-      "tickers": [
-        "VOW3.DE",
-        "GSK.L",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:54Z",
-      "region": "EU"
-    },
-    {
-      "id": "5525dba98863f3fa",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: IG Metall l\u00e4sst ganzt\u00e4gige Warnstreiks rollen",
-      "summary": "Mit einer Welle ganzt\u00e4giger Warnstreiks erh\u00f6ht die IG Metall den Druck in den festgefahrenen Tarifverhandlungen der deutschen Metall- und Elektroindustrie. Zur Arbeitsniederlegung aufgerufen sind an diesem Freitag tausende Besch\u00e4ftigte in Betrieben im nahezu gesamten Bundesgebiet.",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-ig-metall-l%C3%A4sst-ganzt%C3%A4gige-053459107.html?.tsrc=rss",
-      "published_at": "2026-11-20T05:34:59Z",
-      "tickers": [
-        "BMW.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
-      "region": "EU"
-    },
-    {
-      "id": "aeef85b8662a364d",
-      "source": "yahoo_eu",
-      "title": "So viel k\u00f6nnten die VW-Forderungen die Besch\u00e4ftigten kosten",
-      "summary": "Sollte Volkswagen seine Forderungen in der anstehenden Tarifrunde durchsetzen, drohen den Besch\u00e4ftigten nach Angaben der IG Metall herbe Einbu\u00dfen auf dem Konto. Die unterste Entgeltgruppe im VW -Haustarif k\u00f6nnte beim Stundenlohn dann auf dem Niveau des heutigen gesetzlichen Mindestlohns liegen, sagte Niedersachsens IG-Metall-Bezirksleiter Thorsten Gr\u00f6ger. Der Unterschied sei aber: Der Mindestlohn steige gesetzlich weiter, w\u00e4hrend der Autobauer Nullrunden f\u00fcr die Jahr",
-      "url": "https://de.finance.yahoo.com/nachrichten/so-viel-k%C3%B6nnten-vw-forderungen-051710415.html?.tsrc=rss",
-      "published_at": "2026-11-20T05:17:10Z",
-      "tickers": [
-        "VOW3.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:54Z",
-      "region": "EU"
-    },
-    {
-      "id": "23d2c96e157fc678",
-      "source": "yahoo_eu",
-      "title": "IG Metall l\u00e4sst ganzt\u00e4gige Warnstreiks rollen",
-      "summary": "Mit einer Welle ganzt\u00e4giger Warnstreiks erh\u00f6ht die IG Metall den Druck in den festgefahrenen Tarifverhandlungen der deutschen Metall- und Elektroindustrie. Zur Arbeitsniederlegung aufgerufen sind an diesem Freitag tausende Besch\u00e4ftigte in Betrieben im nahezu gesamten Bundesgebiet.",
-      "url": "https://de.finance.yahoo.com/nachrichten/ig-metall-l%C3%A4sst-ganzt%C3%A4gige-warnstreiks-045006574.html?.tsrc=rss",
-      "published_at": "2026-11-20T04:50:06Z",
-      "tickers": [
-        "BMW.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:44Z",
-      "region": "EU"
-    },
-    {
-      "id": "4c78f0406dbec21b",
-      "source": "eqs_google",
-      "title": "Allianz Aktie: Jefferies hebt Kursziel an - doch ein Warnsignal bleibt! - AktienCheck.de",
-      "summary": "Allianz Aktie: Jefferies hebt Kursziel an - doch ein Warnsignal bleibt! &nbsp;&nbsp; AktienCheck.de",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN3MwTXJVOHh6TkdGQ0t5cXpSLWkxZUc2d2EwU21xbzg5WEUwZnloWFZ6bEY0bUhqc2V0NXZsc0txTHQtZEZGVkx4N1BELVFkbF9vMkZYNGRHYXliOFBPVjFJMkVQcnhCeWJhekNoSVlFUWhQa0Q0cThBV3ZiRTNObEgtUDllTnhWeXZJYnNzd3EzTGZzZy12NjNucVVtb2M?oc=5",
-      "published_at": "2026-11-19T23:28:00Z",
-      "tickers": [
-        "ALV.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-20T16:55:27Z",
-      "region": "EU"
-    },
-    {
-      "id": "2fcd8994a8d36ac5",
-      "source": "eqs_google",
-      "title": "Mayr-Melnhof Karton AG: Wertminderungsbedarf und stark gestiegene Energiekosten bei Board & Paper belasten Jahresergebnis 2026; Ausblick 2026 | Ad-hoc - EQS News",
-      "summary": "Mayr-Melnhof Karton AG: Wertminderungsbedarf und stark gestiegene Energiekosten bei Board & Paper belasten Jahresergebnis 2026; Ausblick 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORG1BN0J1TUcwd2hXMFFORFFiY0xpVlZLY3YxeVVLcDNSTnlkYkw3UDh5Rlo5Rmw2T1VLY1hFMDhZa3RQVHBpejlzLUpWVV81c0l6QXR6dGlNXzktZkdJclVZaHp4a0FMNzhodmtTY0ItbmxrbnRvcFphZzg0T2dOSjFhay13cHladHI2d29GZHlFdWxORUZSSTFUWW5aWnNPNnA0STAyM2c3RVpkSE9WTHBGejJlOFNpWUw1WmpSYzFaSXZjWlJ1aWxPWHo5bjZQOVZQM0pIYmdyV050cnpCVWttVmJsU0pWbm9RUFFUOW5BYThQU0pCR1ZVV2NBVGRNb0UxS19TZ3c4YjBMYjV3?oc=5",
-      "published_at": "2026-11-19T18:11:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "earnings",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "earnings_nosurprise",
-      "scanned_at": "2026-11-26T18:22:11Z",
-      "region": "EU"
-    },
-    {
-      "id": "8517188b058a94f4",
-      "source": "eqs_google",
-      "title": "ALBIS Leasing AG: ALBIS Leasing AG schlie\u00dft Kaufvertrag \u00fcber Unternehmenszentrale in Hamburg | Ad-hoc - EQS News",
-      "summary": "ALBIS Leasing AG: ALBIS Leasing AG schlie\u00dft Kaufvertrag \u00fcber Unternehmenszentrale in Hamburg | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPX2xZUEIzNmdUcUpiVWFhME9QOGVLdXk5U1JuNXY4NkQyMHZ3SXROOXRhbFByZ2U0X3plQ3Y3SkI4TVNTY2l2ak50ZlBaT1Bnakw0RnhQNmNZWHhyTl9HdFQwTXpZdlBud3NJYmYwUG8zQV9MQkV3bWstRVRZa2JnQ0JzZmRmbUhnRkJwNk1Cc05KcWUxRFZoX0gzQWQteXFIdW5NUkpfTUQ3NWJHQWdTYkNUOHRNN2lWSHFFWTdCOTIxZ2F1S0p1aVUzZnZkY0FRc2ZLbk05dDF1YWp2OFJHTlRObmhSX2kwNTBaOGZJNnNjS3pkaFJ6REczUE0?oc=5",
-      "published_at": "2026-11-19T17:33:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-20T16:55:25Z",
-      "region": "EU"
-    },
-    {
-      "id": "98e5d79a1f82e786",
-      "source": "wso_nachrichten",
-      "title": "West High Yield (W.H.Y.) Resources Ltd. Announces Stock Option Grant",
-      "summary": "Calgary, Alberta--(Newsfile Corp. - November 19, 2026) - West High Yield (W.H.Y.) Resources Ltd. (TSXV: WHY) (FSE: W0H) (the \"Company\" or \"West High Yield\") is pleased to announce that its board of directors approved and authorized the grant and issuance of a total of 550,000 stock options (each an \"Option\" and collectively, the \"Options\") effective November 19, 2026. The Options were issued",
-      "url": "https://www.wallstreet-online.de/nachricht/21720351-west-high-yield-w-h-y-resources-ltd-announces-stock-option-grant",
-      "published_at": "2026-11-19T17:16:00Z",
-      "tickers": [
-        "TTE.PA"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "7a571ca2e8e23253",
-      "source": "wso_nachrichten",
-      "title": "NVIDIA: +103 % Umsatz \u2013 warum st\u00fcrzt die KI-Aktie trotzdem ab?",
-      "summary": "NVIDIA: +103 % Umsatz \u2013 warum st\u00fcrzt die KI-Aktie trotzdem ab? 115,8 Milliarden Dollar Umsatz, 65,3 Milliarden Dollar Nettogewinn und ein Ausblick, der die Erwartungen der Wall Street \u00fcbertrifft: NVIDIA hat erneut beeindruckende Quartalszahlen vorgelegt. Besonders dynamisch entwickelt sich das Rechenzentrumsgesch\u00e4ft, dessen Umsatz",
-      "url": "https://app.newstool.de/t/d3xhpoLdPjvVXBqi8YgXwJ/?as=k8qCmx4sbzadkhEYWkisNc",
-      "published_at": "2026-11-19T17:15:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "earnings",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "earnings_nosurprise",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "1024975debc92717",
-      "source": "wso_nachrichten",
-      "title": "Aktien Wien Schluss: ATX verliert nach Erholungsversuch",
-      "summary": "WIEN (dpa-AFX) - Die Wiener B\u00f6rse hat am Donnerstag einen Erholungsversuch gestartet aber kurz vor dem Sitzungsende ins Minus gedreht. Der Leitindex ATX gab 0,24 Prozent auf 6.379,10 Punkte ab, nachdem er im Verlauf bereits mehr als ein Prozent gewonnen hatte. Damit absolvierte der ATX bereits seinen sechsten Verlusttag in Folge. An den europ\u00e4ischen Leitb\u00f6rsen gab es ebenfalls erneute Kursabschl\u00e4ge.",
-      "url": "https://www.wallstreet-online.de/nachricht/21720339-aktien-wien-schluss-atx-verliert-erholungsversuch",
-      "published_at": "2026-11-19T17:13:58Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "e5775a0d597f7f3e",
-      "source": "wso_nachrichten",
-      "title": "ROUNDUP/Aktien Frankfurt Schluss: Verluste - US-B\u00f6rsen belasten trotz Anthropic",
-      "summary": "FRANKFURT (dpa-AFX) - Der deutsche Aktienmarkt ist trotz der Euphorie um den Rekord-B\u00f6rsengang von Anthropic am Donnerstag abgerutscht. Der Dax drehte im sp\u00e4ten Handel mit nachgebenden US-B\u00f6rsen ins Minus auf den tiefsten Stand seit mehr als drei Wochen und schloss 1,06 Prozent tiefer bei 25.463,81 Punkten. Von seinem Rekordhoch bei 27.001 Z\u00e4hlern vor genau einer Woche war der Dax zuletzt um",
-      "url": "https://www.wallstreet-online.de/nachricht/21720336-roundup-aktien-frankfurt-schluss-verluste-us-boersen-belasten-trotz-anthropic",
-      "published_at": "2026-11-19T17:11:51Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "c0029159bbb7dabd",
-      "source": "wso_nachrichten",
-      "title": "Plug Power-Aktie: Bereit f\u00fcr die n\u00e4chsten -20%?",
-      "summary": "Die Plug Power-Aktie setzt ihren dramatischen Abw\u00e4rtstrend ungebremst fort. Bereits Anfang November hatte ich unter der Headline \u201eHier drohen weitere R\u00fccksetzer\u201c vor einem Absturz in Richtung der psychologisch wichtigen 1-US$-Marke gewarnt. Tats\u00e4chlich wurde das damals favorisierte Abw\u00e4rtsziel bei 1,08 US$ inzwischen erreicht und mit dem j\u00fcngsten Wochentief bei 1,00 US$ sogar unterschritten. Vom",
-      "url": "https://www.wallstreet-online.de/nachricht/21720327-plug-power-aktie-bereit-naechsten-20",
-      "published_at": "2026-11-19T17:07:19Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "5107d0320f3f66b6",
-      "source": "wso_nachrichten",
-      "title": "Ukraine-Unterst\u00fctzer sagen Kiew weitere Unterst\u00fctzung zu",
-      "summary": "BERLIN (dpa-AFX) - Bundeskanzler Friedrich Merz (CDU) hat nach dem Gipfel der Ukraine-Unterst\u00fctzer in Berlin dem von Russland angegriffenen Land weitere Unterst\u00fctzung zugesagt. \"So lange es n\u00f6tig ist, werden wir Kiew unterst\u00fctzen\", sagte er im Kanzleramt. Er appellierte an den russischen Pr\u00e4sidenten Wladimir Putin, den Krieg zu beenden. \"Wir wollen einen Frieden f\u00fcr die Ukraine, der gerecht",
-      "url": "https://www.wallstreet-online.de/nachricht/21720318-ukraine-unterstuetzer-kiew-unterstuetzung",
-      "published_at": "2026-11-19T17:07:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "9e3d19c9eaf74ff3",
-      "source": "wso_nachrichten",
-      "title": "TENAX THERAPEUTICS, INC. SECURITIES FRAUD NOTICE: Berger Montague Informs Tenax Therapeutics, Inc. (TENX) Investors of a Securities Fraud Lawsuit",
-      "summary": "Philadelphia, Pennsylvania--(Newsfile Corp. - November 19, 2026) - Berger Montague, a leading national plaintiffs' law firm, announces a class action lawsuit against Tenax Therapeutics, Inc. (NASDAQ: TENX) (\"Tenax\" or the \"Company\") on behalf of investors who purchased or otherwise acquired Tenax securities during the period from November 13, 2023 through August 7, 2026 (the \"Class Period\"). The",
-      "url": "https://www.wallstreet-online.de/nachricht/21720330-tenax-therapeutics-inc-securities-fraud-notice-berger-montague-informs-tenax-therapeutics-inc-tenx-investors-of-a-securities-fraud-lawsuit",
-      "published_at": "2026-11-19T17:06:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "lawsuit",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "1133c2113ca2e59d",
-      "source": "wso_nachrichten",
-      "title": "EQS-PVR: K+S Aktiengesellschaft: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-      "summary": "EQS Voting Rights Announcement: K+S Aktiengesellschaft K+S Aktiengesellschaft: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution 19.11.2026 / 18:05 CET/CEST Dissemination of a Voting Rights Announcement transmitted by EQS News - a service of EQS Group. The",
-      "url": "https://www.wallstreet-online.de/nachricht/21720324-eqs-pvr-k-s-aktiengesellschaft-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution",
-      "published_at": "2026-11-19T17:05:01Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "5cc385eb096cd80d",
-      "source": "wso_nachrichten",
-      "title": "Hyundai Motor Unveils The all-new ELANTRA, Bringing Dynamic Confidence to the Compact Sedan",
-      "summary": "The all-new ELANTRA, Hyundai Motor's eighth-generation compact sedan, is unveiled at the LA Auto Show on November 19, 2026 Hyundai Motor redefines the compact sedan with the all-new ELANTRA, blending segment-leading style and space, hybrid performance enhanced by 'intelligent efficiency' and Pleos Connect's software experience The all-new ELANTRA adopts Hyundai Motor's 'Art of",
-      "url": "https://www.wallstreet-online.de/nachricht/21720321-hyundai-motor-unveils-the-all-new-elantra-bringing-dynamic-confidence-to-the-compact-sedan",
-      "published_at": "2026-11-19T17:05:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
-      "region": "EU"
-    },
-    {
-      "id": "5c4686dfdd93af2e",
-      "source": "wso_nachrichten",
-      "title": "IPO/ROUNDUP: Anthropic startet mit deutlichem Kursplus an der B\u00f6rse",
-      "summary": "NEW YORK (dpa-AFX) - Die KI-Firma Anthropic ist bei ihrem Rekord-B\u00f6rsengang mit einem deutlichen Kursplus in den Handel gestartet. Der erste Kurs lag mit 111,50 US-Dollar um \u00fcber ein Drittel \u00fcber dem Ausgabepreis. Der B\u00f6rsenwert von Anthropic lag damit bei zwei Billionen Dollar. Bei dem Aktienverkauf vor Handelsbeginn wurden insgesamt 107,3 Milliarden Dollar erl\u00f6st. Damit \u00fcberholte Anthropic",
-      "url": "https://www.wallstreet-online.de/nachricht/21720297-ipo-roundup-anthropic-deutlichem-kursplus-boerse",
-      "published_at": "2026-11-19T17:04:49Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-19T17:19:07Z",
+      "scanned_at": "2026-12-02T05:42:17Z",
       "region": "EU"
     }
   ],
   "region": "EU",
-  "as_of": "2026-11-30T21:16:45Z",
+  "as_of": "2026-12-02T06:03:03Z",
   "n_items": 400,
   "sources": [
     "eqs_google",
