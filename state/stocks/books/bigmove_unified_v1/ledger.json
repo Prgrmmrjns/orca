@@ -11,7 +11,7 @@
   "start_capital_eur": 1000.0,
   "eur_usd_start": 1.1063170433044434,
   "cash_eur": 789.9900862173276,
-  "equity_eur": 997.78,
+  "equity_eur": 996.48,
   "positions": {
     "NTNX": {
       "ticker": "NTNX",
@@ -47,9 +47,9 @@
       ],
       "decision_id": "bigmove_unified_v1-NTNX-2026-11-26T02:09:26Z-4b13aa",
       "book_id": "bigmove_unified_v1",
-      "mark_usd": 47.0099983215332,
-      "mark_eur": 42.8308,
-      "unrealized_pnl_pct": 2.7653
+      "mark_usd": 46.369998931884766,
+      "mark_eur": 42.2477,
+      "unrealized_pnl_pct": 1.3663
     },
     "SHOE": {
       "ticker": "SHOE",
@@ -85,9 +85,9 @@
       ],
       "decision_id": "bigmove_unified_v1-SHOE-2026-11-26T02:09:26Z-42bffd",
       "book_id": "bigmove_unified_v1",
-      "mark_usd": 10.920000076293945,
-      "mark_eur": 9.9492,
-      "unrealized_pnl_pct": -6.3465
+      "mark_usd": 10.765000343322754,
+      "mark_eur": 9.808,
+      "unrealized_pnl_pct": -7.6758
     },
     "AMBA": {
       "ticker": "AMBA",
@@ -123,9 +123,9 @@
       ],
       "decision_id": "bigmove_unified_v1-AMBA-2026-11-26T02:09:26Z-6d4f49",
       "book_id": "bigmove_unified_v1",
-      "mark_usd": 38.2400016784668,
-      "mark_eur": 34.8405,
-      "unrealized_pnl_pct": 13.6067
+      "mark_usd": 37.29999923706055,
+      "mark_eur": 33.984,
+      "unrealized_pnl_pct": 10.814
     },
     "DY": {
       "ticker": "DY",
@@ -148,7 +148,7 @@
       "take_profit": null,
       "trailing_stop": null,
       "exit_at_close": false,
-      "trail_extreme": 188.83999633789062,
+      "trail_extreme": 195.80999755859375,
       "rule_name": "capitulation_fade_long",
       "reason": "[bigmove_unified_v1/capitulation_fade_long] event=no_news_found surprise=None gap=-17.3128 guidance=None headline=DY move -17.3% no news found \u2192 long 5d",
       "confidence": 1.0,
@@ -161,9 +161,9 @@
       ],
       "decision_id": "bigmove_unified_v1-DY-2026-11-26T02:09:26Z-23524f",
       "book_id": "bigmove_unified_v1",
-      "mark_usd": 188.80999755859375,
-      "mark_eur": 172.0248,
-      "unrealized_pnl_pct": 9.5313
+      "mark_usd": 193.7899932861328,
+      "mark_eur": 176.5621,
+      "unrealized_pnl_pct": 12.4202
     }
   },
   "pending": [],
@@ -423,8 +423,8 @@
     },
     {
       "day": "2026-12-02",
-      "equity_eur": 997.78,
-      "spy_eur": 1016.25,
+      "equity_eur": 996.48,
+      "spy_eur": 1019.89,
       "cash_eur": 789.99,
       "n_open": 4
     }
@@ -519,6 +519,12 @@
       "spy_eur": 1016.25,
       "spy_usd": 739.05,
       "eur_usd": 1.08829
+    },
+    {
+      "day": "2026-12-02",
+      "spy_eur": 1019.89,
+      "spy_usd": 739.42,
+      "eur_usd": 1.08495
     }
   ],
   "cost_pct": 0.005,
@@ -529,8 +535,8 @@
   "stop_loss": null,
   "prefer_open": false,
   "max_open": 20,
-  "last_run": "2026-12-02T11:40:53Z",
-  "last_reason": "engine[bigmove_unified_v1]: auto=0 ingested=0 fills=0 closed=0 open=4 session=pre",
+  "last_run": "2026-12-02T16:08:28Z",
+  "last_reason": "engine[bigmove_unified_v1]: auto=0 ingested=0 fills=0 closed=0 open=4 session=open",
   "extended_hours_extra_slippage_pct": 0.005,
   "allow_extended_hours": true,
   "max_per_ticker": 1,
@@ -540,5 +546,5 @@
   "sizing": "fixed",
   "score_ref": 10.0,
   "strategy_config_path": "config/strategies/bigmove_unified_v1.yaml",
-  "eur_usd": 1.087074637413025
+  "eur_usd": 1.0849517583847046
 }

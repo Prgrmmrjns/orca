@@ -11,7 +11,7 @@
   "start_capital_eur": 1000.0,
   "eur_usd_start": 1.1154489517211914,
   "cash_eur": 891.3409811162157,
-  "equity_eur": 987.48,
+  "equity_eur": 987.73,
   "positions": {
     "FF": {
       "ticker": "FF",
@@ -46,9 +46,9 @@
       ],
       "decision_id": "news_event-FF-2026-12-01T03:39:27Z-6fb58b",
       "book_id": "news_event",
-      "mark_usd": 2.700000047683716,
-      "mark_eur": 2.4729,
-      "unrealized_pnl_pct": -5.5944
+      "mark_usd": 2.7149999141693115,
+      "mark_eur": 2.4867,
+      "unrealized_pnl_pct": -5.0699
     },
     "LIND": {
       "ticker": "LIND",
@@ -84,9 +84,9 @@
       ],
       "decision_id": "news_event-LIND-2026-12-01T09:24:31Z-b73039",
       "book_id": "news_event",
-      "mark_usd": 40.36000061035156,
-      "mark_eur": 37.1272,
-      "unrealized_pnl_pct": -0.3703
+      "mark_usd": 40.349998474121094,
+      "mark_eur": 37.118,
+      "unrealized_pnl_pct": -0.395
     }
   },
   "pending": [
@@ -677,8 +677,8 @@
     },
     {
       "day": "2026-12-02",
-      "equity_eur": 987.48,
-      "spy_eur": 1016.25,
+      "equity_eur": 987.73,
+      "spy_eur": 1019.88,
       "cash_eur": 891.34,
       "n_open": 2
     }
@@ -773,6 +773,12 @@
       "spy_eur": 1016.25,
       "spy_usd": 739.05,
       "eur_usd": 1.08829
+    },
+    {
+      "day": "2026-12-02",
+      "spy_eur": 1019.88,
+      "spy_usd": 739.41,
+      "eur_usd": 1.08495
     }
   ],
   "cost_pct": 0.005,
@@ -783,9 +789,9 @@
   "stop_loss": 0.08,
   "prefer_open": false,
   "max_open": 6,
-  "last_run": "2026-12-02T11:40:47Z",
-  "last_reason": "engine[news_event]: auto=0 ingested=0 fills=0 closed=0 open=2 session=pre",
-  "eur_usd": 1.087074637413025,
+  "last_run": "2026-12-02T16:08:07Z",
+  "last_reason": "engine[news_event]: auto=0 ingested=0 fills=0 closed=0 open=2 session=open",
+  "eur_usd": 1.0849517583847046,
   "false_positives": [
     {
       "ticker": "NVDA",

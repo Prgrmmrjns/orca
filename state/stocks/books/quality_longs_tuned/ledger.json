@@ -10,47 +10,9 @@
   "start_date": "2026-11-10",
   "start_capital_eur": 1000.0,
   "eur_usd_start": 1.1168192625045776,
-  "cash_eur": 646.8894933348528,
-  "equity_eur": 1024.39,
+  "cash_eur": 699.4233582380759,
+  "equity_eur": 1018.24,
   "positions": {
-    "ST": {
-      "ticker": "ST",
-      "side": "long",
-      "shares": 1.445104,
-      "entry_usd": 37.75,
-      "entry_eur": 34.601651,
-      "quote_fx": 1.0909883975982666,
-      "entry_notional_eur": 50.0,
-      "entry_cost_eur": 0.25,
-      "entry_cost_pct": 0.005,
-      "size": 0.05,
-      "entry_day": "2026-11-24",
-      "entry_time": "2026-11-24T05:21:09Z",
-      "entry_session": "open",
-      "session": "open",
-      "exit_day": "2026-12-01",
-      "hold_days": 5,
-      "stop_loss": null,
-      "take_profit": null,
-      "trailing_stop": null,
-      "exit_at_close": false,
-      "trail_extreme": 40.68000030517578,
-      "rule_name": "quality_longs",
-      "reason": "[quality_longs_tuned/quality_longs] event=mna surprise=None gap=4.6164 guidance=None headline=Specialised Therapeutics and DKSH Partner to Expand Access to Cancer Medicines i \u2192 long 5d",
-      "confidence": 1.0,
-      "rule_tags": [
-        "quality_longs_tuned",
-        "quality_longs",
-        "bigmove",
-        "mna",
-        "bigmove_unified_v1"
-      ],
-      "decision_id": "quality_longs_tuned-ST-2026-11-24T04:46:38Z-40fdd1",
-      "book_id": "quality_longs_tuned",
-      "mark_usd": 40.400001525878906,
-      "mark_eur": 37.0306,
-      "unrealized_pnl_pct": 7.0199
-    },
     "KITT": {
       "ticker": "KITT",
       "side": "long",
@@ -84,9 +46,9 @@
       ],
       "decision_id": "quality_longs_tuned-KITT-2026-11-24T22:57:03Z-2683fe",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 0.8220000267028809,
-      "mark_eur": 0.7488,
-      "unrealized_pnl_pct": 8.7302
+      "mark_usd": 0.7549999952316284,
+      "mark_eur": 0.6877,
+      "unrealized_pnl_pct": -0.1323
     },
     "CII": {
       "ticker": "CII",
@@ -122,9 +84,9 @@
       ],
       "decision_id": "quality_longs_tuned-CII-2026-11-24T22:57:04Z-516c80",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 23.31999969482422,
-      "mark_eur": 21.2422,
-      "unrealized_pnl_pct": 8.5156
+      "mark_usd": 23.139999389648438,
+      "mark_eur": 21.0782,
+      "unrealized_pnl_pct": 7.678
     },
     "CCG": {
       "ticker": "CCG",
@@ -159,9 +121,9 @@
       ],
       "decision_id": "quality_longs_tuned-CCG-2026-11-26T10:41:39Z-daef13",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 14.760000228881836,
-      "mark_eur": 13.498,
-      "unrealized_pnl_pct": 27.0224
+      "mark_usd": 14.399999618530273,
+      "mark_eur": 13.1688,
+      "unrealized_pnl_pct": 23.9243
     },
     "FFR": {
       "ticker": "FFR",
@@ -196,9 +158,9 @@
       ],
       "decision_id": "quality_longs_tuned-FFR-2026-12-01T03:39:32Z-ffa652",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 0.6000000238418579,
-      "mark_eur": 0.5495,
-      "unrealized_pnl_pct": 7.1429
+      "mark_usd": 0.609749972820282,
+      "mark_eur": 0.5585,
+      "unrealized_pnl_pct": 8.8839
     },
     "FF": {
       "ticker": "FF",
@@ -233,9 +195,9 @@
       ],
       "decision_id": "quality_longs_tuned-FF-2026-12-01T03:39:32Z-46bed7",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 2.700000047683716,
-      "mark_eur": 2.4729,
-      "unrealized_pnl_pct": -5.5944
+      "mark_usd": 2.7200000286102295,
+      "mark_eur": 2.4912,
+      "unrealized_pnl_pct": -4.8951
     },
     "LIND": {
       "ticker": "LIND",
@@ -271,9 +233,9 @@
       ],
       "decision_id": "quality_longs_tuned-LIND-2026-12-01T03:39:32Z-d6da5f",
       "book_id": "quality_longs_tuned",
-      "mark_usd": 40.36000061035156,
-      "mark_eur": 36.9657,
-      "unrealized_pnl_pct": 0.0744
+      "mark_usd": 40.349998474121094,
+      "mark_eur": 36.9566,
+      "unrealized_pnl_pct": 0.0496
     }
   },
   "pending": [
@@ -525,6 +487,38 @@
       "decision_id": "quality_longs_tuned-HSBC-2026-11-20T20:58:12Z-99e85e",
       "book_id": "quality_longs_tuned",
       "closed_at": "2026-11-27T21:51:25Z"
+    },
+    {
+      "ticker": "ST",
+      "side": "long",
+      "entry_day": "2026-11-24",
+      "exit_day": "2026-12-02",
+      "entry_usd": 37.75,
+      "exit_usd": 39.860001,
+      "shares": 1.445104,
+      "hold_days": 5,
+      "exit_reason": "time_exit",
+      "entry_session": "open",
+      "exit_session": "open",
+      "session": "open",
+      "entry_cost_eur": 0.25,
+      "exit_cost_eur": 0.264,
+      "entry_cost_pct": 0.005,
+      "exit_cost_pct": 0.005,
+      "pnl_eur": 2.28,
+      "pnl_pct_net": 4.5894,
+      "reason": "[quality_longs_tuned/quality_longs] event=mna surprise=None gap=4.6164 guidance=None headline=Specialised Therapeutics and DKSH Partner to Expand Access to Cancer Medicines i \u2192 long 5d",
+      "rule_tags": [
+        "quality_longs_tuned",
+        "quality_longs",
+        "bigmove",
+        "mna",
+        "bigmove_unified_v1"
+      ],
+      "rule_name": "quality_longs",
+      "decision_id": "quality_longs_tuned-ST-2026-11-24T04:46:38Z-40fdd1",
+      "book_id": "quality_longs_tuned",
+      "closed_at": "2026-12-02T16:06:26Z"
     }
   ],
   "equity_history": [
@@ -642,10 +636,10 @@
     },
     {
       "day": "2026-12-02",
-      "equity_eur": 1024.39,
-      "spy_eur": 1016.25,
-      "cash_eur": 646.89,
-      "n_open": 7
+      "equity_eur": 1018.24,
+      "spy_eur": 1019.91,
+      "cash_eur": 699.42,
+      "n_open": 6
     }
   ],
   "spy_history": [
@@ -738,6 +732,12 @@
       "spy_eur": 1016.25,
       "spy_usd": 739.05,
       "eur_usd": 1.08829
+    },
+    {
+      "day": "2026-12-02",
+      "spy_eur": 1019.91,
+      "spy_usd": 739.43,
+      "eur_usd": 1.08495
     }
   ],
   "cost_pct": 0.005,
@@ -748,8 +748,8 @@
   "stop_loss": null,
   "prefer_open": true,
   "max_open": 15,
-  "last_run": "2026-12-02T11:40:50Z",
-  "last_reason": "engine[quality_longs_tuned]: auto=0 ingested=0 fills=0 closed=0 open=7 session=pre",
+  "last_run": "2026-12-02T16:08:17Z",
+  "last_reason": "engine[quality_longs_tuned]: auto=0 ingested=0 fills=0 closed=0 open=6 session=open",
   "max_per_ticker": 1,
   "max_gross_exposure_pct": 0.75,
   "allow_shorts": false,
@@ -757,7 +757,7 @@
   "sizing": "fixed",
   "score_ref": 10.0,
   "strategy_config_path": "config/strategies/quality_longs_tuned.yaml",
-  "eur_usd": 1.087074637413025,
+  "eur_usd": 1.0849517583847046,
   "extended_hours_extra_slippage_pct": 0.0,
   "allow_extended_hours": false
 }
