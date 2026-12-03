@@ -1,6 +1,1337 @@
 {
   "items": [
     {
+      "id": "feeaecc9c0a543a5",
+      "source": "wso_nachrichten",
+      "title": "R\u00fccksetzer: C3.ai Registered (A) bricht bei hohem Umsatz um 17,82 % ein",
+      "summary": "C3.ai Registered (A) verliert 17,82 %, nachdem das Minus zwischenzeitlich sogar 19,80 % erreicht hat.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786341-ruecksetzer-c3-ai-registered-a-bricht-hohem-umsatz-17-82",
+      "published_at": "2026-12-03T10:28:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "1da928610f73f824",
+      "source": "wso_nachrichten",
+      "title": "Aktie im Fokus: Softwarewerte unter Druck: Strategy Registered (A) st\u00fcrzt ab",
+      "summary": "Strategy Registered (A) bricht um 13,97 % ein, w\u00e4hrend der Handelsumsatz bereits das 2,2-Fache des gesamten Vortags erreicht.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786335-aktie-fokus-softwarewerte-druck-strategy-registered-a-stuerzt",
+      "published_at": "2026-12-03T10:27:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "49121d33a3959644",
+      "source": "wso_nachrichten",
+      "title": "Homerun schl\u00e4gt den Glas-Zielwert in der Pilotanlage 6-fach",
+      "summary": "Bahias wei\u00dfer Sand trifft auf die italienischen Alpen",
+      "url": "https://www.wallstreet-online.de/nachricht/21786323-homerun-schlaegt-glas-zielwert-pilotanlage-6-fach",
+      "published_at": "2026-12-03T10:24:00Z",
+      "tickers": [
+        "ENI.MI",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "266ed817a1c52652",
+      "source": "wso_nachrichten",
+      "title": "tonies SE: Warrants abgewickelt, Aufnahme in den MSCI Small Cap Index, KAUFEN",
+      "summary": "tonies hat die Abwicklung aller 16,4 Mio. ausstehenden SPAC-Warrants abgeschlossen.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786338-tonies-se-warrants-abgewickelt-aufnahme-msci-small-index-kaufen",
+      "published_at": "2026-12-03T10:24:00Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "9152a2249706c5e8",
+      "source": "wso_nachrichten",
+      "title": "Eurozone: St\u00e4rkster Anstieg der Erzeugerpreise seit Anfang 2023",
+      "summary": "LUXEMBURG (dpa-AFX) - Die Erzeugerpreise in der Eurozone steigen wegen hoher Energiekosten so stark wie seit Anfang 2023 nicht mehr. Die Preise, die Firmen f\u00fcr ihre Waren verlangen, legten im Oktober im Jahresvergleich um 13,1 Prozent zu, wie das Statistikamt Eurostat am Donnerstag in Luxemburg mitteilte. Volkswirte hatten im Schnitt einen Anstieg um 12,6 Prozent erwartet. Seit Juli geht es mit",
+      "url": "https://www.wallstreet-online.de/nachricht/21786329-eurozone-staerkster-anstieg-erzeugerpreise-anfang-2023",
+      "published_at": "2026-12-03T10:21:13Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "46356d81ea913885",
+      "source": "wso_nachrichten",
+      "title": "TAKKT AG: Kurzfristiger Gegenwind, mittelfristige Turnaround-Story intakt; KAUFE",
+      "summary": "TAKKT hat diese Woche auf unserer German Select Conference pr\u00e4sentiert.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786326-takkt-ag-kurzfristiger-gegenwind-mittelfristige-turnaround-story-intakt-kaufe",
+      "published_at": "2026-12-03T10:18:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "a1caa45618522a4f",
+      "source": "wso_nachrichten",
+      "title": "Global Cosmetic Ingredient Suppliers Turn to PCHi 2027 to Start the Year",
+      "summary": "International companies make up one in five of 900+ exhibitors BEIJING, Dec. 3, 2026 /PRNewswire/ -- Ingredient suppliers from 24 countries and regions will open their year at the 2027 edition of Personal Care and Homecare Ingredients (PCHi), the world's largest cosmetic ingredients exhibition. To date, close to 200 international companies have confirmed their participation, including",
+      "url": "https://www.wallstreet-online.de/nachricht/21786314-global-cosmetic-ingredient-suppliers-turn-to-pchi-2027-to-start-the-year",
+      "published_at": "2026-12-03T10:16:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "25546d30193b10c1",
+      "source": "wso_nachrichten",
+      "title": "AKTIE IM FOKUS 2: Mittelfristziele treiben Erholung von Jenoptik weiter an",
+      "summary": "(neu: mehr Details und Hintergrund) FRANKFURT (dpa-AFX) - Die Mittelfristziele von Jenoptik sind bei den Anlegern am Donnerstag gut angekommen. Die Aktien des Technologiekonzerns stiegen am Vormittag um 3,1 Prozent auf 38,28 Euro und geh\u00f6rten damit zu den st\u00e4rksten Titeln im moderat steigenden MDax der mittelgro\u00dfen Unternehmen. Seit Jahresbeginn haben die Papiere ihren Wert schon fast verdoppelt.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786305-aktie-fokus-2-mittelfristziele-treiben-erholung-jenoptik",
+      "published_at": "2026-12-03T10:15:01Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "519ecc9fdf0146b8",
+      "source": "wso_nachrichten",
+      "title": "Kaplan Fox Advises MNTN, Inc. (MNTN) Investors to Act Before the Lead Plaintiff Deadline on January 19, 2027",
+      "summary": "New York, New York--(Newsfile Corp. - December 3, 2026) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against MNTN, Inc.&nbsp;(NYSE: MNTN) (\"MNTN\" or the \"Company\") on behalf of investors that purchased or otherwise acquired MNTN securities between August 5, 2026 and November 4, 2026 (the \"Class Period\"). CLICK HERE TO JOIN THE CASE If you are an investor",
+      "url": "https://www.wallstreet-online.de/nachricht/21786302-kaplan-fox-advises-mntn-inc-mntn-investors-to-act-before-the-lead-plaintiff-deadline-on-january-19-2027",
+      "published_at": "2026-12-03T10:15:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "17770b348d98a4d0",
+      "source": "wso_nachrichten",
+      "title": "Europe's new biosensing alliance: FiberSense and Hello Inside bring 28-day glucose tracking to women in Germany, Austria and Switzerland",
+      "summary": "BASEL, Switzerland and VIENNA, Dec. 3, 2026 /PRNewswire/ -- FiberSense AG and Hello Inside, the Vienna-based women's metabolic health platform, have signed a strategic partnership that pairs FiberSense's new biosensing technology with Hello Inside's award-winning app. From spring 2027, Hello Inside will offer its users in Germany, Austria and Switzerland access",
+      "url": "https://www.wallstreet-online.de/nachricht/21786311-europe-s-new-biosensing-alliance-fibersense-and-hello-inside-bring-28-day-glucose-tracking-to-women-germany-austria-and-switzerland",
+      "published_at": "2026-12-03T10:15:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "mna_deal",
+      "direction": "bullish",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "mna",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "47b157853aa15a2a",
+      "source": "wso_nachrichten",
+      "title": "Amundi Physical Metals plc: UK Final Terms",
+      "summary": "Amundi Physical Metals plc (GLDA) Amundi Physical Metals plc: UK Final Terms 03-Dec-2026 / 11:10 CET/CEST FINAL TERMS Final Terms dated 02 December 2026 AMUNDI PHYSICAL METALS PLC ETC Securities of Amundi Physical",
+      "url": "https://www.wallstreet-online.de/nachricht/21786296-amundi-physical-metals-plc-uk-final-terms",
+      "published_at": "2026-12-03T10:10:03Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "9b9fb171413197c4",
+      "source": "wso_nachrichten",
+      "title": "Weniger als 20 Au\u00dfenminister beim OSZE-Treffen in Lugano",
+      "summary": "LUGANO (dpa-AFX) - Beim Ministertreffen der Organisation f\u00fcr Sicherheit und Zusammenarbeit in Europa (OSZE) hat der Schweizer Au\u00dfenminister Ignazio Cassis Misserfolg bei den Friedensbem\u00fchungen f\u00fcr die Ukraine einger\u00e4umt. Zum Auftakt des Treffens mit Bundesau\u00dfenminister Johann Wadephul (CDU) und Vertretern der anderen 53 Mitgliedsl\u00e4nder sagte Cassis in Lugano im Kanton Tessin: \"Wir m\u00fcssen",
+      "url": "https://www.wallstreet-online.de/nachricht/21786278-20-aussenminister-osze-treffen-lugano",
+      "published_at": "2026-12-03T10:09:08Z",
+      "tickers": [
+        "INGA.AS",
+        "ENI.MI",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "57efcea4a897d728",
+      "source": "wso_nachrichten",
+      "title": "ZINZINO AB (PUBL.): PRELIMINARY SALES REPORT NOVEMBER 2026",
+      "summary": "Zinzino group revenue increased with a total of 12%, compared with the previous year. GOTHENBURG, Sweden, Dec. 3, 2026 /PRNewswire/ -- The revenue in November for&nbsp;Zinzino's sales markets increased by 12% and amounted to SEK 418.7 (374.6) million. Faun Pharma's external sales increased by 32% and amounted to SEK 5.8 (4.4) million. Overall, the Group increased revenues by 12% to SEK",
+      "url": "https://www.wallstreet-online.de/nachricht/21786284-zinzino-publ-preliminary-sales-report-november-2026",
+      "published_at": "2026-12-03T10:08:00Z",
+      "tickers": [
+        "TTE.PA"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "f846c5358db1b10c",
+      "source": "wso_nachrichten",
+      "title": "ROUNDUP: Salesforce will Wachstum hoch halten - Ausblick entt\u00e4uscht aber",
+      "summary": "SAN FRANCISCO (dpa-AFX) - Der US-Softwareanbieter Salesforce will auch im Schlussquartal seines Gesch\u00e4ftsjahres kr\u00e4ftig wachsen. Allerdings blieb die Prognose eines Umsatzwachstums von 8 bis 10 Prozent auf 12,14 bis 12,29 Milliarden US-Dollar (bis zu gut 11,3 Mrd Euro) hinter der mittleren Erwartung von Analysten zur\u00fcck. F\u00fcr das Gesamtjahr stellt der SAP-Rivale damit nun Ums\u00e4tze von 46,25",
+      "url": "https://www.wallstreet-online.de/nachricht/21786275-roundup-salesforce-wachstum-halten-ausblick-enttaeuscht",
+      "published_at": "2026-12-03T10:07:22Z",
+      "tickers": [
+        "SAP.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "945b2ba82a8245dd",
+      "source": "wso_nachrichten",
+      "title": "Amundi Physical Metals plc: Final Terms",
+      "summary": "Amundi Physical Metals plc (GLDA) Amundi Physical Metals plc: Final Terms 03-Dec-2026 / 11:06 CET/CEST FINAL TERMS Final Terms dated 02 December 2026 AMUNDI PHYSICAL METALS PLC ETC Securities of Amundi Physical Gold",
+      "url": "https://www.wallstreet-online.de/nachricht/21786290-amundi-physical-metals-plc-final-terms",
+      "published_at": "2026-12-03T10:06:13Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "875425f6ec12d126",
+      "source": "wso_nachrichten",
+      "title": "Deutsche Bank: DAX-Verlierer trotz positivem JPMorgan-Signal",
+      "summary": "Deutsche Bank z\u00e4hlt heute zu den gr\u00f6\u00dften DAX-Verlierern. Was der Kursrutsch bedeutet und wie Anleger JPMorgans positives Signal jetzt sachlich einordnen k\u00f6nnen.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786266-deutsche-bank-dax-verlierer-trotz-positivem-jpmorgan-signal",
+      "published_at": "2026-12-03T10:05:56Z",
+      "tickers": [
+        "DBK.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "90c472515bb0f478",
+      "source": "wso_nachrichten",
+      "title": "PNE z\u00e4hlt zu den SDAX-Verlierern: Was Anleger jetzt pr\u00fcfen",
+      "summary": "Die PNE-Aktie z\u00e4hlt zu den gr\u00f6\u00dften SDAX-Verlierern \u2013 trotz neuer Windpark-Genehmigungen. Was Anleger zum Kursrutsch und zur \u00dcbernahmefantasie wissen sollten.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786263-pne-zaehlt-sdax-verlierern-anleger-pruefen",
+      "published_at": "2026-12-03T10:05:56Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "ba40bef878b42c8f",
+      "source": "wso_nachrichten",
+      "title": "Secunet st\u00fcrmt im SDAX nach vorn: Was tr\u00e4gt den Ausbruch?",
+      "summary": "Secunet z\u00e4hlt zu den SDAX-Gewinnern: KI-Sicherheitsbedarf und Kaufratings geben R\u00fcckenwind. Das sollten Anleger zu Chancen und Risiken der Aktie jetzt wissen.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786260-secunet-stuermt-sdax-vorn-ausbruch",
+      "published_at": "2026-12-03T10:05:56Z",
+      "tickers": [
+        "INGA.AS",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "f891fb8c2ef659a5",
+      "source": "wso_nachrichten",
+      "title": "OHB steigt trotz Short-Attacke: Was jetzt dahintersteckt",
+      "summary": "OHB z\u00e4hlt heute zu den st\u00e4rksten SDAX-Werten. Was Berenbergs Kaufempfehlung und die Shortseller-Attacke f\u00fcr Anleger bedeuten: Chancen und Risiken im \u00dcberblick.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786257-ohb-trotz-short-attacke-dahintersteckt",
+      "published_at": "2026-12-03T10:05:56Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "8f019613f5250dac",
+      "source": "wso_nachrichten",
+      "title": "Daimler Truck zieht an: Was jetzt f\u00fcr den Rekord z\u00e4hlt",
+      "summary": "Daimler Truck z\u00e4hlt zu den gr\u00f6\u00dften Dax-Gewinnern. Was die Studie und die Nachfrage aus Nordamerika f\u00fcr Anleger bedeuten und wie nah das Rekordhoch jetzt ist.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786254-daimler-truck-an-rekord-zaehlt",
+      "published_at": "2026-12-03T10:05:56Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "08362945a9319995",
+      "source": "wso_nachrichten",
+      "title": "IONOS nach Cyberangriff: Was Anleger jetzt pr\u00fcfen sollten",
+      "summary": "IONOS best\u00e4tigt einen Cyberangriff auf die Public Cloud. Die Aktie z\u00e4hlt zu den MDAX-Tagesverlierern. Was Anleger zu Ausf\u00e4llen und Kursrisiken wissen sollten.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786251-ionos-cyberangriff-anleger-pruefen",
+      "published_at": "2026-12-03T10:05:56Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "f1358ef545634704",
+      "source": "wso_nachrichten",
+      "title": "Kaplan Fox Advises Fervo Energy Company (FRVO) Investors to Act Before the Lead Plaintiff Deadline on January 19, 2027",
+      "summary": "New York, New York--(Newsfile Corp. - December 3, 2026) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Fervo Energy Company (\"Fervo\" or the \"Company\") (NASDAQ: FRVO) on behalf of investors that purchased or otherwise acquired Fervo Class A common stock pursuant and/or traceable to the registration statement and prospectus (collectively, the \"Registration",
+      "url": "https://www.wallstreet-online.de/nachricht/21786248-kaplan-fox-advises-fervo-energy-company-frvo-investors-to-act-before-the-lead-plaintiff-deadline-on-january-19-2027",
+      "published_at": "2026-12-03T10:05:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "shareholder_alert",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "1d367f602a76d5c3",
+      "source": "wso_nachrichten",
+      "title": "Snowflake beschleunigt Wachstum und hebt Jahresprognose an",
+      "summary": "Werbung Der Produktumsatz steigt im dritten Gesch\u00e4ftsquartal um rund 45 Prozent. Trotz des Wachstums bleibt das operative Ergebnis nach US-Rechnungslegung negativ. Snowflake hat am 2. Dezember seine Ergebnisse f\u00fcr das dritte Quartal des Gesch\u00e4ftsjahres 2027 ver\u00f6ffentlicht, das am 31. Oktober 2026 endete. Der Gesamtumsatz stieg gegen\u00fcber",
+      "url": "https://www.wallstreet-online.de/nachricht/21786245-snowflake-beschleunigt-wachstum-hebt-jahresprognose",
+      "published_at": "2026-12-03T10:04:01Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "117a924757827580",
+      "source": "wso_nachrichten",
+      "title": "Snowflake mit starken Zahlen: Aktie hebt ab \u2013 das sind die n\u00e4chsten Kursziele",
+      "summary": "Snowflake legt b\u00e4renstarke Q3-Daten vor Snowflake ver\u00f6ffentlichte gestern nach US-Handelsschluss die Zahlen f\u00fcr das 3. Quartal (gleichbedeutend mit 3-Monats-Zeitraum zum 31. Oktober 2026) des Fiskaljahres 2027. Der Gesamtumsatz wurde in H\u00f6he von 1,735 Mrd. US-Dollar ver\u00f6ffentlicht, nach 1,212 Mrd. US-Dollar im entsprechenden Vorjahreszeitraum. Die Jetzt den vollst\u00e4ndigen Artikel lesen",
+      "url": "https://www.wallstreet-online.de/nachricht/21786317-snowflake-starken-zahlen-aktie-hebt-naechsten-kursziele",
+      "published_at": "2026-12-03T10:02:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "83e07fef4d88a2ae",
+      "source": "wso_nachrichten",
+      "title": "Amundi Physical Metals plc: UK Final Terms",
+      "summary": "Amundi Physical Metals plc (GLDA) Amundi Physical Metals plc: UK Final Terms 03-Dec-2026 / 11:00 CET/CEST FINAL TERMS Final Terms dated 01 December 2026 AMUNDI PHYSICAL METALS PLC ETC Securities of Amundi Physical",
+      "url": "https://www.wallstreet-online.de/nachricht/21786239-amundi-physical-metals-plc-uk-final-terms",
+      "published_at": "2026-12-03T10:00:43Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "0f82d4b032a9bb9e",
+      "source": "wso_nachrichten",
+      "title": "\u201eUnternehmen brauchen den Kapitalmarkt\u201c \u2013 Im Gespr\u00e4ch mit Kai Jordan, mwb fairtrade Wertpapierhandelsbank AG",
+      "summary": "Neue Gesch\u00e4ftsbereiche & KI Die mwb fairtrade Wertpapierhandelsbank AG richtet ihr Gesch\u00e4ft neu aus, investiert in zus\u00e4tzliche Gesch\u00e4ftsfelder und baut ihre technologischen Kompetenzen aus. Im Interview spricht mwb-Vorstand Kai Jordan \u00fcber die Wachstumsperspektiven der Bank, den Aufbau von mwb analytics und die Rolle von KI im Wertpapierhandel und Research. Zudem ordnet er die Entwicklung",
+      "url": "https://www.wallstreet-online.de/nachricht/21786209-unternehmen-kapitalmarkt-gespraech-kai-jordan-mwb-fairtrade-wertpapierhandelsbank-ag",
+      "published_at": "2026-12-03T10:00:36Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "a5f3a9431d6876b6",
+      "source": "wso_nachrichten",
+      "title": "Lanxess: Aktie meldet sich zur\u00fcck \u2013 Beginnt jetzt die Bodenbildung?",
+      "summary": "Fr\u00fchere Wertentwicklungen, Prognosen und Simulationen sind kein Indikator f\u00fcr die k\u00fcnftige Wertentwicklung. Die Lanxess-Aktie (WKN: 547040) hatte im Jahr 2018 bei 74,78 EUR ein Allzeithoch markiert und bewegt sich hiervon ausgehend in einem intakten prim\u00e4ren Abw\u00e4rtstrend. Im M\u00e4rz dieses Jahres erreichte sie mit dem Dekadentief bei 11,03 EUR den oberen Bereich der Zone bei 10,28-11,30 EUR,",
+      "url": "https://sg-zerti.de/t.php?id=275008&portal=wallstreet-online&target=https%3A%2F%2Fwww.ideas-daily.de%2F2026%2Fdezember%2Fkw-49%2F3-dezember%2Fmarktidee%2F%3Futm_source%3Dwallstreet-online%26utm_medium%3Dnews%26utm_campaign%3Dideas-daily%26utm_content%3Dmarktidee%26utm_term%3D20261203&sig=87ffcdfabb7407581cea7df8ece9b5430dda9fea7885da7af9e60785a3d8d097",
+      "published_at": "2026-12-03T10:00:09Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "98d2d6da946723a9",
+      "source": "wso_nachrichten",
+      "title": "Verantwortung \u2013 Der Wandel geht weiter \u2013 trotz fehlender Abschlusserkl\u00e4rung",
+      "summary": "Zwar endete die COP31-Konferenz ohne Abschlusserkl\u00e4rung, aber immer mehr L\u00e4nder konkretisieren ihre Klima- und Elektrifizierungsziele. Selbst die USA waren wieder am Tisch.",
+      "url": "https://app.newstool.de/t/3JNTzNbRSEwzof3PKUzkMo/?as=FSZS9E3ZfBJ4PneG7cEGU5",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "2cc976c0d1dd4b0d",
+      "source": "wso_nachrichten",
+      "title": "Aktie im Check: Nach positivem Monat: Ist Deutsche Telekom im Dezember 2026 interessant?",
+      "summary": "Deutsche Telekom zeigte St\u00e4rke in einem ansonsten gemischten Marktumfeld. Im Dezember k\u00f6nnte sich das Bild weiter sch\u00e4rfen.",
+      "url": "https://www.wallstreet-online.de/nachricht/21784394-aktie-check-positivem-monat-deutsche-telekom-dezember-2026-interessant",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [
+        "DTE.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "a65cabc3afc53078",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: K+S Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur K+S Aktie im \u00dcberblick. 5 Analysten empfehlen die K+S Aktie zu verkaufen. 3 Analysten empfehlen die K+S Aktie zu kaufen. 1 Analyst empfiehlt die K+S Aktie zu halten. Die Mehrheit der Analysten stuft die K+S Aktie mit verkaufen ein. Das durchschnittliche Kursziel der K+S Aktie betr\u00e4gt 10,50\u20ac. Die K+S Aktie hat somit ein Abw\u00e4rtspotential von -15,05 %.",
+      "url": "https://www.wallstreet-online.de/nachricht/21784046-aktie-kaufen-verkaufen-k-s-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "8f49076fd221ccc3",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: Swiss Re Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur Swiss Re Aktie im \u00dcberblick. 10 Analysten empfehlen die Swiss Re Aktie zu verkaufen. 1 Analyst empfiehlt die Swiss Re Aktie zu halten. Die Mehrheit der Analysten stuft die Swiss Re Aktie mit verkaufen ein. Das durchschnittliche Kursziel der Swiss Re Aktie betr\u00e4gt 132,96\u20ac. Die Swiss Re Aktie hat somit ein Abw\u00e4rtspotential von -21,33 %. Analysten und Kursziele",
+      "url": "https://www.wallstreet-online.de/nachricht/21784043-aktie-kaufen-verkaufen-swiss-re-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [
+        "SREN.SW"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:26:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "143ca56351d22e31",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: Rolls-Royce Holdings Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur Rolls-Royce Holdings Aktie im \u00dcberblick. 6 Analysten empfehlen die Rolls-Royce Holdings Aktie zu kaufen. Die Mehrheit der Analysten stuft die Rolls-Royce Holdings Aktie mit kaufen ein. Das durchschnittliche Kursziel der Rolls-Royce Holdings Aktie betr\u00e4gt 292,77\u20ac. Die Rolls-Royce Holdings Aktie hat somit ein Aufw\u00e4rtspotential von +1.666,89 %. Analysten",
+      "url": "https://www.wallstreet-online.de/nachricht/21784040-aktie-kaufen-verkaufen-rolls-royce-holdings-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [
+        "RR.L",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:26:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "83c720a1b0cfdfe9",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: Formycon Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur Formycon Aktie im \u00dcberblick. 5 Analysten empfehlen die Formycon Aktie zu kaufen. Die Mehrheit der Analysten stuft die Formycon Aktie mit kaufen ein. Das durchschnittliche Kursziel der Formycon Aktie betr\u00e4gt 51,00\u20ac. Die Formycon Aktie hat somit ein Aufw\u00e4rtspotential von +197,55 %. Analysten und Kursziele f\u00fcr die Formycon Aktie",
+      "url": "https://www.wallstreet-online.de/nachricht/21784037-aktie-kaufen-verkaufen-formycon-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:26:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "dd903f867540f7e5",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: International Consolidated Airlines Group Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur International Consolidated Airlines Group Aktie im \u00dcberblick. 12 Analysten empfehlen die International Consolidated Airlines Group Aktie zu kaufen. Die Mehrheit der Analysten stuft die International Consolidated Airlines Group Aktie mit kaufen ein. Das durchschnittliche Kursziel der International Consolidated Airlines Group Aktie betr\u00e4gt 6,21\u20ac. Die International",
+      "url": "https://www.wallstreet-online.de/nachricht/21784034-aktie-kaufen-verkaufen-international-consolidated-airlines-group-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:23:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "ac1d6844207f71d2",
+      "source": "wso_nachrichten",
+      "title": "Aktie kaufen oder verkaufen: adidas Aktie kaufen oder verkaufen: Analystenbewertungen im November `26",
+      "summary": "Aktuelle Analystenmeinungen zur adidas Aktie im \u00dcberblick. 4 Analysten empfehlen die adidas Aktie zu halten. 4 Analysten empfehlen die adidas Aktie zu kaufen. 3 Analysten empfehlen die adidas Aktie zu verkaufen. Das durchschnittliche Kursziel der adidas Aktie betr\u00e4gt 195,45\u20ac. Die adidas Aktie hat somit ein Aufw\u00e4rtspotential von +14,00 %. Analysten und Kursziele f\u00fcr die adidas Aktie",
+      "url": "https://www.wallstreet-online.de/nachricht/21784031-aktie-kaufen-verkaufen-adidas-aktie-kaufen-verkaufen-analystenbewertungen-november-26",
+      "published_at": "2026-12-03T10:00:00Z",
+      "tickers": [
+        "ADS.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:23:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "2a356b6f6932ef88",
+      "source": "wso_nachrichten",
+      "title": "Bulgarien: Tausende Menschen frieren wegen Heizungsausf\u00e4llen",
+      "summary": "SOFIA (dpa-AFX) - In Bulgariens Hauptstadt Sofia frieren Tausende Menschen, weil der dortige Fernw\u00e4rmelieferant seine technischen M\u00e4ngel nicht rechtzeitig vor der Heizperiode behoben hat. In diesem Zusammenhang ermittelt nun auch die Staatsanwaltschaft. Studentinnen und Studenten haben zu einer Protestdemonstration gegen diese Zust\u00e4nde aufgerufen, zumal f\u00fcr mehr als 7.000 von ihnen in ihren",
+      "url": "https://www.wallstreet-online.de/nachricht/21786200-bulgarien-tausende-menschen-frieren-heizungsausfaellen",
+      "published_at": "2026-12-03T09:59:34Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:23:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "caa1a80ae996eb94",
+      "source": "wso_nachrichten",
+      "title": "Nach starkem Kursanstieg: Gelingt der Evotec-Aktie jetzt endlich die Trendwende?",
+      "summary": "Doppelboden bei 2,42 Euro, Sprung \u00fcber die 50-Tage-Linie und bullishe Divergenzen sprechen f\u00fcr eine Gegenbewegung \u2013 doch die schwache Gesch\u00e4ftsentwicklung bleibt der Klotz am Bein.",
+      "url": "https://www.wallstreet-online.de/nachricht/21784802-starkem-kursanstieg-gelingt-evotec-aktie-endlich-trendwende",
+      "published_at": "2026-12-03T09:59:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:20:38Z",
+      "region": "EU"
+    },
+    {
+      "id": "326f8717de9cad9a",
+      "source": "wso_nachrichten",
+      "title": "Oxford Instruments Plc - Transaction in Own Shares",
+      "summary": "3 December 2026 Oxford Instruments plc &nbsp; (\"Oxford Instruments\" or the \"Company\") &nbsp; Transaction in Own Shares &nbsp; Oxford Instruments announces that, in accordance with the terms of its share buyback programme announced on 2 March 2026 (the \"Share Buyback Programme\"), the",
+      "url": "https://www.wallstreet-online.de/nachricht/21786281-oxford-instruments-plc-transaction-own-shares",
+      "published_at": "2026-12-03T09:59:00Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:20:38Z",
+      "region": "EU"
+    },
+    {
+      "id": "a8e5c142c9ef3307",
+      "source": "wso_nachrichten",
+      "title": "Gro\u00dfbritannien: Dienstleistungsstimmung verbessert sich \u00fcberraschend",
+      "summary": "LONDON (dpa-AFX) - Die Stimmung der Dienstleister in Gro\u00dfbritannien hat sich im November unerwartet verbessert. Der entsprechende Einkaufsmanagerindex (PMI) von S&amp;P Global stieg im Vergleich zum Vormonat um 0,5 Punkte auf 53,3 Punkte, wie S&amp;P am Donnerstag in London nach einer zweiten Sch\u00e4tzung mitteilte. Dies ist der h\u00f6chste Wert seit Februar. Der Indikator hat sich damit weiter von der Expansionsschwelle",
+      "url": "https://www.wallstreet-online.de/nachricht/21786197-grossbritannien-dienstleistungsstimmung-verbessert-ueberraschend",
+      "published_at": "2026-12-03T09:55:43Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:20:38Z",
+      "region": "EU"
+    },
+    {
+      "id": "b459a4f8be796431",
+      "source": "wso_nachrichten",
+      "title": "Emyria wird zu Empax Group: Compass Pathways sorgt f\u00fcr zus\u00e4tzlichen Wachstumsschub",
+      "summary": "Die australische Emyria Limited (ASX: EMD) stellt ihre Unternehmensidentit\u00e4t neu auf und kann gleichzeitig einen wichtigen kommerziellen Erfolg vermelden. Nach Zustimmung der Aktion\u00e4re auf der Hauptversammlung am 12. November 2026 wird das Unternehmen k\u00fcnftig unter dem Namen Empax Group Limited firmieren. Parallel dazu hat sich mit Compass Pathways (NASDAQ: CMPS) ein international t\u00e4tiger Entwickler",
+      "url": "https://www.wallstreet-online.de/nachricht/21786194-emyria-empax-group-compass-pathways-sorgt-zusaetzlichen-wachstumsschub",
+      "published_at": "2026-12-03T09:55:17Z",
+      "tickers": [
+        "CPG.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:20:38Z",
+      "region": "EU"
+    },
+    {
+      "id": "28147ebe713b7e10",
+      "source": "wso_nachrichten",
+      "title": "AKTIE IM FOKUS: Secunet kr\u00e4ftig erholt - Hoher Sicherheitsbedarf wegen KI",
+      "summary": "FRANKFURT (dpa-AFX) - Die Aktien von Secunet haben am Donnerstag ihre j\u00fcngste Stabilisierung schwungvoll ausgebaut. Die Papiere des Spezialisten f\u00fcr Cybersecurity zogen um gut 9 Prozent an und liefen damit in die Kursl\u00fccke, die im Balkenchart im November durch den Kurseinbruch nach dem Quartalsbericht aufgerissen worden war. Vor der Zahlenver\u00f6ffentlichung hatten sie noch mehr als 233 Euro gekostet,",
+      "url": "https://www.wallstreet-online.de/nachricht/21786173-aktie-fokus-secunet-kraeftig-erholt-hoher-sicherheitsbedarf-ki",
+      "published_at": "2026-12-03T09:54:12Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:14:43Z",
+      "region": "EU"
+    },
+    {
+      "id": "953e5e0aadb5c49d",
+      "source": "wso_nachrichten",
+      "title": "Norges Bank - Form 8.3 -\u00a0RHI Magnesita N.V.",
+      "summary": "FORM 8.3 PUBLIC OPENING POSITION DISCLOSURE/DEALING DISCLOSURE BY A PERSON WITH INTERESTS IN RELEVANT SECURITIES REPRESENTING 1% OR MORE Rule 8.3 of the Takeover Code (the \u201cCode\u201d) 1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; KEY INFORMATION (a) Full name of discloser:",
+      "url": "https://www.wallstreet-online.de/nachricht/21786287-norges-bank-form-8-3-rhi-magnesita-n-v",
+      "published_at": "2026-12-03T09:54:00Z",
+      "tickers": [
+        "INGA.AS",
+        "ENI.MI"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "mna",
+      "direction": "bullish",
+      "news_side": "long",
+      "actionable": true,
+      "eu_category": "mna",
+      "scanned_at": "2026-12-03T10:14:43Z",
+      "region": "EU"
+    },
+    {
+      "id": "dd7560d4bb4ba6ec",
+      "source": "wso_nachrichten",
+      "title": "Amundi Physical Metals plc: Final Terms",
+      "summary": "Amundi Physical Metals plc (GLDA) Amundi Physical Metals plc: Final Terms 03-Dec-2026 / 10:53 CET/CEST FINAL TERMS Final Terms dated 01 December 2026 AMUNDI PHYSICAL METALS PLC ETC Securities of Amundi Physical Gold",
+      "url": "https://www.wallstreet-online.de/nachricht/21786203-amundi-physical-metals-plc-final-terms",
+      "published_at": "2026-12-03T09:53:33Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:08:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "a8ef37cd7191f617",
+      "source": "wso_nachrichten",
+      "title": "EQS-PVR: Brenntag SE: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+      "summary": "EQS Stimmrechtsmitteilung: Brenntag SE Brenntag SE: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung 03.12.2026 / 10:53 CET/CEST Ver\u00f6ffentlichung einer Stimmrechtsmitteilung \u00fcbermittelt durch EQS News - ein Service der EQS Group. F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786179-eqs-pvr-brenntag-se-veroeffentlichung-gemaess-40-abs-1-wphg-ziel-europaweiten-verbreitung",
+      "published_at": "2026-12-03T09:53:21Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:08:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "afdaaea8bba23cef",
+      "source": "wso_nachrichten",
+      "title": "EQS-PVR: Brenntag SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "summary": "EQS Voting Rights Announcement: Brenntag SE Brenntag SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution 03.12.2026 / 10:53 CET/CEST Dissemination of a Voting Rights Announcement transmitted by EQS News - a service of EQS Group. The issuer is solely responsible",
+      "url": "https://www.wallstreet-online.de/nachricht/21786176-eqs-pvr-brenntag-se-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution",
+      "published_at": "2026-12-03T09:53:21Z",
+      "tickers": [
+        "INGA.AS",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:08:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "3c24f617496350d9",
+      "source": "wso_nachrichten",
+      "title": "Volks- und Raiffeisenbanken erwarten 2027 h\u00f6here Inflation in Deutschland",
+      "summary": "Zum Jahreswechsel erh\u00f6hen dem BVR zufolge der Wegfall des staatlichen Tankrabatts und ein h\u00f6herer Mindestlohn die Inflation. Weiterlesen auf: finanzbusiness.de",
+      "url": "https://www.wallstreet-online.de/nachricht/21786242-volks-raiffeisenbanken-erwarten-2027-hoehere-inflation-deutschland",
+      "published_at": "2026-12-03T09:53:00Z",
+      "tickers": [
+        "BATS.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:08:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "3cbbf6f55f16eeaa",
+      "source": "wso_nachrichten",
+      "title": "EQS-PVR: Enapter AG: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
+      "summary": "EQS Stimmrechtsmitteilung: Enapter AG Enapter AG: Ver\u00f6ffentlichung gem\u00e4\u00df \u00a7 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung 03.12.2026 / 10:52 CET/CEST Ver\u00f6ffentlichung einer Stimmrechtsmitteilung \u00fcbermittelt durch EQS News - ein Service der EQS Group. F\u00fcr den Inhalt der Mitteilung ist der Emittent / Herausgeber verantwortlich.",
+      "url": "https://www.wallstreet-online.de/nachricht/21786182-eqs-pvr-enapter-ag-veroeffentlichung-gemaess-40-abs-1-wphg-ziel-europaweiten-verbreitung",
+      "published_at": "2026-12-03T09:52:41Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:08:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "9408407b82dbb084",
+      "source": "wso_nachrichten",
+      "title": "Daldrup und S\u00f6hne: Mit voller Auslastung in das neue Jahr",
+      "summary": "Im November hat Daldrup & S\u00f6hne einen wichtigen Meilenstein verzeichnet: Den Bohrstart bei dem Gro\u00dfprojekt in Pullach, das mehrere Bohrungen zur Erschlie\u00dfung der Erdw\u00e4rme f\u00fcr die W\u00e4rmeversorgung umfasst. Das Auftragsvolumen hatte das Unternehmen im Juli 2025 in der Pressemeldung zu der erfolgreichen Akquise auf einen hohen zweistelligen Millionenbetrag beziffert und die Projektdauer auf zweieinhalb",
+      "url": "https://www.wallstreet-online.de/nachricht/21786191-daldrup-soehne-voller-auslastung-jahr",
+      "published_at": "2026-12-03T09:50:35Z",
+      "tickers": [
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:08:35Z",
+      "region": "EU"
+    },
+    {
+      "id": "7258e08b16a9de2d",
+      "source": "eqs_google",
+      "title": "VANEA AG und die Deutsche Telekom AG schlie\u00dfen Rahmenvertrag \u00fcber KI-basierte Drohnenabwehr-L\u00f6sungen | Ad-hoc - EQS News",
+      "summary": "VANEA AG und die Deutsche Telekom AG schlie\u00dfen Rahmenvertrag \u00fcber KI-basierte Drohnenabwehr-L\u00f6sungen | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQUkR6YUxMaWFyMHJBc0dKNDhyak9KYjBPZ2VZNDVEYVZ1V05YWGMzZngwRG9IdEdLZmdOM0xrXzVPaHNmNWZjN1d0TlRYWW5DY0NNMFNTVjFaVFZqeVppVlZPbHJaTVMyTlFpdzBPdXZyZ09HTlVDWlVsRVNtTlJ6TzNGRGw1NkNrWmxVM2Q4Y2RLcnhNcmI0SVZkM2t4LWZKcmU2bkRQQ3ZicVJaSi10NEEtekJUWVQxTHZ1YndwYlZ2NGZIMUFmcjV2VGhuZW8wb2k4WFZ6UGxxTkctTkRvRi1hVXN2RjNOSE01enFUYmM5TXJ1Uk9KSk5XYkJ1SHNRalJmZ0FyXzRUWmtYVGp2d0JkMkdpRmdDSWF6dkZxYkRvdlhNdFZ3RG1VUl9VRE5hWmx1UEQwNA?oc=5",
+      "published_at": "2026-12-03T09:30:00Z",
+      "tickers": [
+        "DTE.DE",
+        "SSE.L"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "contract",
+      "direction": "bullish",
+      "news_side": "long",
+      "actionable": true,
+      "eu_category": "contract",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "50abe3b78aeaa950",
+      "source": "yahoo_eu",
+      "title": "Ich war Auto-Manager in China \u2013 \nwas ich dort sah, beeindruckte und schockierte mich zugleich",
+      "summary": "Chinesische Premiumautos greifen die letzte margenstarke Dom\u00e4ne deutscher Hersteller an. Ex-VW-Manager Jochen Sengpiehl erkl\u00e4rt, was das f\u00fcr den deutschen Markt bedeutet.",
+      "url": "https://www.businessinsider.de/wirtschaft/ich-war-auto-manager-in-china-was-ich-sah-beeindruckte-und-schockierte-mich/qfxvd4l/?.tsrc=rss",
+      "published_at": "2026-12-03T09:29:25Z",
+      "tickers": [
+        "VOW3.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "8804bd1bef6608ad",
+      "source": "eqs_google",
+      "title": "Lenzing Aktie Prognose: Aufsichtsrats-Umfeld kauft am Mehrjahrestief nach - Startsignal f\u00fcr die Wende? - AktienCheck.de",
+      "summary": "Lenzing Aktie Prognose: Aufsichtsrats-Umfeld kauft am Mehrjahrestief nach - Startsignal f\u00fcr die Wende? &nbsp;&nbsp; AktienCheck.de",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYXZXNl9IZmVPbFREbHhLUWZUX1d6Q1RTQmRJcmliSFFGNVBQWXU5WkVnN1Fqd3pQNFl1YVZzRDRuS3VQMWQwLU92OUxZX19mTFpEaWhfNHVKUHIxM0NXc0hYMVlicG8zeV83VE9rVzV4ckJzaGVJaDJGSHZHcTVsT0dfcDh1M2VCclMyc05nT0xLNC12VU44X0FXcTFld2QwVVlfd2h3?oc=5",
+      "published_at": "2026-12-03T08:44:40Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "7aadb220d477b887",
+      "source": "eqs_google",
+      "title": "Cantourage Group SE: Cantourage Group SE passt Prognose 2026 an: Konzernumsatz von EUR 77 Mio. bis EUR 81 Mio. und bereinigtes EBITDA von EUR 7 Mio. bis EUR 8,5 Mio. erwartet | Ad-hoc - EQS News",
+      "summary": "Cantourage Group SE: Cantourage Group SE passt Prognose 2026 an: Konzernumsatz von EUR 77 Mio. bis EUR 81 Mio. und bereinigtes EBITDA von EUR 7 Mio. bis EUR 8,5 Mio. erwartet | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQVnhWd1lxdGxyWTNHQ0JpMnZ3eFJPZ0RMZ2lQM3cxOEd5aU0ydHVtVDNjWFFKYS12RXVWWG92M29oTXJ1WEFuTVBNMWp3QVN3ZzZQTzRQZUpkMnd4V2tPcjJlOFdEMHlDT0lRZEtWV0F5UEhraHZmcGxKTW5iOHkwVWtKWnhnTHU2Mm8ybTRXbEpPekR6ajMtWDNPN01GMVR5d29PVkFVNXBCMHlrYWQtdTB4b3Z4NTZ1T3IxamYwdjA2WnlMSHAtYWFmQ2p4dG5fQlJaTFpOQ2dFYjRRcnZKeDFPUTBJTlN0QnpjbWtqM0E1MEVKbHNDMzkzLXRaYWJpSHlReGgwblJuaUVSN1JBTXdaLWlBR0w5ZktlVzlwbWdrd2pIQkxfVk4tcU5mT2VqVGF6WTZlbEE4R2tRR05zeEF3M2RyMjdidVdfbDRQNE5xaXNWVGxqZkE4ODVjbV9EcFFNVTZEWm5XdVB4MF8wQXVPeXh6ek1mZEszbExuTVFwNDVISVBtUGF1bVZRZw?oc=5",
+      "published_at": "2026-12-03T08:42:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "55382b77a5d1f6f4",
+      "source": "eqs_google",
+      "title": "AstraZeneca-Aktie: J.P. Morgan hebt Kursziel auf 17.000 Pence - AD HOC NEWS",
+      "summary": "AstraZeneca-Aktie: J.P. Morgan hebt Kursziel auf 17.000 Pence &nbsp;&nbsp; AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlg2VjlvNV8yU0ZLM0Z5Y1lpc0M4RmNab1hoTTlSM2x6dExfT1VNd2RQZnF0RF9KUzJ0dHp0VTB3bzQ5S3E0SUFsdHltVE9penFHakdUWDVGUXJ6Z0xEVGUwODZ5TWphbjdxcmlSYlRMTTFFS3F4VElyOTM2VlpFWmo2M0V3UnduMWFQU1dyRGVMeHFiWHdjZDl3Y0c1M2VrMUFXU21hSGtIaEpyM2xsYjJxVlU5V05LRnktX3V1Zw?oc=5",
+      "published_at": "2026-12-03T08:25:02Z",
+      "tickers": [
+        "AZN.L"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:26:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "0fab402b9c719890",
+      "source": "yahoo_eu",
+      "title": "UBS in Bedr\u00e4ngnis: Senator fordert \u00dcberpr\u00fcfung der US-Banklizenzvergabe an UBS",
+      "summary": "Die UBS muss sich in den USA neuen Fragen zur Vergabe ihrer Banklizenz stellen. Ein einflussreicher Senator hat Finanzminister Scott Bessent aufgefordert, die US-Bankkonzession f\u00fcr die Schweizer Gro\u00dfbank \u00fcberpr\u00fcfen zu lassen. Die Lizenz war nur wenige Monate vor einer Geldw\u00e4schestrafe von 125 Millionen Dollar gegen die Broker-Tochter der UBS erteilt worden.",
+      "url": "https://de.finance.yahoo.com/nachrichten/ubs-bedr%C3%A4ngnis-senator-fordert-%C3%BCberpr%C3%BCfung-065151771.html?.tsrc=rss",
+      "published_at": "2026-12-03T06:51:51Z",
+      "tickers": [
+        "ENI.MI",
+        "UBSG.SW",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "fb476901653072f4",
+      "source": "eqs_google",
+      "title": "Meier Tobler Group AG: Ahlsell publiziert provisorisches Zwischenergebnis des \u00f6ffentlichen Kaufangebots f\u00fcr Meier Tobler \u2013 Ahlsell h\u00e4lt 91.72 Prozent und erkl\u00e4rt das Angebot f\u00fcr zustande gekommen | Ad-hoc - EQS News",
+      "summary": "Meier Tobler Group AG: Ahlsell publiziert provisorisches Zwischenergebnis des \u00f6ffentlichen Kaufangebots f\u00fcr Meier Tobler \u2013 Ahlsell h\u00e4lt 91.72 Prozent und erkl\u00e4rt das Angebot f\u00fcr zustande gekommen | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNOUI3a3R6V3lseEtHY2pINThneG5VNENpOEtNS0JnajdoOUhWR3VmQ05TcUlrWGRPQ1hEcER0LU1lZ19pSDEyYl83QmkyTXpNNXdRQ2NZZEthUGdfYXQtZ2ktb2Vhci02aFNoZUhpS1hMSUhxVndLNnNnM1JMUXpHZnhldTFvcXJreS1WLTBkWXhjeC1peG1TZ0NubTBCZ0pKUmRSWTVKdFQ1YWxCZjMwM2pKWFVuaXVOVXFhOTBZc0tyMUJwMHlXSkZIWTAxX1p1SnpnaGZzNWtXcnVGWWVSQ3FkMlNIV1Z0UnR4ME1vSGVGX1JwenpkQVBZbkhNZTVTUk5aem1TbDV1OFFEdzljRjMxYVBiUTg1OTFvOW94T2FyQ1p0UjF1cS0tZWFTWVA0YXMteDFidWlVNVZzT0JTVWE2dGVNTVBIYldnRTFtS0JJS0MwTzhsYkN0TTBEWFJ5NWxuNUJaWnRsaTdwdmNpZ0FsbFE0aWZIa0djcEl0NA?oc=5",
+      "published_at": "2026-12-03T06:05:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "09799518c92629a1",
+      "source": "eqs_google",
+      "title": "Cembra pr\u00e4sentiert Strategieupdate und strebt bis 2029 eine Eigenkapitalrendite von \u00fcber 16% an | Ad-hoc - EQS News",
+      "summary": "Cembra pr\u00e4sentiert Strategieupdate und strebt bis 2029 eine Eigenkapitalrendite von \u00fcber 16% an | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOaGxuUmxfdENpNVhwVnNzYTE2OGJpSDZIdzczMkhUblFzQ1lPM2k2VEVEVHpOM0hNZjdrdlU1WmRselc0MlhtX1VQZXlvZzFOWVd1R2ZCSUlXVW83ZVNUNVA0dXA1c0xGRGUwWUF1YXdtNjJtUUtnbHlQRFdlVWlYTGZaVTYtWm1udUl2ZDNCa05NYlA5ZUVrVEV0eEw1eko3TFBhQjZrMm1hLVJ5VnlVaElZWm9NbWRVblBPbDB6N3FkUHFfcUZnYmZ4VmdzSVg5SUFLWmhTc1g2MW1Tb0lfNU10eEJmc2V1VXhfUV9wN2xMSmNYRlF6SEtoZ1FUNWN1VDc0eEZzV1AtdG9zMkd1MkhQVlh0cjMwWm0yNVVTTkJaZVBVbnl0ek1pdXhGdw?oc=5",
+      "published_at": "2026-12-03T06:00:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "e50e9791c8701ffe",
+      "source": "eqs_google",
+      "title": "JENOPTIK Aktiengesellschaft: Jenoptik stellt neue Mittelfristziele vor | Ad-hoc - EQS News",
+      "summary": "JENOPTIK Aktiengesellschaft: Jenoptik stellt neue Mittelfristziele vor | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbG9BYm5mcjZXTlowNG1md2RsWEo2Z0ZzWTBuVkNaV2M1bDhTVlhFVURWNDM0ODhPRmN1eklhWkVHWUNWODhQalFDMUtxb3JqQTJKeWxiYnVaM0tIRWhpYmxXWjNVakQtUWV2dkk4ckZfQ2J3MDJKVW1FZzhwWE53MFcxdUd4VjNESGFzUWVCSkk2eGFrOHZSTmcyck5JVUdEZXlDQWVwSURkS2hxckx5MjV0Ym1YeWJTdGkySXl0dDlQS3JKQU5fTFl1ajJEc2FBa3VpTWhIeW9rTTdPRm56bjZIcw?oc=5",
+      "published_at": "2026-12-02T17:13:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "4cb9aec53f3f9f20",
+      "source": "eqs_google",
+      "title": "JENOPTIK Aktiengesellschaft: Jenoptik stellt neue Mittelfristziele vor | Ad-hoc - EQS News",
+      "summary": "JENOPTIK Aktiengesellschaft: Jenoptik stellt neue Mittelfristziele vor | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVnZKWmhPWndZLUpDR2ZiS2Jxekx5SGdRdDFNNERGM3FGeGw2aG1YYmhxaHhsQ2xUVTY1NDVjMEYxZ296YTdSaUp6ZUg2blZaOVJxa2QyVGhOaDBKNnU4YTlVNDRndDBWWU1rb3JjcENzQWZkVFNmdlhDMHhIOU1BTG8wOEt1bDlfTkVMZ1hhaDctZ2d5NFZrcGRUeU9yNG1uMC0wdVJoU0laVzVUbHl1Y241bUNZTko5Vnp1VV8tYVlla01SMC1UOFQ0bjJJTkZuek5OTGhMaVlwWTVvdkhySy0tcTM2dTZqd3l1M3Q1TndfbU5mVHItd25VR25jZmNOajZvcHY0WDZfdw?oc=5",
+      "published_at": "2026-12-02T17:13:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "67da09e4f257622f",
+      "source": "yahoo_eu",
+      "title": "TotalEnergies \u00fcbernimmt Solarparks und Projekte des insolventen Entwicklers Enerparc",
+      "summary": "TotalEnergies hat sich auf den Erwerb von Verm\u00f6genswerten des insolventen deutschen Solarpark- und Batteriespeicherentwicklers Enerparc aus Hamburg geeinigt. Der franz\u00f6sische Energiekonzern baut damit seine Pr\u00e4senz im gr\u00f6\u00dften europ\u00e4ischen Strommarkt weiter aus und treibt die Diversifizierung seines Gesch\u00e4fts in Richtung Strom voran.",
+      "url": "https://de.finance.yahoo.com/nachrichten/totalenergies-%C3%BCbernimmt-solarparks-projekte-insolventen-150635026.html?.tsrc=rss",
+      "published_at": "2026-12-02T15:06:35Z",
+      "tickers": [
+        "TTE.PA",
+        "RWE.DE",
+        "BATS.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:34Z",
+      "region": "EU"
+    },
+    {
+      "id": "c6c687af95def029",
+      "source": "yahoo_eu",
+      "title": "Bayer einigt sich mit US-Bundesstaat Kansas im PCB-Streit",
+      "summary": "Bayer zahlt im Rahmen einer Vergleichsvereinbarung mit dem US-Bundesstaat Kansas im Zusammenhang mit der Umweltchemikalie PCB bis zu 67 Millionen US-Dollar. Der Schritt d\u00fcrfte dazu beitragen, die Risiken aus PCB-Rechtsstreitigkeiten mit US-Bundesstaaten erheblich zu mindern, teilte der Pharma- und Agrarchemiekonzern in der Nacht auf Mittwoch mit. Die R\u00fcckstellungen f\u00fcr PCB-Rechtsstreitigkeiten w\u00fcrden durch den Deal um 23 Millionen Dollar (gut 21 Mio Euro) erh\u00f6ht. Das ist mit Blick",
+      "url": "https://de.finance.yahoo.com/nachrichten/bayer-einigt-us-bundesstaat-kansas-142854598.html?.tsrc=rss",
+      "published_at": "2026-12-02T14:28:54Z",
+      "tickers": [
+        "BAYN.DE"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "2c06b1856eefcbbb",
+      "source": "yahoo_eu",
+      "title": "ANALYSE-FLASH: Goldman hebt Ziel f\u00fcr Allianz auf 503 Euro - 'Buy'",
+      "summary": "Die US-Investmentbank Goldman Sachs hat das Kursziel f\u00fcr Allianz von 465 auf 503 Euro angehoben und die Einstufung auf \"Buy\" belassen. Der Versicherungssektor habe den Stoxx Europe 600 im laufenden Jahr outperformt, schrieb Andrew Baker am Mittwoch in seinem Ausblick auf 2027. Das Umfeld mit steigenden Zinsen und Aktienm\u00e4rkten, dem h\u00f6heren US-Dollar und der Branchenrotation zugunsten von Substanzwerten habe die Bedenken hinsichtlich fallender Schaden/Unfall-Versicherungspreise und historisch rel",
+      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-goldman-hebt-ziel-135002669.html?.tsrc=rss",
+      "published_at": "2026-12-02T13:50:02Z",
+      "tickers": [
+        "ALV.DE",
+        "UBSG.SW",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:29:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "d70baac358223a2d",
+      "source": "yahoo_eu",
+      "title": "F\u00f6rderung von 20.000 Barrel t\u00e4glich geplant: Kenia startet kommerzielle \u00d6lproduktion",
+      "summary": "Fast 15 Jahre nach dem ersten \u00d6lfund peilt Kenia eine F\u00f6rderung von 20.000 Barrel t\u00e4glich an. Pr\u00e4sident William Ruto rechnet mit 14 Milliarden Dollar Investitionen und tausenden neuen Jobs. Doch Experten zweifeln, ob das Projekt Gewinn bringt.View on euronews",
+      "url": "https://de.euronews.com/2026/12/02/kenia-startet-kommerzielle-olproduktion-und-reiht-sich-unter-forderlander-ein?.tsrc=rss",
+      "published_at": "2026-12-02T13:40:26Z",
+      "tickers": [
+        "SSE.L",
+        "INGA.AS",
+        "ENI.MI"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "adcd749d464d6c0d",
+      "source": "yahoo_eu",
+      "title": "ANALYSE-FLASH: JPMorgan setzt Deutsche Bank auf 'Positive Catalyst Watch'",
+      "summary": "Die US-Bank JPMorgan hat Deutsche Bank den Status \"Positive Catalyst Watch\" verliehen. Damit gab Kian Abouhossein am Dienstag in seinem Branchenausblick auf 2027 seinen positiven Erwartungen f\u00fcr die Ende Januar anstehenden Jahreszahlen Ausdruck. Die fundamentale Einsch\u00e4tzung bleibt beim Kursziel von 41 Euro \"Overweight\". Die europ\u00e4ischen Bankenwerte h\u00e4tten noch Luft nach oben, auch wenn das Umfeld nicht mehr so \"perfekt\" sei wie vor einem Jahr. Nach dem R\u00fccksetzer seit September s",
+      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jpmorgan-setzt-deutsche-113459321.html?.tsrc=rss",
+      "published_at": "2026-12-02T11:34:59Z",
+      "tickers": [
+        "DBK.DE",
+        "RWE.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:29:34Z",
+      "region": "EU"
+    },
+    {
+      "id": "4a9756235155bef3",
+      "source": "yahoo_eu",
+      "title": "ROUNDUP: Zara-Mutter Inditex legt trotz Konsumflaute kr\u00e4ftig zu - Kurssprung",
+      "summary": "Der Textilh\u00e4ndler Inditex hat der allgemeinen Konsumflaute im Sommer und Herbst weiter getrotzt. Im dritten Gesch\u00e4ftsquartal bis Ende Oktober lag der Umsatz mit 10,8 Milliarden Euro w\u00e4hrungsbereinigt 9,4 Prozent h\u00f6her als ein Jahr zuvor, wie der Mutterkonzern von Marken wie Zara, Bershka, Pull & Bear, Massimo Dutti und Stradivarius am Mittwoch im spanischen Arteixo mitteilte. In den ersten vier Novemberwochen zog der Erl\u00f6s immerhin noch um acht Prozent an. An der B\u00f6rse wurden die",
+      "url": "https://de.finance.yahoo.com/nachrichten/roundup-zara-mutter-inditex-legt-111641987.html?.tsrc=rss",
+      "published_at": "2026-12-02T11:16:41Z",
+      "tickers": [
+        "ITX.MC"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "fa4b555baeb6108c",
+      "source": "yahoo_eu",
+      "title": "ANALYSE-FLASH: Deutsche Bank Research bel\u00e4sst Inditex auf 'Buy' - Ziel 59 Euro",
+      "summary": "Deutsche Bank Research hat die Einstufung f\u00fcr Inditex nach dem Zwischenbericht zum dritten Gesch\u00e4ftsquartal mit einem Kursziel von 59 Euro auf \"Buy\" belassen. Die Eckdaten des Modekonzerns seien weitgehend wie vom Markt erwartet ausgefallen und h\u00e4tten einmal mehr \u00fcberzeugt, schrieb Adam Cochrane am Mittwoch. Damit h\u00e4tten die Spanier ihre konstante Performance im Vergleich zu anderen Einzelhandelsunternehmen unterstrichen./edh/ag",
+      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-deutsche-bank-research-110504134.html?.tsrc=rss",
+      "published_at": "2026-12-02T11:05:04Z",
+      "tickers": [
+        "DBK.DE",
+        "ITX.MC",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "bearish",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:29:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "0f9d597796218e5f",
+      "source": "eqs_google",
+      "title": "Your Family Entertainment AG: Your Family Entertainment AG pr\u00fcft R\u00fcckzug vom regulierten Markt (Delisting) | Ad-hoc - EQS News",
+      "summary": "Your Family Entertainment AG: Your Family Entertainment AG pr\u00fcft R\u00fcckzug vom regulierten Markt (Delisting) | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWkY5WW9hOGttY2NIbTN3RmVYMnNiX3pPOENaeWVINjZyNDhfWjNQcS0wSnVZak1uZDZMYzRtWXVvRFVMeHJONXBDUHNFUG5CSEhMWEdTbXN3MjZxVkwwTDZvckM0ZGpsTWx3YzdpV09naDRvMFpJVC1EbG1BUEZtakxhQm00RW9IeTRMcTJGYWQ3SjlPQ3ZndnJyUjFRQnhMdF8yVkpEdGxqNnQ1RGNfc012ajBoS2p3aTdJUDZSVHI2SFlCZUJZclF5ZEFta3ZlZWFqdzkzRkg5d2NuRDY4NWo1Y1h4M2ZEUzVLQzZnR2Vpa1BKeldWVkgwaklTc3d2UERmalgyZlBCdlZk?oc=5",
+      "published_at": "2026-12-02T11:02:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "mna",
+      "direction": "bullish",
+      "news_side": "long",
+      "actionable": true,
+      "eu_category": "mna",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "9deecf9cf29e8fea",
+      "source": "yahoo_eu",
+      "title": "ANALYSE-FLASH: JPMorgan nimmt BBVA mit 'Overweight' wieder auf - Ziel 28 Euro",
+      "summary": "Die US-Bank JPMorgan hat die Bewertung der Aktien von BBVA beim Kursziel von 28 Euro mit \"Overweight\" wieder aufgenommen. Die europ\u00e4ischen Bankenwerte h\u00e4tten noch Luft nach oben, auch wenn das Umfeld nicht mehr so \"perfekt\" sei wie vor einem Jahr, schrieb Kian Abouhossein am Dienstag in seinem gro\u00dfen Branchenausblick auf 2027. Nach dem R\u00fccksetzer seit September sieht er eine attraktive Einstiegsm\u00f6glichkeit, selbst im Falle nur begrenzt steigender Ergebniserwartungen (EPS). Nun m\u00fcs",
+      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jpmorgan-nimmt-bbva-104959745.html?.tsrc=rss",
+      "published_at": "2026-12-02T10:49:59Z",
+      "tickers": [
+        "BBVA.MC",
+        "RWE.DE",
+        "SSE.L"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:29:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "1b3f81503ec3ae0f",
+      "source": "yahoo_eu",
+      "title": "KI-Wunderkind Aschenbrenner: Diese drei Prognosen k\u00f6nnten Anleger teuer zu stehen kommen, laut UBS",
+      "summary": "Trotz 65 Prozent Verlust im dritten Quartal liegt Aschenbrenners Fonds 2026 deutlich im Plus. Doch die UBS warnt: Seine spektakul\u00e4ren KI-Thesen k\u00f6nnten als Anlagestrategie entscheidende Risiken \u00fcbersehen.",
+      "url": "https://www.businessinsider.de/wirtschaft/ki-wunderkind-aschenbrenner-diese-3-prognosen-koennten-anleger-teuer-zu-stehen-kommen-laut-ubs/x54m0qe/?.tsrc=rss",
+      "published_at": "2026-12-02T10:29:13Z",
+      "tickers": [
+        "UBSG.SW"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "d6d87762fc320974",
+      "source": "eqs_google",
+      "title": "Deutsche Pfandbriefbank AG: pbb bietet R\u00fcckkauf von SEK-Hypothekenpfandbriefen an | Ad-hoc - EQS News",
+      "summary": "Deutsche Pfandbriefbank AG: pbb bietet R\u00fcckkauf von SEK-Hypothekenpfandbriefen an | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOclpWNXJ0REtCYlY3b0lPOE1yM2JEZms1bjBrT0hNRnZ1Q3phOXlsOUFOVWlCamoxT0MwbGFHR3dKdkdLUXR4dlRwMDlQZXBVQ2lzWTZiSmpQTDE1RktkZWdQZ3hUWFEzTlNEZlpaVUxWczlad0sySGtNZlI3NlA4Z1paOVlZZXNTLUs0ODlReVNxOXJGaGlrcUozR0JjZUV5Xzd4V1pjNVZaNkF5S2txZ1RqYlg3YnZTMGdtcWlKdmRoNjFGVVAxamw0aUdHN2piQWJwcmRra1NSX3ZZNy1rYXJnSU5FV2g3dVN6VWM5dW1aZHR6Z1RHRGFZSVkzQTlDTTh4Z0VITC1ob1haRTdSQ3Q5TFlLQ1Y1bGc?oc=5",
+      "published_at": "2026-12-02T09:17:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "eb696b5ef2d11087",
+      "source": "eqs_google",
+      "title": "Anthropic-Aktie erh\u00e4lt Kaufempfehlung: Baird sieht 125 Dollar Kursziel - aktien.news",
+      "summary": "Anthropic-Aktie erh\u00e4lt Kaufempfehlung: Baird sieht 125 Dollar Kursziel &nbsp;&nbsp; aktien.news",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0NaT2o0MXV6U3hCdkk4MWQwQzM0WUdSZnVQVWZ0b2o4blZyRDl2TEFWUFdNS3B5WWc5dG5vSEctYXYwVnV2Y2pfd1BmTks0cllKLVhCQTRRZ3A1NXdkemRrUmd1U2hjaHVvblN4ZHprSFdUTFdjOFBLa25yQnItbkpxMzhEZzRrUmVZLXVwdnI2OXZiTUJtRQ?oc=5",
+      "published_at": "2026-12-02T08:08:23Z",
+      "tickers": [],
+      "form": "EU_NEWS",
+      "event_type": "analyst",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "analyst",
+      "scanned_at": "2026-12-03T10:29:32Z",
+      "region": "EU"
+    },
+    {
+      "id": "9a3337aea490c26e",
+      "source": "yahoo_eu",
+      "title": "Zara-Mutter Inditex legt trotz Konsumflaute kr\u00e4ftig zu",
+      "summary": "Der Textilh\u00e4ndler Inditex hat der allgemeinen Konsumflaute im Sommer und Herbst weiter getrotzt. Im dritten Gesch\u00e4ftsquartal bis Ende Oktober lag der Umsatz mit 10,8 Milliarden Euro w\u00e4hrungsbereinigt 9,4 Prozent h\u00f6her als ein Jahr zuvor, wie der Mutterkonzern von Marken wie Zara, Bershka, Pull & Bear, Massimo Dutti und Stradivarius am Mittwoch im spanischen Arteixo mitteilte. In den ersten vier Novemberwochen zog der Erl\u00f6s immerhin noch um acht Prozent an.",
+      "url": "https://de.finance.yahoo.com/nachrichten/zara-mutter-inditex-legt-trotz-072230110.html?.tsrc=rss",
+      "published_at": "2026-12-02T07:22:30Z",
+      "tickers": [
+        "ITX.MC"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:37Z",
+      "region": "EU"
+    },
+    {
+      "id": "406886b36653820b",
+      "source": "eqs_google",
+      "title": "CANCOM SE: Einzug eigener Aktien und Kapitalherabsetzung | Ad-hoc - EQS News",
+      "summary": "CANCOM SE: Einzug eigener Aktien und Kapitalherabsetzung | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOdTVxMW5jbE9WZzBBOUxwNlRvTVlnUnlFaDg1VmpFRTNBX0pGcEg2Q0RNTXREUjRfWC1qanktMUZuT2lKYjhnRnIzemhRUkhucWI2YlVUN1JUaU1uS3lYam8yNTlSUGlYT3Mxa0k5NllsVmZ0cmRCT2lDRk85SUE4VHd1RVBNd0FxeHdtbUptUUJlSFl2cGFSZlVYYjVjX0c2VFlMamUtRUZQUlRJd2lPc28xdVQyVjJERU5RUGtXWHNxbHhtZG8tM0QzcEhsLTRIUEVGc3RkMzc4TmpuVjk2YkVSRlpsdGFCWnVkQUxmSGt5cFZqUmxr?oc=5",
+      "published_at": "2026-12-02T07:15:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
       "id": "b9e69fa2991d9ed1",
       "source": "wso_nachrichten",
       "title": "Gestorben im Alter von 96: Warren Buffett ist tot, doch die Legende lebt!",
@@ -195,6 +1526,26 @@
       "actionable": true,
       "eu_category": "other_8k",
       "scanned_at": "2026-12-02T06:02:59Z",
+      "region": "EU"
+    },
+    {
+      "id": "1028d8714abe8130",
+      "source": "eqs_google",
+      "title": "ALSO Holding AG Siemens und ALSO unterzeichnen Partnerschaftsvereinbarung - EQS News",
+      "summary": "ALSO Holding AG Siemens und ALSO unterzeichnen Partnerschaftsvereinbarung &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUUZRdUhNbkMtbUpTUzdRUnhsNVZMZWJJZU13VHZvcGxja3JsUmR6UUtzUDR5RzB1SWdaTmtycjlDT3ZuNmdsNkFYOW1IdWJqS0lKOHNiSzZ6akNqMmZnTHRFXzI4eXNYVnJqa2tzZ2pPbzFycEpqbHIzdHJNYWh4ZzR3eU5nejh5eElDMFFLTGpELTMxendab0I1UnBmWU1IOV9mR3NvNXBZOEhoY2UzbnVpVklwd2NRQ2t2TXVnd1VoQVlwUWVsTkFGR2MzdHBuM3U4?oc=5",
+      "published_at": "2026-12-02T05:59:00Z",
+      "tickers": [
+        "SIE.DE",
+        "INGA.AS"
+      ],
+      "form": "EU_NEWS",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -921,7 +2272,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -940,7 +2291,45 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "4e5df2fa12b67b08",
+      "source": "eqs_google",
+      "title": "AIXTRON unterzeichnet Vereinbarung zum Erwerb des ALD-Unternehmens ISAC Research | Ad-hoc - EQS News",
+      "summary": "AIXTRON unterzeichnet Vereinbarung zum Erwerb des ALD-Unternehmens ISAC Research | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSFcxN3B3RTV1OXFXUS1IaGxtaklZcmJlVFloYUpJVTlwRXpTRFdaOXpRT2M0SV9kc0hmZTFRX1RLT3FIWXNJSlN0ZElzM3IybmhvSVlxWlpKXzhRZXJMcVBNVWdTNmFlQVZ0S1lGRHpPZFZzRkVBTnFNcG5iVFozcFVLT0ZXamhMb2QyckhVQnBibnl1eUVmbUZETVdqWVRXSWQ0bjAwTG9rY0NLMC16dDlnYWJ5VUtnV01pSFVFZXo2Qm13VVJIZ2lmaWFmWHdqbFZwQUJrcEt4SjAxWTBLb1Z3?oc=5",
+      "published_at": "2026-12-02T03:07:00Z",
+      "tickers": [
+        "RWE.DE"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "8d1a2a35297d5e0b",
+      "source": "eqs_google",
+      "title": "CECONOMY AG: Information zum laufenden \u00f6ffentlichen \u00dcbernahmeangebot \u2013 Eintritt aller Vollzugsbedingungen | Ad-hoc - EQS News",
+      "summary": "CECONOMY AG: Information zum laufenden \u00f6ffentlichen \u00dcbernahmeangebot \u2013 Eintritt aller Vollzugsbedingungen | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNXzB3RWhiRG00M0pxNjhDUEdtdEZENDlPbW5CdTJpLXY2R1VyS21zTWduaVd6YVBZUnRTOHlyRWJoNzN3N3BYMFYwTFdIMjEtTEhTeUdCZkVjQVFJSlJBTXBLWk1BNU1JNXo1Q2RkVTNwU1ZkSTNaV212bUVGT1g3MGNROG5XT09rZUMyd2FzenZJcnFDaVBvSGRuTjVGZno2Vk8wcXBwd3NQVzZKZ3liNG5MdWJuUWQtTWhDLWxQLXhtNnEyLVFrTDVic0pEZHRDRm5TVExKczJwV3V0cVJrdks4UC13LTNnZDdObXJBZXRFaGRzZERiamZNXzFKTHByQWFCeTc1ckJtcTZkZ3c?oc=5",
+      "published_at": "2026-12-01T22:29:27Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -960,7 +2349,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -979,7 +2368,24 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
+      "region": "EU"
+    },
+    {
+      "id": "4aec39e2c72cc13c",
+      "source": "eqs_google",
+      "title": "Zehnder Group: Einf\u00fchrung einer divisionalen Organisationsstruktur | Ad-hoc - EQS News",
+      "summary": "Zehnder Group: Einf\u00fchrung einer divisionalen Organisationsstruktur | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ3BkbEVGNU51NWVGSUg1Z3ZZZGd2dm1XVHlXZWRVZGs1cHBJNENWb1VkUkM1OUtRN1FlTHJYNlpUYkk4aWY0SF9LMWJkd1RGM1RxcG5VaXBRcHRxb1podEs2QzB2S212eGpxSHpWLXRBeXoybmdZNzVxSzFfRVhiZGxNMjVER1A5c0tCcFR1ZHNualMwYjZDWTQ3bVlFNW94NVd2X1ZtZ2xfNVNBN2duM2tnWWdDaU5OekVrTDlJbEZTUUV3V1FRVkI1RFNSVEpmblJ1UW92a3owdFpzU0d5M1dENXdZVW00NkhHU3FnRmJuM29UbEpZXzBOZG9odkE?oc=5",
+      "published_at": "2026-12-01T17:56:18Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1018,7 +2424,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -1035,7 +2441,24 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:51:08Z",
+      "scanned_at": "2026-12-03T10:26:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "f3b5ec2305db9328",
+      "source": "eqs_google",
+      "title": "Gerresheimer AG ernennt Dr. Michael Quirmbach zum Vorstandsvorsitzenden | Ad-hoc - EQS News",
+      "summary": "Gerresheimer AG ernennt Dr. Michael Quirmbach zum Vorstandsvorsitzenden | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPQ1QtS1dWOVpEQmNaenM5RG1lNnB4b3loRUJDcXlxQVBDNTlMQmtHZUhWOUZldFNmeVJ3c3JzaXJzSkwzaXpFTUdkbGhibTB2VDhxSW0xNkJuU1ZVejE0MDdBcXdQRm9FRmN5QWR3UDRoQlEwdGZuSjdwbHQ2QVhEMU5SUlJIM2lkUTh3Mi0wbnR4Vi1NMnc5ZEZiX05qUzZDWDBFUHp0aVpwbXNzY0w3VnpVTEZlX09Ja3VEMUFFa3pJVzJSN2tnLTJMT2s2VHA1bXBuR2N3cFExZDA2VE5VTlhDdGo?oc=5",
+      "published_at": "2026-12-01T16:00:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -1055,7 +2478,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -1075,7 +2498,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:08:41Z",
       "region": "EU"
     },
     {
@@ -1092,7 +2515,24 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "8194c8cca8dd4f6e",
+      "source": "eqs_google",
+      "title": "Amtsgericht er\u00f6ffnet Insolvenzverfahren in Eigenverwaltung der PANDION AG sowie weiterer Tochtergesellschaften | Ad-hoc - EQS News",
+      "summary": "Amtsgericht er\u00f6ffnet Insolvenzverfahren in Eigenverwaltung der PANDION AG sowie weiterer Tochtergesellschaften | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQaEU3Y1hKckdZMkQ4bTlSM3o5M3R5eW50bTBrNjFPdXhoTjRObndNcGUyR1RUREhDQnNQSzYxNVNiUlNVc0luaTlmb21Bd1E5T1ZQczFicElCakhNb1lLYUxKSk1WazVfZ1dUUG5fcU9FSEI5RWN4NVBxS0h3YjBIQUx4UmV4T1Nqc0RTVnBIeWtENVlieWs4c29uXzIxaUtXX0FZbmNaNkRLYTFfbjVZTm92ZzUzS3BtMDJZOGI0NmpUS3FvSERSeWpiemtrOFpva0xiSmxMNVFRZ1UzV0Z2eUwtS2ZqSGF3MUM1ZFFzZG5fYUEzczZYS2NIMDU5eVlQRjUzN2hXeHBla25PZW84UWpGaHp0MTRLWENF?oc=5",
+      "published_at": "2026-12-01T14:47:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1111,7 +2551,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:33Z",
       "region": "EU"
     },
     {
@@ -1130,7 +2570,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -1168,7 +2608,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:51:08Z",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1187,7 +2627,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "earnings_nosurprise",
-      "scanned_at": "2026-12-02T05:51:08Z",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1242,7 +2682,26 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "earnings_nosurprise",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
+      "region": "EU"
+    },
+    {
+      "id": "1c3018d27b3caddb",
+      "source": "eqs_google",
+      "title": "Romande Energie guiding for higher-than-expected 2025 financial results | Ad-hoc - EQS News",
+      "summary": "Romande Energie guiding for higher-than-expected 2025 financial results | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQbmJKUmR0Zy1nYkpIX1BOT3licURhOWZWbkhzQ0tWUkd2YWFfRWVUV2ZmdnBiRmhHdFNUaXhydGtuLVlPSDd2MnlGU09lMGl2NFQ1MWJER2o3RkYxWkFpWDV6OHRWc1hYRWczV0NmeDUyNl8zaHM3OFgxbkhFQWRpQVRVWnoyWWQyOXFXQ04tSFFJWnJsenBfZ3JtQ1F5OFdnM18wUVMtTlNmSzhOV0pjaEV5MlIteGhCQlN5aVpVZVV3dWtjOVJCT3ZGQWw5Ym1Cc0ZlSDZZb1pZaFRQWG9iaGpvNjRuNnFraVVJcUV4X2c1SEVVRlZ2alJhNkI5UDh2VnAxN2xR?oc=5",
+      "published_at": "2026-12-01T10:55:02Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "earnings",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "earnings_nosurprise",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1276,7 +2735,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:02:58Z",
+      "scanned_at": "2026-12-03T10:29:32Z",
       "region": "EU"
     },
     {
@@ -1296,7 +2755,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -1313,7 +2772,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:51:08Z",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1894,7 +3353,26 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
+      "region": "EU"
+    },
+    {
+      "id": "45bd1b72665fea1a",
+      "source": "eqs_google",
+      "title": "Gerresheimer AG schlie\u00dft Verkauf des Primary Packaging Plastics Gesch\u00e4fts noch im Gesch\u00e4ftsjahr 2026 ab | Ad-hoc - EQS News",
+      "summary": "Gerresheimer AG schlie\u00dft Verkauf des Primary Packaging Plastics Gesch\u00e4fts noch im Gesch\u00e4ftsjahr 2026 ab | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOdDFISERReHh0NnhIbEJILWc1bk1GVFh3LVNtTnhSSWp0cXNtbkhtUVYwU3BKcmRUZGxqVTQ2c2w2aURYQnUtT3dkT0Zrak9jM0JtQUpWY1hjRzl1R25PZ0tqRExFS1NFNmZoX0dYeXc3Y1UwdU5CYzlZSnZwRmsyVkdvbHVfTWRHWWdPT3Vtb0pwLWpyaEloVUliRF9lNUlCelpKVGpJY0drUnNrVU42RVpHRjJ3NGdLT3luN1FKZENQR2NSRlVYQW5jNVYzSU1zRTI2MktWR3VVbTFEelByWmttVkxYZ0x1QXVpZW8zMkg5dDI2aFJoN1Q0WVh4eXNiY1pLTy1RNFNzNkI5SlpnLTg5emw?oc=5",
+      "published_at": "2026-11-30T19:39:00Z",
+      "tickers": [
+        "INGA.AS"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:26:33Z",
       "region": "EU"
     },
     {
@@ -1949,7 +3427,24 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:51:08Z",
+      "scanned_at": "2026-12-03T10:26:33Z",
+      "region": "EU"
+    },
+    {
+      "id": "c7f95a7d198671c3",
+      "source": "eqs_google",
+      "title": "CPI Europe AG: CPI Europe und CPI Property Group f\u00fchren ihre Einzelhandelsimmobilien teilweise zusammen | Ad-hoc - EQS News",
+      "summary": "CPI Europe AG: CPI Europe und CPI Property Group f\u00fchren ihre Einzelhandelsimmobilien teilweise zusammen | Ad-hoc &nbsp;&nbsp; EQS News",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQMnYxOEkzVTZqbl90dzU1YnBBU2VORERybkg2TWY2Vy0xcWYzOW9LS1FYTC0xRm5HbmR3Ni1hYWM4Zkl6VXBWbmRhbDNVM29laklkVjBGUlRxX3NFd0ljOFI5dDZVcjVIaTNJOGVKUGhoTmZwN3FXa2FpTWpJeTNEdnpsOVZtdG1LaklDdllkcWpQUmVhR2ZwOXRCSE9tcFdINkpTTmY0YTBQMk5KdDJwZk5abk1VeWhNSzMybFU4Vzd5Uk44S0s5SkRkYWlJMTJuY24zTHlIU2hjN2hRRjROZGxiTVh1MmhQUnZVLUFYQXFNM0NLRUtWZ1hQeWpKY1pOWHprMWQ0c2pJOWVzVDRFaU45REJ6QzFIaUhQcjExTzFvdUFOM0E5UFE3ZVJXTVlZcW1KX1VqNA?oc=5",
+      "published_at": "2026-11-30T16:07:00Z",
+      "tickers": [],
+      "form": "EU_ADHOC",
+      "event_type": "other",
+      "direction": "neutral",
+      "news_side": null,
+      "actionable": true,
+      "eu_category": "other_8k",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -1985,7 +3480,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -2009,6 +3504,26 @@
       "region": "EU"
     },
     {
+      "id": "d90ea4fe76674de3",
+      "source": "eqs_google",
+      "title": "EQS-Adhoc: aap Implantate AG: Results of the rights offering: Capital increase fully subscribed; issuance of 1,486,563 new shares generates gross proceeds of approximately EUR 2.0 million - Finanzen.ch",
+      "summary": "EQS-Adhoc: aap Implantate AG: Results of the rights offering: Capital increase fully subscribed; issuance of 1,486,563 new shares generates gross proceeds of approximately EUR 2.0 million &nbsp;&nbsp; Finanzen.ch",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNRm01SjFmcU1GMl83clFRNlpQSmRWeVZQU0tyNjhsTkRGakwwRlVlRkJ2R0JGS3ZORmxfYjczRWloVVZHTE8tdkZXc0lFQkN5TkI5dmVLSHFVOE0wTGtSVTU1enFDWmJEMC1xZDhFM0lNMGphR2lMalBsTXhsVFBacVo3RXpHbEcyLXBGQXZTdWkySXVPQVZsUWhxNFNoS3dmdkx3bE1XLVM4eEVxZW9fczJyV0dUUHRrX29jaHhZbmYxNGl6ZjNXQVRmdE1YU0NteWZrV2xGcjIwVm5PR0xBalNZcnZKNmx5MXZEQ19sNE5MRVBDMHZ6cUJ0WkZpclNIWDdXekdJZ0kyUEZMRWRScWQtdlFnenhTVzgzaVI4ckNhT2YwazZ1eWZsQUhtY01ET0czWUpwRHdPRFlfcS1vTXY0blZhMzRZS3hOVmJpcFk2VUV3d21RRVNn?oc=5",
+      "published_at": "2026-11-30T13:49:21Z",
+      "tickers": [
+        "INGA.AS",
+        "UBSG.SW"
+      ],
+      "form": "EU_ADHOC",
+      "event_type": "offering",
+      "direction": "bearish",
+      "news_side": "short",
+      "actionable": true,
+      "eu_category": "offering",
+      "scanned_at": "2026-12-03T10:23:34Z",
+      "region": "EU"
+    },
+    {
       "id": "25e0748a2481348a",
       "source": "eqs_google",
       "title": "Teamviewer-Aktie: Ist bei 6 Euro Kursziel jetzt Schluss? - sharedeals.de",
@@ -2022,7 +3537,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:02:58Z",
+      "scanned_at": "2026-12-03T10:23:35Z",
       "region": "EU"
     },
     {
@@ -2042,7 +3557,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:37Z",
       "region": "EU"
     },
     {
@@ -2061,7 +3576,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:35Z",
       "region": "EU"
     },
     {
@@ -2080,7 +3595,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:37Z",
       "region": "EU"
     },
     {
@@ -2114,7 +3629,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:56Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -2167,7 +3682,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:35Z",
       "region": "EU"
     },
     {
@@ -2186,7 +3701,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:35Z",
       "region": "EU"
     },
     {
@@ -2206,7 +3721,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:37Z",
       "region": "EU"
     },
     {
@@ -2226,7 +3741,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -2245,7 +3760,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:57Z",
+      "scanned_at": "2026-12-03T10:29:31Z",
       "region": "EU"
     },
     {
@@ -2264,7 +3779,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -2284,7 +3799,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:37Z",
       "region": "EU"
     },
     {
@@ -2327,7 +3842,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:03Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -2347,7 +3862,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:37Z",
       "region": "EU"
     },
     {
@@ -2966,7 +4481,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -2986,7 +4501,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:00Z",
+      "scanned_at": "2026-12-03T10:29:37Z",
       "region": "EU"
     },
     {
@@ -3022,7 +4537,7 @@
       "news_side": "long",
       "actionable": true,
       "eu_category": "mna",
-      "scanned_at": "2026-11-30T21:16:37Z",
+      "scanned_at": "2026-12-03T10:29:30Z",
       "region": "EU"
     },
     {
@@ -3041,7 +4556,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -3060,7 +4575,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -3079,7 +4594,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -3101,7 +4616,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:35Z",
       "region": "EU"
     },
     {
@@ -3138,7 +4653,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -3160,7 +4675,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:02Z",
+      "scanned_at": "2026-12-03T10:29:35Z",
       "region": "EU"
     },
     {
@@ -3180,7 +4695,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -3199,7 +4714,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -3218,7 +4733,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -3833,7 +5348,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -4016,7 +5531,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -4035,7 +5550,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -4075,7 +5590,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -4112,7 +5627,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -4171,7 +5686,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:03Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -4192,7 +5707,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -4947,7 +6462,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:36Z",
       "region": "EU"
     },
     {
@@ -4967,7 +6482,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -4986,7 +6501,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:45:20Z",
+      "scanned_at": "2026-12-03T10:29:34Z",
       "region": "EU"
     },
     {
@@ -5200,7 +6715,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:02:59Z",
+      "scanned_at": "2026-12-03T10:29:33Z",
       "region": "EU"
     },
     {
@@ -5241,7 +6756,7 @@
       "news_side": null,
       "actionable": true,
       "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
+      "scanned_at": "2026-12-03T10:08:41Z",
       "region": "EU"
     },
     {
@@ -5940,23 +7455,6 @@
       "region": "EU"
     },
     {
-      "id": "5f0807fdb17f2c53",
-      "source": "eqs_google",
-      "title": "AIXTRON-Aktie unter Druck: Analyst halbiert Kursziel und stellt Wachstumsaussichten infrage - Finanzen.net",
-      "summary": "AIXTRON-Aktie unter Druck: Analyst halbiert Kursziel und stellt Wachstumsaussichten infrage &nbsp;&nbsp; Finanzen.net",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONW5naFlZRjJLUWdjSVBjNk9QYURMY0o0eE1wT0ozSUJIRjg0aUhuNVJFNEFzdG1Rd2xxeFQtRzdFMWxCbzZPU19xUTFwa0tUalQzVFBrWlJwXzcyQnJ3MWNVeEhlQkhJUk1mTGhfR085UEJ1Ty1MTmFzeTlheWdmQk9iMGR3UWhqWERoNlRUbmxuN3N4T3JHZ0xHVXBaWTFfajJHYWNFem9pLWpaOXBJeVBsUHEzQURPQ05qRllFMzlwNldOZUNuTnBMbWcxRXNuMkdrZUJkQnVWSmR2WUtmcnEweHF0TlVudTNkN1g4TFl2ZkxnOWU3WEVzdw?oc=5",
-      "published_at": "2026-11-24T16:58:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:02:58Z",
-      "region": "EU"
-    },
-    {
       "id": "4aa2250bd4b06669",
       "source": "eqs_google",
       "title": "Schweizerische Mobiliar Asset Management AG Gewinnsteigerung und erneute Erh\u00f6hung der Aussch\u00fcttung - EQS News",
@@ -5974,1550 +7472,10 @@
       "eu_category": "other_8k",
       "scanned_at": "2026-11-30T21:16:37Z",
       "region": "EU"
-    },
-    {
-      "id": "fe24f03b3edbe546",
-      "source": "eqs_google",
-      "title": "Schweizerische Mobiliar Asset Management AG Gewinnsteigerung und erneute Erh\u00f6hung der Aussch\u00fcttung - EQS News",
-      "summary": "Schweizerische Mobiliar Asset Management AG Gewinnsteigerung und erneute Erh\u00f6hung der Aussch\u00fcttung &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUHViNzlqSjN6TjdFR09sd2Y4SDV3bGFEMTgteFY4REdhZWczeFk5Y3dtVmJJdUVnOFZERVVvck40ZGx6M0tyY2FKU2Nyb3B1Mkh5N042SHM4cVVKdVQ2YU5EeUpjQjcyRF9sSEJQS0sxM212NmEtVC1YclJpTk1HUjVVbWhtbDk5QlFsOENacG1ZUUJqUE9LQzJJVWVpV1E1SFE0T0dWenRqaV9SbC00cVYwMVJCOGcySFRGSjRQMkNORTlrVjEweWxWa3JoTXlqVGc?oc=5",
-      "published_at": "2026-11-24T16:50:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:11Z",
-      "region": "EU"
-    },
-    {
-      "id": "99628f9ab3cdcf2e",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP 2: Frostiger Tarifauftakt bei VW - Warnstreiks drohen",
-      "summary": "(Aktualisierung: Ende der ersten Tarifgespr\u00e4che)",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-2-frostiger-tarifauftakt-vw-164726134.html?.tsrc=rss",
-      "published_at": "2026-11-24T16:47:26Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:24Z",
-      "region": "EU"
-    },
-    {
-      "id": "f4d2b6d6e7abbab4",
-      "source": "yahoo_eu",
-      "title": "Tarifkonflikt bei Volkswagen: Keinerlei Ann\u00e4herung in erster Gespr\u00e4chsrunde",
-      "summary": "Nach der ersten Verhandlungsrunde im Tarifkonflikt bei Volkswagen sind die Fronten verh\u00e4rtet: Der Forderungskatalog des Autobauers sei \"keine Verhandlungsgrundlage, sondern eine Kampfansage\", erkl\u00e4rte der Bezirksleiter der IG Metall Niedersachsen und Sachsen-Anhalt, Thorsten Gr\u00f6ger, am Dienstag.\"Die Verhandlung verlief erwartungsgem\u00e4\u00df frostig und war nach rund eineinhalb Stunden beendet\", erkl\u00e4rte die IG Metall am Dienstag.",
-      "url": "https://de.finance.yahoo.com/nachrichten/tausende-demonstrieren-ersten-tarifverhandlungen-volkswagen-112611140.html?.tsrc=rss",
-      "published_at": "2026-11-24T16:33:50Z",
-      "tickers": [
-        "VOW3.DE",
-        "GSK.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:24Z",
-      "region": "EU"
-    },
-    {
-      "id": "30f4b4249c651cf3",
-      "source": "yahoo_eu",
-      "title": "Erste Runde bei VW-Tarifverhandlungen ergebnislos beendet",
-      "summary": "Nach lediglich eineinhalb Stunden ist die erste Runde der VW -Tarifverhandlungen zu Ende gegangen. Eine Ann\u00e4herung blieb nach Angaben beider Tarifparteien aus. Die Verhandlungen hatten am fr\u00fchen Nachmittag in der Nordseehalle im ostfriesischen Emden begonnen. Nach Aufforderung der IG Metall finden die Gespr\u00e4che an Standorten statt, deren Zukunft von der VW-F\u00fchrung aktuell infrage gestellt wird.",
-      "url": "https://de.finance.yahoo.com/nachrichten/erste-runde-vw-tarifverhandlungen-ergebnislos-163157319.html?.tsrc=rss",
-      "published_at": "2026-11-24T16:31:57Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:24Z",
-      "region": "EU"
-    },
-    {
-      "id": "65e11b33a4815019",
-      "source": "yahoo_eu",
-      "title": "UBS muss im Kapitalstreit eine weitere Niederlage hinnehmen \u2014 Ausschuss f\u00fcr 90%-Regel",
-      "summary": "Die UBS hat in der langwierigen Schweizer Kapitaldebatte eine weitere Niederlage erlitten. Ein Parlamentsausschuss unterst\u00fctzte einen Vorschlag mit Anforderungen, die die Bank ablehnt.",
-      "url": "https://de.finance.yahoo.com/nachrichten/ubs-muss-kapitalstreit-niederlage-hinnehmen-154722232.html?.tsrc=rss",
-      "published_at": "2026-11-24T15:47:22Z",
-      "tickers": [
-        "UBSG.SW",
-        "BATS.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:02Z",
-      "region": "EU"
-    },
-    {
-      "id": "c9e705a0e11912da",
-      "source": "eqs_google",
-      "title": "AIXTRON-Aktie sackt ab: Analyst zweifelt an durchschnittlichem Umsatzwachstum - Kursziel halbiert - Finanzen.net",
-      "summary": "AIXTRON-Aktie sackt ab: Analyst zweifelt an durchschnittlichem Umsatzwachstum - Kursziel halbiert &nbsp;&nbsp; Finanzen.net",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONW5naFlZRjJLUWdjSVBjNk9QYURMY0o0eE1wT0ozSUJIRjg0aUhuNVJFNEFzdG1Rd2xxeFQtRzdFMWxCbzZPU19xUTFwa0tUalQzVFBrWlJwXzcyQnJ3MWNVeEhlQkhJUk1mTGhfR085UEJ1Ty1MTmFzeTlheWdmQk9iMGR3UWhqWERoNlRUbmxuN3N4T3JHZ0xHVXBaWTFfajJHYWNFem9pLWpaOXBJeVBsUHEzQURPQ05qRllFMzlwNldOZUNuTnBMbWcxRXNuMkdrZUJkQnVWSmR2WUtmcnEweHF0TlVudTNkN1g4TFl2ZkxnOWU3WEVzdw?oc=5",
-      "published_at": "2026-11-24T15:25:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-27T18:06:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "05f1f3385a44f255",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Frostiger Tarifauftakt bei VW - Warnstreiks drohen",
-      "summary": "Trommeln, Sirenen und Trillerpfeifen: Begleitet von lautstarkem Protest gegen die massiven Sparpl\u00e4ne haben beim Autobauer Volkswagen die Tarifgespr\u00e4che begonnen. Zeitweise h\u00fcllten Bengalos den Platz vor dem Verhandlungsort, der Nordseehalle in Emden, in roten Rauch. Auch mehrere schwarze Holzs\u00e4rge wurden von VW -Besch\u00e4ftigten aufgestellt - als Symbol f\u00fcr die Beerdigung der Marke Volkswagen.",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-frostiger-tarifauftakt-vw-warnstreiks-152147672.html?.tsrc=rss",
-      "published_at": "2026-11-24T15:21:47Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:24Z",
-      "region": "EU"
-    },
-    {
-      "id": "6f3b022b82370379",
-      "source": "yahoo_eu",
-      "title": "Bayer nimmt Herz- und Nierenmedikament Kerendia in Deutschland vom Markt",
-      "summary": "Bayer nimmt das Herz- und Nierenmedikament Kerendia in Deutschland vom Markt. Hintergrund sei ein Streit \u00fcber die Erstattungspreise, nachdem der Beschluss des Gemeinsamen Bundesausschusses (GBA) am 15. Oktober f\u00fcr das Medikament bei symptomatischer chronischer Herzinsuffizienz mit einer linksventrikul\u00e4ren Auswurfleistung von mindestens 40 Prozent keinen Zusatznutzen gegen\u00fcber der festgelegten Vergleichstherapie anerkannt habe, teilte Bayer am Dienstag mit.",
-      "url": "https://de.finance.yahoo.com/nachrichten/bayer-nimmt-herz-nierenmedikament-kerendia-150912704.html?.tsrc=rss",
-      "published_at": "2026-11-24T15:09:12Z",
-      "tickers": [
-        "BAYN.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
-      "region": "EU"
-    },
-    {
-      "id": "d5b33f89669ff611",
-      "source": "yahoo_eu",
-      "title": "Tarifverhandlungen bei VW haben begonnen",
-      "summary": "Im ostfriesischen Emden hat die Tarifrunde f\u00fcr die gut 120.000 VW -Besch\u00e4ftigten in Deutschland begonnen. In einer Veranstaltungshalle der Hafenstadt kamen mehrere Dutzend Vertreter der IG Metall und des Autobauers zum Verhandlungsauftakt zusammen. Nach Aufforderung der Gewerkschaft finden die Gespr\u00e4che an Standorten statt, deren Zukunft von der Volkswagen -F\u00fchrung aktuell infrage gestellt wird.",
-      "url": "https://de.finance.yahoo.com/nachrichten/tarifverhandlungen-vw-haben-begonnen-135609560.html?.tsrc=rss",
-      "published_at": "2026-11-24T13:56:09Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-24T19:28:52Z",
-      "region": "EU"
-    },
-    {
-      "id": "cc6aab562c6a5ffe",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Noch ein VW-Dieselprozess - Sechs Angeklagte in Braunschweig",
-      "summary": "Z\u00e4he Aufarbeitung der VW -Dieselaff\u00e4re: Mit sechs angeklagten ehemaligen VW-F\u00fchrungskr\u00e4ften und Mitarbeitern des Autobauers hat der abschlie\u00dfende Prozess zu dem Komplex am Landgericht Braunschweig begonnen. Mehr als elf Jahre nach Aufdeckung der Abgasmanipulationen bedeutet dies aber l\u00e4ngst nicht, dass die juristische Aufkl\u00e4rung des Skandals und der strafrechtlichen Verantwortung kurz vor einem Abschluss steht.",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-noch-vw-dieselprozess-sechs-135236546.html?.tsrc=rss",
-      "published_at": "2026-11-24T13:52:36Z",
-      "tickers": [
-        "VOW3.DE",
-        "GSK.L",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-24T19:28:52Z",
-      "region": "EU"
-    },
-    {
-      "id": "6877285b78d5f559",
-      "source": "yahoo_eu",
-      "title": "Tausende demonstrieren in Emden vor VW-Tarifrunde",
-      "summary": "Vor dem Beginn der Tarifgespr\u00e4che bei Volkswagen haben Tausende Besch\u00e4ftigte und Gewerkschafter in Emden gegen Sparpl\u00e4ne und m\u00f6gliche Werksschlie\u00dfungen bei dem Autobauer protestiert. Nach Angaben der IG Metall zogen rund 4.500 Menschen am Vormittag bei einer Demonstration durch die ostfriesische Seehafenstadt zur Nordseehalle, wo am Mittag die Tarifverhandlungen zwischen IG Metall und Arbeitgeberseite beginnen sollten.",
-      "url": "https://de.finance.yahoo.com/nachrichten/tausende-demonstrieren-emden-vw-tarifrunde-133610536.html?.tsrc=rss",
-      "published_at": "2026-11-24T13:36:10Z",
-      "tickers": [
-        "VOW3.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-24T19:28:52Z",
-      "region": "EU"
-    },
-    {
-      "id": "96f98a367350e144",
-      "source": "yahoo_eu",
-      "title": "Volkswagen pocht auf harte Einschnitte",
-      "summary": "Volkswagen hat vor Beginn der Tarifrunde seine Forderung nach weitreichenden Kostensenkung bekr\u00e4ftigt. \"Uns ist durchaus bewusst: Es ist ein schmerzhafter Schritt. Aber er ist notwendig und er ist unvermeidbar\", sagte VW -Co-Verhandlungsf\u00fchrer Frank Ischner vor dem Verhandlungsstart im ostfriesischen Emden. Die wirtschaftlichen Rahmenbedingungen h\u00e4tten sich gerade in letzter Zeit sp\u00fcrbar und nachhaltig verschlechtert.",
-      "url": "https://de.finance.yahoo.com/nachrichten/volkswagen-pocht-harte-einschnitte-133150446.html?.tsrc=rss",
-      "published_at": "2026-11-24T13:31:50Z",
-      "tickers": [
-        "VOW3.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-24T19:28:52Z",
-      "region": "EU"
-    },
-    {
-      "id": "f8089f900652fe0f",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Adyens Co-Chef und Mitgr\u00fcnder Pieter van der Does geht zum Jahresende",
-      "summary": "Pieter van der Does, Mitgr\u00fcnder des niederl\u00e4ndischen Zahlungsdienstleisters Adyen , wird zum Jahresende als dessen Co-Chef zur\u00fccktreten. Ingo Uytdehaage, der das Unternehmen seit 2023 gemeinsam mit van der Does leitete, \u00fcbernimmt dann allein das Ruder. Der Schritt erfolgt zum 20-j\u00e4hrigen Jubil\u00e4um des Unternehmens, wie Adyen am Montag nach B\u00f6rsenschluss mitteilte. Die Adyen-Aktie zeigte sich von der Personalie wenig bewegt.",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-adyens-co-chef-mitgr%C3%BCnder-115104383.html?.tsrc=rss",
-      "published_at": "2026-11-24T11:51:04Z",
-      "tickers": [
-        "ADYEN.AS",
-        "INGA.AS",
-        "ENI.MI",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "044b11ad89bfcfe8",
-      "source": "eqs_google",
-      "title": "Rechenzentrum Aktien: Vertiv springt um zw\u00f6lf Prozent \u2013 und ein Analyst k\u00fcrzt das Kursziel um 120 Dollar - AktienCheck.de",
-      "summary": "Rechenzentrum Aktien: Vertiv springt um zw\u00f6lf Prozent \u2013 und ein Analyst k\u00fcrzt das Kursziel um 120 Dollar &nbsp;&nbsp; AktienCheck.de",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVFVSdGxTYldsV05jTzllQ0lKNkM0MW5uMzJ4MU4yYzd6NmY3WXZmS2sweTRKaU5KT2V1TF9aWTJzNzhydTBQSmxHb0U4SkdFUVlMMEp0TC1EcTItb2VPdHc5Y0JhMkdOeDM3OXNfRXdqVE1GYkN2MGpiUzBlOUl4SEF3ZEFESW1pME8ycWtDSm02VFowUlpJZ25zTnJTNGctdnBjTGFRbEZUSkw5?oc=5",
-      "published_at": "2026-11-24T11:17:57Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-26T18:22:12Z",
-      "region": "EU"
-    },
-    {
-      "id": "d960b4850043a5ab",
-      "source": "yahoo_eu",
-      "title": "WDH: Adyens Co-Chef und Mitgr\u00fcnder Pieter van der Does geht zum Jahresende",
-      "summary": "(In der bisherigen Version war ein Grammatikfehler im ersten Satz. Dieser wurde entfernt.)",
-      "url": "https://de.finance.yahoo.com/nachrichten/wdh-adyens-co-chef-mitgr%C3%BCnder-110319824.html?.tsrc=rss",
-      "published_at": "2026-11-24T11:03:19Z",
-      "tickers": [
-        "ADYEN.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "c20570d50cba5b58",
-      "source": "yahoo_eu",
-      "title": "Sanofi kauft US-Biotechfirma f\u00fcr 41 Milliarden Dollar",
-      "summary": "Sanofi macht in den USA einen Mega-Deal perfekt. Damit peilt der franz\u00f6sische Pharmakonzern eine st\u00e4rkere Position bei Mitteln gegen seltenen Krankheiten an.",
-      "url": "https://de.finance.yahoo.com/nachrichten/sanofi-kauft-us-biotechfirma-f%C3%BCr-071823610.html?.tsrc=rss",
-      "published_at": "2026-11-24T10:48:17Z",
-      "tickers": [
-        "SAN.PA"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "b753109c20a902a8",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Sanofi will US-Pharmahersteller Insmed f\u00fcr 41 Milliarden Dollar kaufen",
-      "summary": "Der franz\u00f6sische Pharmahersteller Sanofi greift f\u00fcr den Ausbau seines Gesch\u00e4fts mit Medikamenten gegen Atemwegserkrankungen und seltenen Krankheiten tief in die Tasche. F\u00fcr 41 Milliarden US-Dollar (37,6 Mrd Euro) will der Konzern das US-Biotechunternehmen Insmed \u00fcbernehmen. Je Insmed-Aktie w\u00fcrden 175 Dollar in bar geboten, teilte Sanofi am Dienstag in Paris mit. Damit stemmen die Franzosen eine der gr\u00f6\u00dften \u00dcbernahmen in ihrer Geschichte. Es ist zugleich ein gro\u00dfer W",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-sanofi-will-us-pharmahersteller-101032789.html?.tsrc=rss",
-      "published_at": "2026-11-24T10:10:32Z",
-      "tickers": [
-        "SAN.PA",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "97ecced6b22997cd",
-      "source": "eqs_google",
-      "title": "PAUL Tech AG: PAUL Tech AG erh\u00f6ht bestehende Kreditfazilit\u00e4t um EUR 25 Mio. | Ad-hoc - EQS News",
-      "summary": "PAUL Tech AG: PAUL Tech AG erh\u00f6ht bestehende Kreditfazilit\u00e4t um EUR 25 Mio. | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQi1sVjVIN0tTZ0ZPTkFLdjFra0VqaC1sNG96NGZRVGNLVHc4bUtxRkV3VDJHZTM2dXBZMXVtSXBvTnlqajQ4am5kb3piUmhjUG5rd2h5REc2RFEzRTkwUHpyeXgyM1hrMmNER2ktVFlUWC1jaFpEbnd4aFBMdWlQa2Y4NXlSbWVKNkota1NsZTZudDEyUENEaUpJeEVFazZHTS0tMWVVX1pSSWhsMERnUmkzbl9pOEg4NWwwcXJvdlBFZHJlTVNLcXI2bFVKSEFobmJiTUNzYzk0V01aMHBQcUJVeTQtV1JTaUVHSmFxYVhnbnhCeXAxVlhpakZjdw?oc=5",
-      "published_at": "2026-11-24T09:56:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:11Z",
-      "region": "EU"
-    },
-    {
-      "id": "6ad5de5aa3637229",
-      "source": "eqs_google",
-      "title": "PAUL Tech AG: PAUL Tech AG erh\u00f6ht bestehende Kreditfazilit\u00e4t um EUR 25 Mio. | Ad-hoc - EQS News",
-      "summary": "PAUL Tech AG: PAUL Tech AG erh\u00f6ht bestehende Kreditfazilit\u00e4t um EUR 25 Mio. | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVmE0cWFkSVd4WVB0SC1YdGx6Mjg4bVlzQjJTQlZJY19nT0g2Z01tMnEzeS1RWi14WTltRlFPNHRMc3pQNG5OMFIwa2tTQ3hXaUdSUGxXbW5zTG9VQzFxSS13a0NPVlFiTHJIbVdMOUNBRkxHaEpuaEY3eEpYNGJqVktTejJZVTIxYkMzYnZSdWdBSXpfalM4bVNUZzZVLXVGZ085WklfZUhpSTAwZHhuVXo3Z0lRQnBCcmg2YkZhN0l3NnptQnBTRkRObDZVWnM3VXBVbXl0czdBMUExV0M1VF9xbmpZQU9wZGpN?oc=5",
-      "published_at": "2026-11-24T09:56:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:37Z",
-      "region": "EU"
-    },
-    {
-      "id": "1e51a333ed7126ba",
-      "source": "yahoo_eu",
-      "title": "Fed vor \u00fcberraschender Zinswende? \u00d6konomen erwarten gleich 3 Erh\u00f6hungen",
-      "summary": "BNP Paribas zufolge stehen gleich drei Zinserh\u00f6hungen der US-Notenbank Fed bevor.",
-      "url": "https://www.businessinsider.de/wirtschaft/fed-ueberraschende-zinswende-oekonomen-erwarten-gleich-3-zinserhoehungen/9bmz3ev/?.tsrc=rss",
-      "published_at": "2026-11-24T09:46:00Z",
-      "tickers": [
-        "BNP.PA"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:42:16Z",
-      "region": "EU"
-    },
-    {
-      "id": "4241dc2fca02f911",
-      "source": "yahoo_eu",
-      "title": "WDH: Sanofi will US-Pharmahersteller Insmed f\u00fcr 41 Milliarden Dollar kaufen",
-      "summary": "(Ausgefallenes Wort im ersten Absatz, vierter Satz erg\u00e4nzt: Der Kauf soll sich ab Ende rpt Ende 2028 positiv auf das Ergebnis je Aktie von Sanofi auswirken.)",
-      "url": "https://de.finance.yahoo.com/nachrichten/wdh-sanofi-will-us-pharmahersteller-094546897.html?.tsrc=rss",
-      "published_at": "2026-11-24T09:45:46Z",
-      "tickers": [
-        "SAN.PA"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "e9ab150655db402f",
-      "source": "eqs_google",
-      "title": "Aurubis AG: Aurubis erwartet wegen verl\u00e4ngerten Hochlaufs in Richmond f\u00fcr das Gesch\u00e4ftsjahr 2026/27 ein operatives Ergebnis vor Steuern unter der Markterwartung | Ad-hoc - EQS News",
-      "summary": "Aurubis AG: Aurubis erwartet wegen verl\u00e4ngerten Hochlaufs in Richmond f\u00fcr das Gesch\u00e4ftsjahr 2026/27 ein operatives Ergebnis vor Steuern unter der Markterwartung | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOdEl5OUVrVzdMZFltaTBlaFBuLXFMeERFb2QxcURNcTRPeTFPUmFkQzBKd0gzTXdBR3dZY1gyV21hM2pQMXJZTTdnaGtHVGVXMDFtWUtZSy02V0h5UGliNjJRY1ZiYnh5SmtNWFdqaUZEaFJVdzhJbDQ5WVBpZmZ0eDh3X2lpQ08xcFNBWnRkc09NdXczVXg3U1RsTEd2ZzlDSHprbUI4U0Y2RzE4d2p3Q193TmRvdy1KdkUyRVVUODlqWE16aXRkVXZ2a1BISGR2b0wzX0dYMUZFc2IxbXdMb0xWYlZBdmJXRm9lZ194VHNEWm14V3EzZmxrck5YZjNWQnVxMXNWOXFIMW40YzBXWlg3NlZZY3pHeUxyV0ZUamsta1ZGb2N4dUhETmc4c0ZHVkMyRmtOakRtX2tTWTNBRGVmbkVBd2t0YkhDcUFmNThRZnVFVXB0aVcxN1ljSzg?oc=5",
-      "published_at": "2026-11-24T09:34:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-26T18:22:11Z",
-      "region": "EU"
-    },
-    {
-      "id": "ae93b9895465c17f",
-      "source": "yahoo_eu",
-      "title": "IPO: B\u00f6rsenreife von BASF-Agrarsparte r\u00fcckt n\u00e4her",
-      "summary": "Der weltgr\u00f6\u00dfte Chemiekonzern BASF h\u00e4lt an seinen B\u00f6rsenpl\u00e4nen f\u00fcr das Agrargesch\u00e4ft fest. Die \u00dcberf\u00fchrung des Gesch\u00e4fts in eigenst\u00e4ndige Gesellschaften sei weitgehend abgeschlossen, hie\u00df es am Dienstag bei einer Investorenveranstaltung in Ludwigshafen. Die B\u00f6rsenreife soll bis Mitte 2027 erreicht werden. Den Angaben zufolge hat die Sparte in den kommenden 15 Jahren ein Bruttoumsatz-Potenzial von in der Spitze 15 Milliarden Euro.",
-      "url": "https://de.finance.yahoo.com/nachrichten/ipo-b%C3%B6rsenreife-basf-agrarsparte-r%C3%BCckt-084252262.html?.tsrc=rss",
-      "published_at": "2026-11-24T08:42:52Z",
-      "tickers": [
-        "BAS.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "49cc0f8254bb86e9",
-      "source": "eqs_google",
-      "title": "RWE Aktie: Analyst hebt Rating auf Outperform und Kursziel auf 75,60 Euro - Goldesel.de",
-      "summary": "RWE Aktie: Analyst hebt Rating auf Outperform und Kursziel auf 75,60 Euro &nbsp;&nbsp; Goldesel.de",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYlhIZXpFWDRuVjRPLThTaGJFdDF2WHp1eG91TzM2VWxNUzFteWE5eERleTJncnhlTEViNVhJSUlxQU5DTEdvcjRmTVREMUZYa0ZNZlRmUWhVcTN5NHBPdFltT1ZlVFB3NHVVdlBEZUV5YUxwS0lWYm9CQ0I3YkNxSHFyZ0RLVktTNGx4Nmg3V2Mycm9mX2F1U1pud25LREVHUkRNSmJB?oc=5",
-      "published_at": "2026-11-24T08:09:00Z",
-      "tickers": [
-        "RWE.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:02:58Z",
-      "region": "EU"
-    },
-    {
-      "id": "e83b25f38d5f3a05",
-      "source": "yahoo_eu",
-      "title": "ABB unterst\u00fctzt die Skalierung industrieller KI mit dem weltweit ersten Motor mit integrierter Intelligenz",
-      "summary": "ABB hat mit Intelleqt\u2122 heute den weltweit ersten Niederspannungsmotor mit werkseitig integrierter Intelligenz vorgestellt, der ab der ersten Umdrehung operative Echtzeit-Einblicke liefert. Dank einer offenen Architektur erm\u00f6glicht er Kunden branchen\u00fcbergreifend die Anbindung von Motordaten an ihre bestehenden digitalen Plattformen bei vollst\u00e4ndiger Datenhoheit. Durch die Bereitstellung von Maschinenintelligenz mittels einer Plug-and-Play-L\u00f6sung unterst\u00fctzt Intelleqt\u2122 Unternehmen beim Aufbau der",
-      "url": "https://de.finance.yahoo.com/nachrichten/abb-unterst%C3%BCtzt-skalierung-industrieller-ki-080100896.html?.tsrc=rss",
-      "published_at": "2026-11-24T08:01:00Z",
-      "tickers": [
-        "ENI.MI",
-        "ABBN.SW"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
-      "region": "EU"
-    },
-    {
-      "id": "d3a1e1958c2d723d",
-      "source": "yahoo_eu",
-      "title": "Norsk Hydro: Deutsche Bank r\u00e4t nach schwachem Jahr zum Kauf \u2013 Ziel 86 Kronen",
-      "summary": "Investing.com \u2013 Kursziel gesenkt, Votum angehoben: Die Deutsche Bank traut dem norwegischen Aluminiumhersteller Norsk Hydro (OL:NHY) wieder mehr zu und stuft die Aktie von \u201eHold\u201c auf \u201eBuy\u201c hoch. Nach den deutlichen K\u00fcrzungen der Konsenssch\u00e4tzungen sehen die Analysten einen Gro\u00dfteil der Abw\u00e4rtsrisiken bereits im Kurs eingepreist, und gemessen am aktuellen Niveau bleibt rund ein Drittel Luft nach oben.",
-      "url": "https://de.finance.yahoo.com/nachrichten/norsk-hydro-deutsche-bank-r%C3%A4t-075403294.html?.tsrc=rss",
-      "published_at": "2026-11-24T07:54:03Z",
-      "tickers": [
-        "DBK.DE",
-        "RWE.DE",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-12-02T06:03:01Z",
-      "region": "EU"
-    },
-    {
-      "id": "736a064f523f4635",
-      "source": "yahoo_eu",
-      "title": "Sanofi \u00fcbernimmt Insmed f\u00fcr 41 Milliarden US-Dollar und setzt auf Atemwegsmedikamente",
-      "summary": "Investing.com - Barzahlung statt Aktientausch: Sanofi \u00fcbernimmt das US-Biopharmaunternehmen Insmed f\u00fcr rund 41 Milliarden US-Dollar und holt sich damit zwei bereits vermarktete Atemwegsmedikamente samt weit fortgeschrittener Pipeline ins Haus. F\u00fcr Insmed-Aktion\u00e4re zahlt sich die Geduld aus, denn der Preis liegt deutlich \u00fcber dem Kurs von vor den ersten \u00dcbernahmeberichten.",
-      "url": "https://de.finance.yahoo.com/nachrichten/sanofi-%C3%BCbernimmt-insmed-f%C3%BCr-41-071944621.html?.tsrc=rss",
-      "published_at": "2026-11-24T07:19:44Z",
-      "tickers": [
-        "SAN.PA",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-30T21:16:45Z",
-      "region": "EU"
-    },
-    {
-      "id": "823f5c9324f01b82",
-      "source": "yahoo_eu",
-      "title": "Sanofi will US-Pharmahersteller Insmed f\u00fcr 41 Milliarden Dollar kaufen",
-      "summary": "Der Pharmahersteller Sanofi will das US-Biotechunternehmen Insmed \u00fcbernehmen. Die Franzosen bieten 175 Dollar je Aktie. Dies entspreche einer Unternehmensbewertung von rund 41 Milliarden Dollar (37,6 Mrd Euro), die in bar gezahlt w\u00fcrden, teilte Sanofi am Dienstag in Paris mit. Der Kauf soll sich ab 2028 positiv auf das Ergebnis je Aktie von Sanofi auswirken. Ger\u00fcchte \u00fcber einen bevorstehenden Kauf hatte es bereits in der vergangenen Woche gegeben.",
-      "url": "https://de.finance.yahoo.com/nachrichten/sanofi-will-us-pharmahersteller-insmed-070641614.html?.tsrc=rss",
-      "published_at": "2026-11-24T07:06:41Z",
-      "tickers": [
-        "SAN.PA"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:22Z",
-      "region": "EU"
-    },
-    {
-      "id": "d2480215d2b47c7a",
-      "source": "eqs_google",
-      "title": "REINET INVESTMENTS S.C.A. SHARE BUYBACK PROGRAMME \u2013 UPDATE 24 November 2026 | Ad-hoc - EQS News",
-      "summary": "REINET INVESTMENTS S.C.A. SHARE BUYBACK PROGRAMME \u2013 UPDATE 24 November 2026 | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVXNPa3ZaWlZMMENPdHpGbG85TjFYOGtmdjB6SDE3VGYxYmhfdXEwYXhraENOVHZhQWdxSUh0RnV5eW9qbDFaMjJmSnBBMlNXb1NuQU13elRGbFB3TVY5Yno2ZnEwS0k4UlJyaFJ4b2Z6dTBzcDNmQnpFRWtFUGhNT2lMSTk1ZXBQRlFvY1J3aTlYa3R2Yk91NXNMdm54aUN0bTVXMUM0T3ltNnhIMFQ4NWJkSE9UOFIzT3NSMXdpZk4wNTE1M2UwZW9pZFlWdWtQeDg4N3Z0d3JCX3pzU1owalAzRQ?oc=5",
-      "published_at": "2026-11-24T06:23:11Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "87c2fd235a18d90e",
-      "source": "yahoo_eu",
-      "title": "Europas Automarkt +3,4 %: BMW w\u00e4chst, VW und Stellantis schw\u00e4cheln, China legt zu",
-      "summary": "Investing.com \u2013 Elektro- und Hybridautos treiben Europas Automarkt an, doch von der Belebung profitieren die Hersteller sehr unterschiedlich. W\u00e4hrend BMW im Oktober zulegte und Tesla kr\u00e4ftig aufholte, bauten chinesische Anbieter ihren Marktanteil weiter aus.",
-      "url": "https://de.finance.yahoo.com/nachrichten/europas-automarkt-3-4-bmw-055350559.html?.tsrc=rss",
-      "published_at": "2026-11-24T05:53:50Z",
-      "tickers": [
-        "BMW.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:42:17Z",
-      "region": "EU"
-    },
-    {
-      "id": "412c3c1420a169ef",
-      "source": "eqs_google",
-      "title": "Jungfraubahn Holding AG: Jungfraubahn Holding AG unterbreitet ein \u00f6ffentliches Kaufangebot f\u00fcr alle Aktien der Schilthornbahn AG | Ad-hoc - EQS News",
-      "summary": "Jungfraubahn Holding AG: Jungfraubahn Holding AG unterbreitet ein \u00f6ffentliches Kaufangebot f\u00fcr alle Aktien der Schilthornbahn AG | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQWWxyb2VRLVR3Y0cta2hfVnVOTmgzV2hZNXQ4OWlqMnZTUlhmQ0NOVHc2NC00THJiOUZxWXFINzhBR3JSN09GSU95T1pMN1MyM1JKd1JjMVl2Tml6NEc4ZUE2OHFXbEpVRkhlcjh4eVhGV3pzbUlaakhpTVB1ZThsd205WVEyWHVubmpJcGZWVEtyVTlzaG5PejRCR21BU055RW8tTU13Q3Fjbms0a1NESTZWMC1qNTZhR19rX1lwc1VfZTF2UWVCMFVZYkRZd280YVdkNDFsUmNnZlE2UVZXZENzeWl5TExKaVh6aVpRRlVKUkVWQXBibVE2TWV5Z2FTbzNYMGQtRnBObTNvcDk0UUEzNDNRSERaTGxVLTcta3IydWU3SldULWpzY2ROak1XVFpTaEtEa1BsSkdIV0dnR1RHaVFOeFhhdlNBWFNFNURDMENaM050ZnR3?oc=5",
-      "published_at": "2026-11-24T05:33:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:17Z",
-      "region": "EU"
-    },
-    {
-      "id": "29de937c1135db19",
-      "source": "eqs_google",
-      "title": "Jungfraubahn Holding AG: Jungfraubahn Holding AG unterbreitet ein \u00f6ffentliches Kaufangebot f\u00fcr alle Aktien der Schilthornbahn AG | Ad-hoc - EQS News",
-      "summary": "Jungfraubahn Holding AG: Jungfraubahn Holding AG unterbreitet ein \u00f6ffentliches Kaufangebot f\u00fcr alle Aktien der Schilthornbahn AG | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNbnZvYUlxQVFnTUtkRUVJNzVGTnNKUDFfT0JiQ0xqeXBvVk9aYTJzS1JnVi1xN0QxQTVKZzBfdUh4NjRlM2VtM0swWmxhR3NSdXpGRVFnN3p5aXc3SGlZcEpNcl9TTjZPSktBYWkwWDBMOFR0RGhLcHRtT3F6OVlEaWlnT191Y2lBLUVpM3YwZUpRRGhIengtU2pWWXVLT3VxMEJnZU94dGNMd0d0VW5IbW00SG1FcHFGaHoxRVhIN1ZSODkzUmRQbzlfYlJIbkFVNUNaM0NQYmF3TnRNRWtDbHdwbks5cEl5SGF2b18wZXFRVUUxaUphcG5abEg1N0VlaEcwTzBpTkVSYXdZeXBaWURlX21BaXJ6RHR4bHJ0eEpBZGhtbUNuWGVibFlzUDhmZExZ?oc=5",
-      "published_at": "2026-11-24T05:33:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "928c5b67aaa45895",
-      "source": "yahoo_eu",
-      "title": "ING Deutschland f\u00fchrt Kreditkarte ein - aber nicht f\u00fcr alle",
-      "summary": "Vorstandschef Stoy hat das Thema schon im vergangenen Jahr \u00abganz dick\u00bb auf seine To-do-Liste geschrieben. Nun liefert die Direktbank. Alle Kunden wird die ING-Kreditkarte aber nicht gl\u00fccklich machen.",
-      "url": "https://de.finance.yahoo.com/nachrichten/ing-deutschland-f%C3%BChrt-kreditkarte-f%C3%BCr-050005435.html?.tsrc=rss",
-      "published_at": "2026-11-24T05:00:05Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:00Z",
-      "region": "EU"
-    },
-    {
-      "id": "1aa0f9ac720c94be",
-      "source": "yahoo_eu",
-      "title": "ANALYSE-FLASH: JPMorgan bel\u00e4sst Adyen auf 'Overweight' - Ziel 1160 Euro",
-      "summary": "Die US-Bank JPMorgan hat die Einstufung f\u00fcr Adyen auf \"Overweight\" mit einem Kursziel von 1160 Euro belassen. Analyst Sandeep Deshpande rechnet laut einem am Montagabend vorliegenden Kommentar nicht mit wesentlichen Strategie-\u00c4nderungen aufgrund des angek\u00fcndigten R\u00fcckzugs von Mitgr\u00fcnder und Co-Vorstandschef (CEO) Pieter van der Does, da Co-CEO Ingo Uytdehaage dann die alleinige Vorstandsposition \u00fcbernehme. Dennoch verwies Deshpande darauf, dass viele Investoren seit Herbst 2025 vo",
-      "url": "https://de.finance.yahoo.com/nachrichten/analyse-flash-jpmorgan-bel%C3%A4sst-adyen-212002467.html?.tsrc=rss",
-      "published_at": "2026-11-23T21:20:02Z",
-      "tickers": [
-        "ADYEN.AS",
-        "RWE.DE",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "bf7cb9bdc6a6cece",
-      "source": "yahoo_eu",
-      "title": "Eli Lilly sieht Onkologie nach Adipositas-Boom als n\u00e4chste zentrale Wachstumss\u00e4ule",
-      "summary": "Investing.com - Eli Lilly & Co. hat die Krebstherapie als n\u00e4chste gro\u00dfe Wachstumschance nach den Erfolgen im Markt f\u00fcr Adipositas-Medikamente ausgemacht. Dies erkl\u00e4rte Jake Van Naarden, Leiter der Bereiche Business Development und Onkologie des Unternehmens.",
-      "url": "https://de.finance.yahoo.com/nachrichten/eli-lilly-sieht-onkologie-adipositas-203928730.html?.tsrc=rss",
-      "published_at": "2026-11-23T20:39:28Z",
-      "tickers": [
-        "RO.SW",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
-      "region": "EU"
-    },
-    {
-      "id": "b4ed706e4ea18eb0",
-      "source": "yahoo_eu",
-      "title": "Adyen: Co-CEO Pieter van der Does tritt zum Jahresende ab \u2013 Ingo Uytdehaage \u00fcbernimmt alleinige F\u00fchrung",
-      "summary": "Investing.com - Adyen NV (AS:ADYEN) gab am Montag nach europ\u00e4ischem B\u00f6rsenschluss bekannt, dass Mitgr\u00fcnder Pieter van der Does zum Jahresende von seiner Position als Co-Chief Executive Officer zur\u00fccktreten und damit einen mehrj\u00e4hrigen Nachfolgeplan abschlie\u00dfen wird. Ingo Uytdehaage, der seit 2023 gemeinsam mit van der Does als Co-CEO fungiert, \u00fcbernimmt mit Wirkung zum 1. Januar 2027 die alleinige F\u00fchrung des in Amsterdam ans\u00e4ssigen Zahlungsdienstleisters.",
-      "url": "https://de.finance.yahoo.com/nachrichten/adyen-co-ceo-pieter-van-203337948.html?.tsrc=rss",
-      "published_at": "2026-11-23T20:33:37Z",
-      "tickers": [
-        "ADYEN.AS",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "54c415bf933f6dae",
-      "source": "wso_nachrichten",
-      "title": "Aktie im Fokus: Springer Nature verliert 4,12 % bei Aktienplatzierung durch Gro\u00dfaktion\u00e4r",
-      "summary": "Springer Nature gibt um 4,12 % nach, w\u00e4hrend der SDAX um 3,00 % zulegt.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737146-aktie-fokus-springer-nature-verliert-4-12-aktienplatzierung-grossaktionaer",
-      "published_at": "2026-11-23T20:00:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "0afbb4deb0cf1cee",
-      "source": "wso_nachrichten",
-      "title": "Devisen: Euro mit unter 1,09 US-Dollar im US-Handelsverlauf weiter schwach",
-      "summary": "NEW YORK (dpa-AFX) - Der Kurs des Euro hat sich am Montag im US-Handelsverlauf nur minimal erholt. Zuvor hatte die R\u00fcckkehr von Jensen Huang auf den Chefposten des US-Chipherstellers Nvidia dem US-Dollar Auftrieb gegeben und im Umkehrschluss die Gemeinschaftsw\u00e4hrung belastet. Rund eine Stunde vor dem B\u00f6rsenschluss an der Wall Street wurde der Euro zu 1,0897 Dollar gehandelt. Am Morgen hatte",
-      "url": "https://www.wallstreet-online.de/nachricht/21737143-devisen-euro-1-09-us-dollar-us-handelsverlauf-schwach",
-      "published_at": "2026-11-23T19:55:38Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "a306c766f02241f5",
-      "source": "wso_nachrichten",
-      "title": "ROUNDUP 4/Nach Trump-Eingreifen: Nvidia holt Firmenchef Huang zur\u00fcck",
-      "summary": "(Neu: Hintergrund, Anh\u00f6rung, Begr\u00fc\u00dfung Huangs, Kongress-Ermittlungen) SANTA CLARA (dpa-AFX) - Auf ein Nvidia -Beben folgt das n\u00e4chste: Der Chip-Riese Nvidia hat in einer \u00fcberraschenden Kehrtwende seinen erst vor zehn Tagen abgetretenen Mitgr\u00fcnder Jensen Huang an die Spitze zur\u00fcckgeholt. Damit fruchtete eine Kampagne von Verb\u00fcndeten des 63-j\u00e4hrigen Firmenpatriarchen und Pr\u00e4sident Donald",
-      "url": "https://www.wallstreet-online.de/nachricht/21737125-roundup-4-nach-trump-eingreifen-nvidia-holt-firmenchef-huang",
-      "published_at": "2026-11-23T19:47:21Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "f637ce51904a569e",
-      "source": "wso_nachrichten",
-      "title": "Huthi-Miliz: Tote bei saudischen Luftangriffen im Jemen",
-      "summary": "ADEN (dpa-AFX) - Bei mehreren Luftangriffen Saudi-Arabiens im Jemen sind nach Angaben der pro-iranischen Huthi-Miliz 25 Zivilisten get\u00f6tet oder verletzt worden. Der Feind habe in der Provinz Lahdsch einen Bus und Zivilfahrzeuge angegriffen, berichtete die von der Huthi kontrollierte Nachrichtenagentur Saba unter Berufung auf das Gesundheitsministerium der Miliz. Aus Saudi-Arabien gab es zun\u00e4chst",
-      "url": "https://www.wallstreet-online.de/nachricht/21737113-huthi-miliz-tote-saudischen-luftangriffen-jemen",
-      "published_at": "2026-11-23T19:43:33Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "55cfeaf96f68ec14",
-      "source": "yahoo_eu",
-      "title": "Adyens Co-Chef und Mitgr\u00fcnder Pieter van der Does geht zum Jahresende",
-      "summary": "Der Mitgr\u00fcnder des niederl\u00e4ndischen Zahlungsdienstleister Adyen , Pieter van der Does, wird zum Jahresende als Co-Chef zur\u00fccktreten. Ingo Uytdehaage, der das Unternehmen seit 2023 gemeinsam mit van der Does leitet, \u00fcbernimmt dann das Ruder allein, wie Adyen am Montag nach B\u00f6rsenschluss mitteilte. \"Nach 20 Jahren ist dies f\u00fcr mich der richtige Zeitpunkt, um mit einem positiven Gef\u00fchl und einer sehr guten Bilanz zur\u00fcckzutreten\", sagt van der Does, der Adyen 2006 mitger\u00fcndet hatte. De",
-      "url": "https://de.finance.yahoo.com/nachrichten/adyens-co-chef-mitgr%C3%BCnder-pieter-194303199.html?.tsrc=rss",
-      "published_at": "2026-11-23T19:43:03Z",
-      "tickers": [
-        "ADYEN.AS",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-25T18:37:26Z",
-      "region": "EU"
-    },
-    {
-      "id": "1e61736602d6a83f",
-      "source": "wso_nachrichten",
-      "title": "Adyens Co-Chef und Mitgr\u00fcnder Pieter van der Does geht zum Jahresende",
-      "summary": "AMSTERDAM (dpa-AFX) - Der Mitgr\u00fcnder des niederl\u00e4ndischen Zahlungsdienstleister Adyen , Pieter van der Does, wird zum Jahresende als Co-Chef zur\u00fccktreten. Ingo Uytdehaage, der das Unternehmen seit 2023 gemeinsam mit van der Does leitet, \u00fcbernimmt dann das Ruder allein, wie Adyen am Montag nach B\u00f6rsenschluss mitteilte. \"Nach 20 Jahren ist dies f\u00fcr mich der richtige Zeitpunkt, um mit einem",
-      "url": "https://www.wallstreet-online.de/nachricht/21737110-adyens-co-chef-mitgruender-pieter-van-does-jahresende",
-      "published_at": "2026-11-23T19:43:02Z",
-      "tickers": [
-        "ADYEN.AS",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "13909780c7b688e5",
-      "source": "wso_nachrichten",
-      "title": "Hop-on, Inc. (OTCID: HPNN) Launches Digitalage News Public Beta; AI-Assisted Pipeline Identifies 244,580 News Items for Assessment in 48 Hours",
-      "summary": "Digitalage introduces a new approach to fact-driven journalism, combining large-scale information discovery, deep content analysis, automated verification and expanding capabilities for video, citizen journalism and enterprise media licensing. &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21737116-hop-on-inc-otcid-hpnn-launches-digitalage-news-public-beta-ai-assisted-pipeline-identifies-244-580-news-items-for-assessment-48-hours",
-      "published_at": "2026-11-23T19:40:00Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "b6c79f6858202d0f",
-      "source": "wso_nachrichten",
-      "title": "Molasses Market Size to Reach $11.8 Billion by 2031 as Feed, Biofuel, and Clean-Label Applications Drive Demand - Mordor Intelligence",
-      "summary": "Growing livestock nutrition requirements, beet-based bioethanol production, and demand for natural sweeteners are expanding molasses applications. HYDERABAD, India, Nov. 23, 2026 /PRNewswire/ -- According to Mordor Intelligence, the molasses market&nbsp;size is projected to grow from $9.4 billion in 2026&nbsp;to reach $11.8 billion by 2031, registering a CAGR of 4.66% during 2026\u20132031.&nbsp;Demand",
-      "url": "https://www.wallstreet-online.de/nachricht/21737098-molasses-market-size-to-reach-11-8-billion-by-2031-as-feed-biofuel-and-clean-label-applications-drive-demand-mordor-intelligence",
-      "published_at": "2026-11-23T19:32:00Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "d226d95e141fa38b",
-      "source": "wso_nachrichten",
-      "title": "SILVERSEA EXTENDS ITS RIVIERA POOL AND DINING CONCEPT TO SILVER DAWN FOLLOWING DRY DOCK",
-      "summary": "Silver Dawn also debuts a pickleball court, golf putting area, and hitting bay, enhancing the guest experience on board &nbsp;&nbsp; MIAMI, Nov. 23, 2026 /PRNewswire/ -- Silversea, the leading experiential luxury and expedition travel brand, has unveiled a series of enhancements on board Silver Dawn, set to return to service on November 25, 2026, with the addition of Riviera, a new poolside",
-      "url": "https://www.wallstreet-online.de/nachricht/21737095-silversea-extends-its-riviera-pool-and-dining-concept-to-silver-dawn-following-dry-dock",
-      "published_at": "2026-11-23T19:32:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "65464fed37a19634",
-      "source": "wso_nachrichten",
-      "title": "Huang: Werde beim zweiten Mal besserer Chef sein",
-      "summary": "SANTA CLARA (dpa-AFX) - Der alte und neue Nvidia -Chef Jensen Huang hat sich nach seiner \u00fcberraschenden R\u00fcckkehr an die Firmenspitze von Mitarbeitern im Hauptquartier des Chip-Konzerns feiern lassen. Auf einem vom Wirtschaftssender CNBC gezeigten Video war zu sehen, wie Dutzende Besch\u00e4ftigte Beifall klatschen, zudem sind \"Jensen\"-Rufe zu h\u00f6ren. Huang, der seine typische schwarze Lederjacke",
-      "url": "https://www.wallstreet-online.de/nachricht/21737092-huang-zweiten-besserer-chef",
-      "published_at": "2026-11-23T19:31:24Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "35d744be0357acd0",
-      "source": "wso_nachrichten",
-      "title": "Warnung an die Notenbank: Bill Ackman: Fed, ihr macht einen gewaltigen Fehler!",
-      "summary": "Der milliardenschwere Investor Bill Ackman warnt, dass die Federal Reserve bei ihrer Sitzung am 9. Dezember Gefahr laufen w\u00fcrde, \"einen weiteren Fehler\" zu begehen.",
-      "url": "https://www.wallstreet-online.de/nachricht/21735580-warnung-notenbank-bill-ackman-fed-gewaltigen-fehler",
-      "published_at": "2026-11-23T19:30:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "33d80e1c78f090ac",
-      "source": "wso_nachrichten",
-      "title": "EQS-PVR: Adtran Holdings, Inc.: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
-      "summary": "EQS Voting Rights Announcement: Adtran Holdings, Inc. Adtran Holdings, Inc.: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution 23.11.2026 / 20:24 CET/CEST Dissemination of a Voting Rights Announcement transmitted by EQS News - a service of EQS Group. The",
-      "url": "https://www.wallstreet-online.de/nachricht/21737083-eqs-pvr-adtran-holdings-inc-release-according-to-article-40-section-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution",
-      "published_at": "2026-11-23T19:24:41Z",
-      "tickers": [
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "3f6446276702e4ca",
-      "source": "wso_nachrichten",
-      "title": "Marktgefl\u00fcster: Bananenrepublik: Trump will mit Huang KI-Blase retten - vergeblich!",
-      "summary": "Aber die KI-Blase ist nicht durch den Abgang von Jensen Huang von Nvidia geplatzt: das war der Ausl\u00f6ser, aber nicht der Grund f\u00fcr das Platzen der Blase, so wenig wie die Pleite von Lehman Brothers nur der Ausl\u00f6ser, aber",
-      "url": "https://www.wallstreet-online.de/nachricht/21737062-marktgefluester-bananenrepublik-trump-huang-ki-blase-retten-vergeblich",
-      "published_at": "2026-11-23T19:15:00Z",
-      "tickers": [
-        "ENI.MI"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "798dbae7c25e8213",
-      "source": "wso_nachrichten",
-      "title": "BVB mit Guirassy gegen Arsenal? Kovac gibt ein Update",
-      "summary": "LONDON (dpa-AFX) - Borussia Dortmunds Trainer Niko Kovac kann im Champions-League-Spiel beim FC Arsenal wieder auf St\u00fcrmer Serhou Guirassy und Mittelfeldmann Carney Chukwuemeka bauen. Beide waren zuletzt ausgefallen. \"Serhou beziehungsweise Carney haben heute das erste Mal mit der Mannschaft trainiert\", sagte der 55-J\u00e4hrige in London. \"F\u00fcr das morgige Spiel sind sie bereit und auch im Kader.\"",
-      "url": "https://www.wallstreet-online.de/nachricht/21737050-bvb-guirassy-arsenal-kovac-update",
-      "published_at": "2026-11-23T19:08:37Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "11e8ebda29720ab3",
-      "source": "wso_nachrichten",
-      "title": "Gossan Resources Announces Increase in Size of Offering",
-      "summary": "Winnipeg, Manitoba--(Newsfile Corp. - November 23, 2026) - Gossan Resources Limited (TSXV: GSS) (FSE: GSR)&nbsp;(XETRA: GSR)&nbsp;(the \"Company\" or \"Gossan\") is pleased to announce an increase in the size of its non-brokered private placement announced on October 13, 2026, from gross proceeds of up to $500,000 to up to $624,600 (the \"Offering\"). The Company intends to use the gross proceeds for",
-      "url": "https://www.wallstreet-online.de/nachricht/21737053-gossan-resources-announces-increase-size-of-offering",
-      "published_at": "2026-11-23T19:06:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "a6bda99188fde0a8",
-      "source": "wso_nachrichten",
-      "title": "JEFFERIES stuft Adyen auf 'Buy'",
-      "summary": "NEW YORK (dpa-AFX Analyser) - Das Analysehaus Jefferies hat die Einstufung f\u00fcr Adyen auf \"Buy\" mit einem Kursziel von 1077 Euro belassen. Analyst Hannes Leitner verwies in einer am Montag vorliegenden Studie darauf, dass sich Mitgr\u00fcnder und Co-Vorstandschef Pieter van der Does bis Jahresende aus dem operativen Gesch\u00e4ft zur\u00fcckzieht. Da der bisherige andere Co-CEO Ingo Uytdehaage die alleinige Chefposition",
-      "url": "https://www.wallstreet-online.de/nachricht/21737131-jefferies-stuft-adyen-buy",
-      "published_at": "2026-11-23T19:02:51Z",
-      "tickers": [
-        "ADYEN.AS",
-        "INGA.AS",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "4780fbff43bdd4d3",
-      "source": "wso_nachrichten",
-      "title": "RBC stuft Nutrien auf 'Outperform'",
-      "summary": "NEW YORK (dpa-AFX Analyser) - Die kanadische Bank RBC hat die Einstufung f\u00fcr Nutrien auf \"Outperform\" mit einem Kursziel von 85 US-Dollar belassen. Analyst Andrew Wong verwies in einer am Montag vorliegenden Studie zu D\u00fcngemittelherstellern auf deren schw\u00e4chelnde Aktienkurse. Er begr\u00fcndete dies mit einer allgemeinen Marktschw\u00e4che, aber auch mit einer verhaltenen saisonalen Nachfrage./ck/mis Ver\u00f6ffentlichung",
-      "url": "https://www.wallstreet-online.de/nachricht/21737128-rbc-stuft-nutrien-outperform",
-      "published_at": "2026-11-23T19:01:53Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "883cbbe7b0e52e96",
-      "source": "wso_nachrichten",
-      "title": "Aktien New York: Huangs R\u00fcckkehr als Nvidia-Chef sorgt f\u00fcr starke B\u00f6rsenerholung",
-      "summary": "NEW YORK (dpa-AFX) - Die \u00fcberraschende R\u00fcckkehr von Jensen Huang als Vorstandschef von Nvidia hat am Montag Euphorie an den US-B\u00f6rsen ausgel\u00f6st. Vor allem die technologielastige Nasdaq, die seit Bekanntwerden der Aff\u00e4re Huangs mit einer mutma\u00dflichen chinesischen Spionin schwer unter Druck geraten war, erholte sich wieder deutlich. Rund zwei Stunden vor dem B\u00f6rsenschluss ging es f\u00fcr den",
-      "url": "https://www.wallstreet-online.de/nachricht/21737041-aktien-new-york-huangs-rueckkehr-nvidia-chef-sorgt-starke-boersenerholung",
-      "published_at": "2026-11-23T19:01:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "e4929ac5419e3bd1",
-      "source": "wso_nachrichten",
-      "title": "SMX Is Taking AI From Artificial to Industrial",
-      "summary": "With its new Scientific Intelligence platform, SMX is combining artificial intelligence, molecular technology and industrial expertise to explore a new era of material innovation. NEW YORK CITY, NY / ACCESS Newswire / November 23, 2026 / The &hellip;",
-      "url": "https://www.wallstreet-online.de/nachricht/21737032-smx-is-taking-ai-from-artificial-to-industrial",
-      "published_at": "2026-11-23T19:00:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "8f479b9becb1f775",
-      "source": "wso_nachrichten",
-      "title": "Aktie im Rampenlicht: SELLAS Life Sciences Group dreht ins Minus und verliert 5,41 %",
-      "summary": "SELLAS Life Sciences Group gibt um 5,41 % nach, bleibt auf Wochensicht aber mit 70,98 % im Plus.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737029-aktie-rampenlicht-sellas-life-sciences-group-dreht-minus-verliert-5-41",
-      "published_at": "2026-11-23T19:00:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "1fbef657e7168889",
-      "source": "wso_nachrichten",
-      "title": "B\u00f6rsen Update: B\u00f6rsen Update USA - 23.11. - US Tech 100 stark +6,55&nbsp;%",
-      "summary": "Im Verlauf des Handelstages zeigen die amerikanischen Indizes ein sehr freundliches Bild.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737026-boersen-update-boersen-update-usa-23-11-us-tech-100-stark-6-55",
-      "published_at": "2026-11-23T19:00:00Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "8a325add68ab4951",
-      "source": "wso_nachrichten",
-      "title": "Experte bleibt bullish: Nach dem Tech-Beben: Warum Acatis-Stratege Ri\u00dfe jetzt zukaufen will",
-      "summary": "Der Ausverkauf bei Technologieaktien nahm vergangenen Woche Fahrt auf. F\u00fcr Stefan Ri\u00dfe, Kapitalmarktstratege bei Acatis Investment, ist das kein Grund zur Flucht.",
-      "url": "https://www.wallstreet-online.de/nachricht/21735784-experte-bleibt-bullish-tech-beben-acatis-stratege-risse-zukaufen",
-      "published_at": "2026-11-23T19:00:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "8e2e72ea0449e347",
-      "source": "wso_nachrichten",
-      "title": "BBW EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Build-A-Bear Workshop (BBW) Investors of Securities Class Action Lawsuit Deadline on January 19, 2027",
-      "summary": "Faruqi & Faruqi, LLP Securities Litigation Partner James (Josh) Wilson Encourages Investors Who Suffered Losses In Build-A-Bear Workshop To Contact Him Directly To Discuss Their Options If you purchased or acquired securities in Build-A-Bear Workshop between May 28, 2026 and August 26, 2026 and would like to discuss your legal rights, call Faruqi & Faruqi partner Josh Wilson directly at 877-247-4292",
-      "url": "https://www.wallstreet-online.de/nachricht/21737035-bbw-equity-action-reminder-faruqi-faruqi-llp-reminds-build-a-bear-workshop-bbw-investors-of-securities-class-action-lawsuit-deadline-on-january-19-2027",
-      "published_at": "2026-11-23T18:57:00Z",
-      "tickers": [
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "shareholder_alert",
-      "direction": "bearish",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "28cfca550b943627",
-      "source": "wso_nachrichten",
-      "title": "Sirma Group Holding Releases 9-Month 2026 Interim Results",
-      "summary": "Sirma Group gained momentum in the first nine months of 2026, combining double-digit revenue and profit growth with stronger margins and an Australian acquisition.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737011-sirma-group-holding-releases-9-month-2026-interim-results",
-      "published_at": "2026-11-23T18:48:31Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "mna",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "mna",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "f86a1a995782e274",
-      "source": "wso_nachrichten",
-      "title": "Centrotherm Photovoltaics: Gro\u00dfauftrag \u2013 Prognose f\u00fcr 2026 angehoben",
-      "summary": "Ein Gro\u00dfauftrag und fr\u00fchere Projektabnahmen geben centrotherm R\u00fcckenwind: Der Anlagenbauer hebt seine Prognosen f\u00fcr Auftragseingang, Gesamtleistung und EBITDA 2026 an.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737008-centrotherm-photovoltaics-grossauftrag-prognose-2026-angehoben",
-      "published_at": "2026-11-23T18:48:05Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "contract",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "contract",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "8f11d402ebe428e1",
-      "source": "wso_nachrichten",
-      "title": "Instant Group AG: Jedes zehnte Unternehmen geht so an die B\u00f6rse",
-      "summary": "Es muss nicht der klassische IPO sein: Rund jedes zehnte erfasste Unternehmen beim Deutschen Eigenkapitalforum 2026 kam \u00fcber Mantel-, SPAC- oder Reverse-Transaktionen an die B\u00f6rse.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737005-instant-group-ag-zehnte-unternehmen-boerse",
-      "published_at": "2026-11-23T18:47:37Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "4a05f8219b9c74a7",
-      "source": "wso_nachrichten",
-      "title": "2G ENERGY Lands Biggest-Ever Contract in Germany",
-      "summary": "A record German order and surging service revenue put 2G Energy in the spotlight, but a demanding fourth quarter lies ahead as management sticks to its growth targets.",
-      "url": "https://www.wallstreet-online.de/nachricht/21737002-2g-energy-lands-biggest-ever-contract-germany",
-      "published_at": "2026-11-23T18:46:59Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "4928b83d25242d86",
-      "source": "wso_nachrichten",
-      "title": "2G ENERGY: Mega-Auftrag in Deutschland \u2013 gr\u00f6\u00dfter Deal der Firmengeschichte",
-      "summary": "Rekordauftrag im R\u00fccken, Jahresziele im Blick: 2G Energy legt beim Umsatz kr\u00e4ftig zu. Doch f\u00fcr die best\u00e4tigte Prognose muss der KWK-Spezialist im Schlussquartal deutlich nachlegen.",
-      "url": "https://www.wallstreet-online.de/nachricht/21736999-2g-energy-mega-auftrag-deutschland-groesster-deal-firmengeschichte",
-      "published_at": "2026-11-23T18:46:25Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "contract",
-      "direction": "bullish",
-      "news_side": "long",
-      "actionable": true,
-      "eu_category": "contract",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "02450e028c766ecd",
-      "source": "wso_nachrichten",
-      "title": "Sirma Group Holding: Neunmonatsbericht 2026 jetzt ver\u00f6ffentlicht",
-      "summary": "Sirma auf Wachstumskurs: Umsatz und Gewinn legen 2026 zweistellig zu. Wiederkehrende Erl\u00f6se und der Einstieg bei Jucari Global st\u00e4rken die Position des IT-Anbieters.",
-      "url": "https://www.wallstreet-online.de/nachricht/21736990-sirma-group-holding-neunmonatsbericht-2026",
-      "published_at": "2026-11-23T18:44:53Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "81c5d82ed711c027",
-      "source": "wso_nachrichten",
-      "title": "Alzchem Group: 3. Zwischenmeldung zum Aktienr\u00fcckkauf",
-      "summary": "Alzchem setzt den Aktienr\u00fcckkauf fort: Vom 16. bis 20. November erwarb der Konzern 26.740 eigene Aktien f\u00fcr rund 3,92 Millionen Euro. Damit steigt die Gesamtzahl auf 61.766 St\u00fcck.",
-      "url": "https://www.wallstreet-online.de/nachricht/21736978-alzchem-group-3-zwischenmeldung-aktienrueckkauf",
-      "published_at": "2026-11-23T18:43:56Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "615409caba64c2b9",
-      "source": "wso_nachrichten",
-      "title": "NanoRepro legt freiwilligen Konzernabschluss vor: Kosmetikwerke ab 2025",
-      "summary": "NanoRepros erster Konzernabschluss zeigt Licht und Schatten: Paedi Protect kehrt in die Gewinnzone zur\u00fcck, w\u00e4hrend der Aufbau von newkee das Ergebnis belastet.",
-      "url": "https://www.wallstreet-online.de/nachricht/21736975-nanorepro-legt-freiwilligen-konzernabschluss-vor-kosmetikwerke-2025",
-      "published_at": "2026-11-23T18:43:24Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:51Z",
-      "region": "EU"
-    },
-    {
-      "id": "9dfa92027184bb96",
-      "source": "eqs_google",
-      "title": "Beno Holding AG: BENO Holding AG legt Umfang einer ersten Tranche der Kapitalerh\u00f6hung fest | Ad-hoc - EQS News",
-      "summary": "Beno Holding AG: BENO Holding AG legt Umfang einer ersten Tranche der Kapitalerh\u00f6hung fest | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxObGs0ZGdxLWs4Z1I1ZHF2bW9mdkVvN1dQcE1pM09peF9GLU02V0p2THBoS0dxTVJTamJRbnBvRXBmTXhKUHdIYVFQZ1E5X2pMblR0c1RiU3BkVWdhV1dSRV9ZWGlGalNzb1FsYko5YmJKTHpXVTZzT0xIbjNZb04wV2w1aUhVcVM2cXFEdVJjOWRXd1h4NE90eWY0S0N3Ym9RSmZKRmxhclpDX0piSE4zSkRGczV5V1hqdkp4MTljSFZQLVJFWFFCbHpQNkdyN0pySDhXZXBlc3FITWstT0IwYVRJUVFGTkVfMUliLUFCVGRYVlFIUU9rZm9keXRrTEFCSnI1RkhMcFA3SEtEbS1TZ0RhV0pGajdQX0lOamJoWFhUWThOX3c?oc=5",
-      "published_at": "2026-11-23T17:52:00Z",
-      "tickers": [
-        "INGA.AS"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-23T20:05:49Z",
-      "region": "EU"
-    },
-    {
-      "id": "32f5885162995f6d",
-      "source": "yahoo_eu",
-      "title": "Roche erh\u00e4lt wichtige US-Zulassung f\u00fcr Hoffnungstr\u00e4ger Giredestrant",
-      "summary": "Der Pharmakonzern Roche hat f\u00fcr seinen Hoffnungstr\u00e4ger Giredestrant (Markenname: Wilserdly) von der US-Gesundheitsbeh\u00f6rde FDA eine wichtige Zulassung erhalten. Die Beh\u00f6rde erteilte die Zulassung des Medikaments zur alleinigen postoperativen Behandlung von erwachsenen Personen mit hormonrezeptorpositivem und HER2-negativem Brustkrebs.",
-      "url": "https://de.finance.yahoo.com/nachrichten/roche-erh%C3%A4lt-wichtige-us-zulassung-171633246.html?.tsrc=rss",
-      "published_at": "2026-11-23T17:16:33Z",
-      "tickers": [
-        "RO.SW"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
-      "region": "EU"
-    },
-    {
-      "id": "3319ce0ffaa54858",
-      "source": "eqs_google",
-      "title": "Insider-Trades bei Haier Smart Home, SAP und K+S - Investing.com Deutsch",
-      "summary": "Insider-Trades bei Haier Smart Home, SAP und K+S &nbsp;&nbsp; Investing.com Deutsch",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTGtQVHlSSG00aWo3eC1LN2FKZGxFM0w2cUJ6UE1BNVF2QmhXU05xTVl0RWhoM2ZJdFdFeXVwQWVrQnNRb0podDd3bm1nYlNRc3ZUb09vU05YQktBYy04Zm42bTJhSnBKNWJoc2FvUmlhYXo1TnRUUUdCX3hSN1JjWlpHa08ybGR6NlFBc1ZYTWdJR2l3X1pYeEo3ZjFYTWo1TlQ2NlV0a0NwOHdpV0E?oc=5",
-      "published_at": "2026-11-23T17:03:00Z",
-      "tickers": [
-        "SAP.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:49Z",
-      "region": "EU"
-    },
-    {
-      "id": "f9f77c140dbc1030",
-      "source": "eqs_google",
-      "title": "Nike Aktie: Cantor Fitzgerald streicht Kursziel zusammen - AktienCheck.de",
-      "summary": "Nike Aktie: Cantor Fitzgerald streicht Kursziel zusammen &nbsp;&nbsp; AktienCheck.de",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0J6ZklQQ2ViRUluZTg4ZERFdExOQnFoOEo5ZWdpRzB5S3Bjdmszd1RtbFpOSjQxSUF4NUNLQndOMElzaklsMmdVQUhCWmJMY2REcEZvY1RUc0x0VF9GOFdqNkZ5WElVempaZmxrTUpfcjFjZXVvVUg2Wnp1YnNFSDdMZ2NnVm1GR2lpVG00VQ?oc=5",
-      "published_at": "2026-11-23T16:38:21Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "analyst",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "analyst",
-      "scanned_at": "2026-11-23T20:05:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "1ee5a7e354739bdf",
-      "source": "eqs_google",
-      "title": "EQS-DD: pferdewetten.de AG: Markus Knoss, Participation in a capital increase - finanzen.ch",
-      "summary": "EQS-DD: pferdewetten.de AG: Markus Knoss, Participation in a capital increase &nbsp;&nbsp; finanzen.ch",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUC1ERGVlNWFWb2tiYVhoMU1uT2NCbjlTRFRObGJrLWVGSGhJU3hlc21SN0ZQaUx4T2hnbU1JdnJub0xtLUhfSElYUkxvU1dWSTFaWF9SZkNLZ2FwVWU2ZndKTHNVS1NwUkNkMC1aaVl0UjYtbzhxNS1keC1laDdqekVPMmhyZV8yZjc2QU9KNkdYLUJ4QkFWQXNNUzQ4NUphVU5DM0lIR3pyalNCQndad0o0V0VVSTVzTnVFV1lRV0poNVlVM0NN?oc=5",
-      "published_at": "2026-11-23T14:51:49Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-26T18:22:12Z",
-      "region": "EU"
-    },
-    {
-      "id": "8496c57722d4aa9f",
-      "source": "yahoo_eu",
-      "title": "AKTIEN IM FOKUS: KI-Profiteure vorn - 'Huang-R\u00fcckkehr Signal der Stabilit\u00e4t'",
-      "summary": "Nach der R\u00fcckkehr von Jensen Huang auf den Chefsessel des KI-Chipgiganten Nvidia sind am deutschen Aktienmarkt die Profiteure des zuletzt in arge Zweifel gezogenen KI-Booms kr\u00e4ftig gestiegen. Im Dax setzten sich Infineon und Siemens Energy an die Spitze mit Aufschl\u00e4gen von 9 respektive 7,3 Prozent. Papiere von Hochtief kletterten auf Rang 3 um 6 Prozent.",
-      "url": "https://de.finance.yahoo.com/nachrichten/aktien-fokus-ki-profiteure-vorn-143956890.html?.tsrc=rss",
-      "published_at": "2026-11-23T14:39:56Z",
-      "tickers": [
-        "IFX.DE",
-        "SIE.DE",
-        "EOAN.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:03Z",
-      "region": "EU"
-    },
-    {
-      "id": "7c6104be60663889",
-      "source": "eqs_google",
-      "title": "Global Health Care AG: Neuordnung der milon-Beteiligung \u2013 Hauptvariante mit Bezugsrecht f\u00fcr alle Aktion\u00e4re, Auffangl\u00f6sung mit Verbleib von 40 % \u2013 Berichtigung der GV-Einladung | Ad-hoc - EQS News",
-      "summary": "Global Health Care AG: Neuordnung der milon-Beteiligung \u2013 Hauptvariante mit Bezugsrecht f\u00fcr alle Aktion\u00e4re, Auffangl\u00f6sung mit Verbleib von 40 % \u2013 Berichtigung der GV-Einladung | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQb1BxMjQxTlR2bEVYYW5MU1ktWk1va2tSMWF2akphWktMU2NwMjMyLWdfRHNYNVVTZ19uZjB3YTZCc3hob2RSWEI4LU52NW1hTjlWY1NLRUh1YU93Ni1LTHlNU0ozcXh0bVpBeVBLUngyaXdQQVo4LWRvRUlUS0Z4NzRETE1NUmw0SDl2TmJEbWJza1FVWVlnWXF6OEpoTWlJWDY4MzIxQnRjMlJwNDlZYjdNWG9KYml1UEx1WjZVX1hkbGhjSkdTaEtiRlQzMEhfaEJNYkQtUnRscGxpT1E4azNudmVGYTl4MkhPXzFzcENZSWh6QTlwNy1OYkhMR3BjSElNb3o4c1BBbXY2QzhqQzZCUnJCRXhJbmlWbkdjWjdFdEgwbi0xb3FkYXJkaDkwYkJ3WFhrWXlVekRod1pacE8xV0twLVNfQkVlU3p0M2hoZTlkSzZQRGJzSTJjSDMzNTFWZGdLTUY4ZmtlVjRTeVVheG5HWkMtVk1lcXJ4R3oxU0ZLT1FzQkJseE5kUFVZ?oc=5",
-      "published_at": "2026-11-23T13:38:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-23T20:05:49Z",
-      "region": "EU"
-    },
-    {
-      "id": "1bf4a6ee10c79db4",
-      "source": "eqs_google",
-      "title": "Global Health Care AG: Neuordnung der milon-Beteiligung \u2013 Hauptvariante mit Bezugsrecht f\u00fcr alle Aktion\u00e4re, Auffangl\u00f6sung mit Verbleib von 40 % \u2013 Berichtigung der GV-Einladung | Ad-hoc - EQS News",
-      "summary": "Global Health Care AG: Neuordnung der milon-Beteiligung \u2013 Hauptvariante mit Bezugsrecht f\u00fcr alle Aktion\u00e4re, Auffangl\u00f6sung mit Verbleib von 40 % \u2013 Berichtigung der GV-Einladung | Ad-hoc &nbsp;&nbsp; EQS News",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNOFpiVUxObnhkSDVlbnA0QUZkc1ZCRlVxZlZTamp0Y1Q5UWdpWmlHZm1VamV0em13bTNPRVpSU2tVbXE3YlJVeWVjWm12bThOeDRDU0lWTjhJS0ZRSjRNYVZUNWV1Mll3NG1sR205SkQ0TkZLRFhKT0ZTUExCbjBaMXlqWUgyWTNpOF92ZEptazlPSkpCcHhtYWwybkRLZzlPRW4zRlhBYUlLY29rNlZfZmNZZkVHczVNd2pXbzR3YzFCNmREQURRZllUNFpzMlYwWnZPTFFyb2NyaG1KbTE0dGxyQk1EOHJpNThnaUk3ZWJQNkhOb3VjNHdEUDE3TmdHSC1KZjBWNjJ2cGV0ODRxN3RTV2tLUFlqQTUxRGtGQkZFWW5fMklkYzVqck5kNnJ0ZkRvZlE0ZnN5Wk5uWUtjMDB6elJfT1lETXFhRWpzSnkwNGZSYjBtMm9WU1VIZldkTEdCOXlnbG1LUQ?oc=5",
-      "published_at": "2026-11-23T13:38:00Z",
-      "tickers": [],
-      "form": "EU_ADHOC",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-27T18:06:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "1c3bfeb6d28b7559",
-      "source": "yahoo_eu",
-      "title": "IG Metall weitet Tarifkonflikt aus: 24-Stunden-Streiks bei Mercedes und BMW",
-      "summary": "Die IG Metall hat mehr als 23.000 Besch\u00e4ftigte an 19 Standorten im Norden zu einem 24\u2011Stunden\u2011Streik aufgerufen. Betroffen sind Mercedes\u2011Benz, BMW, Siemens Gamesa und auch die Meyer Werft.View on euronews",
-      "url": "https://de.euronews.com/2026/11/23/ig-metall-weitet-tarifkonflikt-aus-24-stunden-streiks-bei-mercedes-und-bmw?.tsrc=rss",
-      "published_at": "2026-11-23T13:31:50Z",
-      "tickers": [
-        "MBG.DE",
-        "SIE.DE",
-        "BMW.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:42:17Z",
-      "region": "EU"
-    },
-    {
-      "id": "94a63fe7f4265d8d",
-      "source": "yahoo_eu",
-      "title": "ROUNDUP: Metaller-Warnstreiks im Norden - einige Werke stehen still",
-      "summary": "In der Nacht und in den fr\u00fchen Morgenstunden haben die Besch\u00e4ftigten von zahlreichen Betrieben in Norddeutschland die Arbeit niedergelegt und sind in einen 24-st\u00fcndigen Warnstreik getreten. Beim Mercedes -Werk in Hamburg stehen die B\u00e4nder bereits seit Sonntag, 22.00 Uhr, still. \"Bisher ist das Werk komplett dicht und es ist auch keiner zum Arbeiten reingekommen\", sagte ein Vertreter der Gewerkschaft IG Metall am Morgen. \"Hier ist nur Werkssicherheit drin und ansonsten passiert hier",
-      "url": "https://de.finance.yahoo.com/nachrichten/roundup-metaller-warnstreiks-norden-einige-123348097.html?.tsrc=rss",
-      "published_at": "2026-11-23T12:33:48Z",
-      "tickers": [
-        "MBG.DE",
-        "INGA.AS"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-27T18:07:02Z",
-      "region": "EU"
-    },
-    {
-      "id": "80762ee9b479d4ce",
-      "source": "eqs_google",
-      "title": "EQS-News: Enapter AG completes capital increase \u2013 Runshihua Group joins as strategic investor - finanzen.ch",
-      "summary": "EQS-News: Enapter AG completes capital increase \u2013 Runshihua Group joins as strategic investor &nbsp;&nbsp; finanzen.ch",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ2RMdGNTSnFQRVdPb0xSRGI5NzQzWVEtWXI0ZUdiUkJXRXBYVEZrZnl5a3gyWUI4dzFmcEFiQUh5QkFLT0J2ZEwwOEY1V3EzUlNlejRtVTBPamFfaHhQaEpMcVdONHlsSEFxZHRtNm1fRDVnM1YyeEIwYjllbFdwa3Z6R3dKQ2hwWU5yMHRnZDNUN2xKd0paX2dKV24waHM0Zm04N1lEYnZiVWdFSE1qYldENVI3TjhIVVlnemRRaVRXZUFlaUpQM21iTGhSUUUzSXVoc1VIeElrbEQ3?oc=5",
-      "published_at": "2026-11-23T11:16:24Z",
-      "tickers": [],
-      "form": "EU_NEWS",
-      "event_type": "offering",
-      "direction": "bearish",
-      "news_side": "short",
-      "actionable": true,
-      "eu_category": "offering",
-      "scanned_at": "2026-11-23T20:05:50Z",
-      "region": "EU"
-    },
-    {
-      "id": "001894569dd815f0",
-      "source": "eqs_google",
-      "title": "United Internet-Aktie: 190 Millionen 1&1-Aktien \u00fcbertragen - ad-hoc-news.de",
-      "summary": "United Internet-Aktie: 190 Millionen 1&1-Aktien \u00fcbertragen &nbsp;&nbsp; ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT3p2RzgzLWhJUHduTVprODZPSkxiMV95dXc2Qm9YZWlZdmxXMzRsUjA1TXJwWGtyX3NpWVlzUkxMQ1czY3B2T2dKR1dGS2NwMDJ4dGpPVEo5Vll5WEJBNjJTZTJMR3VIRDdKb0laaTJEWW5TUElxbEdlVEZYSDlZaTFZYkJqWFUxTWY5czNja1BSTEM2Sk41TVdWVkw1MlBhUzJHTTdaMktDMFR1RzhJeUptWUpLOW50MDU0ek1R?oc=5",
-      "published_at": "2026-11-23T11:01:58Z",
-      "tickers": [
-        "NEWS.DE"
-      ],
-      "form": "EU_ADHOC",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-11-23T20:05:49Z",
-      "region": "EU"
-    },
-    {
-      "id": "724dbb63be64721e",
-      "source": "yahoo_eu",
-      "title": "AKTIE IM FOKUS: Anleger machen 'Kasse' beim Dax-Spitzenreiter Bayer",
-      "summary": "Trotz guter Nachrichten aus den USA zum Thema Glyphosat haben Anleger am Montag bei der Bayer-Aktie weitere Kursgewinne mitgenommen. Nach einer Rally von mehr als 100 Prozent in den zw\u00f6lf Monaten bis Mitte November agierten Investoren nach dem alten B\u00f6rsenmotto \"Sell on Good News\".",
-      "url": "https://de.finance.yahoo.com/nachrichten/aktie-fokus-anleger-kasse-beim-105147945.html?.tsrc=rss",
-      "published_at": "2026-11-23T10:51:47Z",
-      "tickers": [
-        "BAYN.DE",
-        "SSE.L"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T06:03:01Z",
-      "region": "EU"
-    },
-    {
-      "id": "6002132047054104",
-      "source": "yahoo_eu",
-      "title": "IG Metall bestreikt Werke von Autoherstellern",
-      "summary": "Die IG Metall hat am Montag ihre ganzt\u00e4gigen Warnstreiks in der deutschen Metall- und Elektroindustrie fortgesetzt. Unter anderem standen Werke von BMW und Mercedes-Benz still, bei Opel in Eisenach gab es den ersten 24-Stunden-Streik der Werksgeschichte. Auch Maschinenbauer und Betriebe zur Metallerzeugung wurden bestreikt.",
-      "url": "https://de.finance.yahoo.com/nachrichten/ig-metall-bestreikt-werke-autoherstellern-100434735.html?.tsrc=rss",
-      "published_at": "2026-11-23T10:04:34Z",
-      "tickers": [
-        "MBG.DE",
-        "BMW.DE"
-      ],
-      "form": "EU_NEWS",
-      "event_type": "other",
-      "direction": "neutral",
-      "news_side": null,
-      "actionable": true,
-      "eu_category": "other_8k",
-      "scanned_at": "2026-12-02T05:42:17Z",
-      "region": "EU"
     }
   ],
   "region": "EU",
-  "as_of": "2026-12-02T06:03:03Z",
+  "as_of": "2026-12-03T10:29:37Z",
   "n_items": 400,
   "sources": [
     "eqs_google",
