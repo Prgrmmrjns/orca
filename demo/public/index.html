@@ -476,7 +476,7 @@
 
       const oosCtx = document.getElementById("agentOosChart").getContext("2d");
       if (AGENT_OOS_CHART) AGENT_OOS_CHART.destroy();
-      const cRows = AG_BT.curves_weekly || [];
+      const cRows = AG_BT.curves_oos || [];
       AGENT_OOS_CHART = new Chart(oosCtx, {
         type: "line",
         data: {
@@ -503,14 +503,14 @@
       const wtCtx = document.getElementById("agentWeightChart").getContext("2d");
       if (AGENT_WT_CHART) AGENT_WT_CHART.destroy();
       const wRows = AG_BT.weight_history || [];
-      const tIds = Object.keys(AG_BT.tools_meta || {});
+      const tIds = Object.keys(AG_BT.tool_meta || {});
       const tCols = ["#7fd4ff", "#34d399", "#fbbf24", "#f472b6", "#fb923c", "#a78bfa", "#38bdf8"];
       AGENT_WT_CHART = new Chart(wtCtx, {
         type: "line",
         data: {
           labels: wRows.map(r => r.day),
           datasets: tIds.map((id, idx) => ({
-            label: AG_BT.tools_meta[id]?.title || id,
+            label: AG_BT.tool_meta[id]?.title || id,
             data: wRows.map(r => r[id]),
             borderColor: tCols[idx % tCols.length],
             backgroundColor: tCols[idx % tCols.length] + "55",
@@ -531,7 +531,7 @@
       });
 
       document.getElementById("agentToolsTable").innerHTML = tIds.map(id => {
-        const meta = AG_BT.tools_meta[id] || {};
+        const meta = AG_BT.tool_meta[id] || {};
         const tr = AG_BT.train?.[id] || {};
         const oo = AG_BT.oos?.[id] || {};
         const wt = (AG.tool_weights?.[id] || 0) * 100;
