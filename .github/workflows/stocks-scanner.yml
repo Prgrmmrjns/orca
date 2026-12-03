@@ -1,3 +1,4 @@
+# Disabled 2026-12-03: scheduled paper runs paused and Vercel app taken down.
 name: stocks-scanner
 
 # Schedules only fire from the default branch. If runs stay at zero, Jonas must:
@@ -5,15 +6,7 @@ name: stocks-scanner
 # then Actions → stocks-scanner → Run workflow (once). Our push-path trigger also boots
 # the first run when this file lands on main.
 on:
-  schedule:
-    # Weekdays UTC. Offset minutes avoid top-of-hour GitHub schedule drops.
-    # Every ~30 min (was */15 — high-frequency crons are often delayed/dropped).
-    - cron: "7,37 * * * 1-5"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/stocks-scanner.yml"
 
 permissions:
   contents: write

@@ -1,20 +1,9 @@
+# Disabled 2026-12-03: scheduled paper runs paused and Vercel app taken down.
 name: stocks-news
 
 # 24/7 news scan (incl. weekends / overnight). Offset minutes reduce schedule drops.
 on:
-  schedule:
-    - cron: "5,20,35,50 * * * *"
   workflow_dispatch:
-  # Fallback if GitHub `schedule` stays silent: external cron can POST
-  # repository_dispatch with event_type=orca-stocks-tick (needs a PAT with actions:write).
-  repository_dispatch:
-    types: [orca-stocks-tick, orca-stocks-news]
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/stocks-news.yml"
-      - "stocks/news_scan.py"
-      - "stocks/news_tagger.py"
 
 permissions:
   contents: write

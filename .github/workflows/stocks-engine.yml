@@ -1,25 +1,10 @@
+# Disabled 2026-12-03: scheduled paper runs paused and Vercel app taken down.
 name: stocks-engine
 
 # Fills / exits / marks for all books. Frequent during US RTH so news entries fill promptly.
 # If schedules stay at zero: Settings → Actions → Read and write; Run workflow once.
 on:
-  schedule:
-    # Every 15 min during US cash session window (covers EST+EDT ≈ 13:30–21:00 UTC weekdays)
-    - cron: "2,17,32,47 13-20 * * 1-5"
-    # After-close mark (EST + EDT)
-    - cron: "17 21 * * 1-5"
-    - cron: "17 20 * * 1-5"
   workflow_dispatch:
-  repository_dispatch:
-    types: [orca-stocks-tick, orca-stocks-engine]
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/stocks-engine.yml"
-      - "config/strategies/**"
-      - "stocks/strategy_config.py"
-      - "stocks/books.py"
-      - "stocks/engine.py"
 
 permissions:
   contents: write

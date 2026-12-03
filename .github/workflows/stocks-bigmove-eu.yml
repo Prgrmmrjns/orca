@@ -1,3 +1,4 @@
+# Disabled 2026-12-03: scheduled paper runs paused and Vercel app taken down.
 name: stocks-bigmove-eu
 
 # Dense paper cadence for bigmove_eu_v1 across European primary hours (Berlin).
@@ -6,24 +7,7 @@ name: stocks-bigmove-eu
 # Actions — each run also loops ~22 min polling every ~2.5 min.
 # Concurrency group prevents overlapping ledger writes; push uses rebase/retry.
 on:
-  schedule:
-    # Every ~30 min from 08:00–16:59 UTC weekdays ≈ 09:00–17:59 Berlin (CET)
-    # and ≈10:00–18:59 Berlin (CEST). Slightly wide to cover both DST offsets.
-    - cron: "5,35 8-16 * * 1-5"
   workflow_dispatch:
-  repository_dispatch:
-    types: [orca-stocks-tick, orca-stocks-bigmove-eu]
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/stocks-bigmove-eu.yml"
-      - "config/strategies/bigmove_eu_v1.yaml"
-      - "stocks/bigmove_eu.py"
-      - "stocks/eu_news.py"
-      - "stocks/eu_universe.py"
-      - "stocks/engine.py"
-      - "stocks/strategy_config.py"
-      - "stocks/market.py"
 
 permissions:
   contents: write
