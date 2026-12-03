@@ -78,3 +78,23 @@ def v3_events_backtest() -> JSONResponse:
         {"version": "v3-events", "rules": [], "tariff_events": [], "error": "events_backtest.json missing"},
     )
     return JSONResponse(payload, headers={"Cache-Control": "no-store"})
+
+
+@app.get("/api/v3/agent")
+def v3_agent() -> JSONResponse:
+    _require_paper()
+    payload = _read_json(
+        STATE_DIR / "agent_state.json",
+        {"mode": "paper", "version": "v3-agent", "positions": [], "error": "agent_state.json missing"},
+    )
+    return JSONResponse(payload, headers={"Cache-Control": "no-store"})
+
+
+@app.get("/api/v3/agent/backtest")
+def v3_agent_backtest() -> JSONResponse:
+    _require_paper()
+    payload = _read_json(
+        STATE_DIR / "agent_backtest.json",
+        {"version": "v3-agent", "curves_weekly": [], "weight_history": [], "error": "agent_backtest.json missing"},
+    )
+    return JSONResponse(payload, headers={"Cache-Control": "no-store"})

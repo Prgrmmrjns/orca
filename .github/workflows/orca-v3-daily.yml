@@ -33,10 +33,13 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests pandas numpy
 
-      - name: Run Orca v3 daily paper tick
+      - name: Run Orca v3 + Adaptive Agent daily paper tick
         env:
           ORCA_MODE: paper
-        run: python -m orca_v3 tick
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python -m orca_v3 tick
+          python -m orca_agent tick
 
       - name: Commit updated v3 state
         env:

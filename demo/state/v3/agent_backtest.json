@@ -1,0 +1,2125 @@
+{
+  "version": "v3-agent",
+  "train_window": "2023-01-01 -> 2024-12-31",
+  "oos_window": "2025-01-01 -> 2026-11-25",
+  "tool_meta": {
+    "sector_mom": {
+      "title": "Sector & Country Momentum",
+      "market": "20 Macro/Sector ETFs + SHY",
+      "cadence": "Weekly",
+      "description": "Rotates weekly into top 4 global sector/country/commodity ETFs by 1/3/6m momentum above SHY, inverse-vol weighted."
+    },
+    "macro_trend_ls": {
+      "title": "Macro Trend Long/Short",
+      "market": "10 Macro ETFs & BTC/ETH",
+      "cadence": "Weekly",
+      "description": "Bidirectional SMA 20/60/120 trend across equities, Europe, China, gold, silver, oil, bonds, and capped BTC/ETH."
+    },
+    "sector_mean_rev": {
+      "title": "Uptrend Pullback Reversion",
+      "market": "17 Sector/Metals ETFs",
+      "cadence": "Daily",
+      "description": "Buys 5-day oversold pullbacks (<-3.5%) in ETFs still above their 200d SMA; holds 5 trading days."
+    },
+    "crypto_funding": {
+      "title": "Crypto Funding Carry L/S",
+      "market": "20 Kraken Futures Perps",
+      "cadence": "Weekly",
+      "description": "BTC-beta-neutral L/S: longs 4 lowest-funding perps, shorts 4 highest-funding perps (21d funding mean)."
+    },
+    "crypto_trend_ls": {
+      "title": "Crypto Bidirectional Trend L/S",
+      "market": "Top 8 Kraken Perps",
+      "cadence": "Weekly",
+      "description": "Longs coins above SMA 20/50/100 and shorts coins below SMA 20/50/100 (25% vol budget)."
+    },
+    "hard_assets": {
+      "title": "Hard Assets & Commodities",
+      "market": "GLD, SLV, DBC, USO, TLT + SHY",
+      "cadence": "Weekly",
+      "description": "Long-only SMA 30/90/180 trend across gold, silver, commodities, oil, and Treasuries; idle cash in SHY."
+    },
+    "event_catalysts": {
+      "title": "SEC 8-K & Tariff Events",
+      "market": "US Stocks / SPY Hedge / GLD-EWG-EWW",
+      "cadence": "Event-driven",
+      "description": "Trades qualified SEC 8-K restatements, activist short reports, FDA fades, and 2nd-order tariff baskets."
+    }
+  },
+  "train": {
+    "adaptive_agent_15v": {
+      "cagr_pct": 4.01,
+      "sharpe": 1.72,
+      "vol_pct": 2.31,
+      "max_dd_pct": -1.58,
+      "calmar": 2.54
+    },
+    "adaptive_agent_12v": {
+      "cagr_pct": 4.01,
+      "sharpe": 1.72,
+      "vol_pct": 2.31,
+      "max_dd_pct": -1.58,
+      "calmar": 2.54
+    },
+    "static_equal_weight": {
+      "cagr_pct": 3.49,
+      "sharpe": 0.64,
+      "vol_pct": 5.59,
+      "max_dd_pct": -5.94,
+      "calmar": 0.59
+    },
+    "sector_mom": {
+      "cagr_pct": 7.43,
+      "sharpe": 0.55,
+      "vol_pct": 15.04,
+      "max_dd_pct": -14.22,
+      "calmar": 0.52
+    },
+    "macro_trend_ls": {
+      "cagr_pct": -1.36,
+      "sharpe": -0.16,
+      "vol_pct": 7.18,
+      "max_dd_pct": -11.96,
+      "calmar": -0.11
+    },
+    "sector_mean_rev": {
+      "cagr_pct": 2.62,
+      "sharpe": 0.3,
+      "vol_pct": 10.36,
+      "max_dd_pct": -8.88,
+      "calmar": 0.3
+    },
+    "crypto_funding": {
+      "cagr_pct": 3.6,
+      "sharpe": 0.3,
+      "vol_pct": 16.26,
+      "max_dd_pct": -22.43,
+      "calmar": 0.16
+    },
+    "crypto_trend_ls": {
+      "cagr_pct": 5.77,
+      "sharpe": 0.42,
+      "vol_pct": 16.87,
+      "max_dd_pct": -20.55,
+      "calmar": 0.28
+    },
+    "hard_assets": {
+      "cagr_pct": -0.7,
+      "sharpe": -0.06,
+      "vol_pct": 7.57,
+      "max_dd_pct": -8.85,
+      "calmar": -0.08
+    },
+    "event_catalysts": {
+      "cagr_pct": 2.81,
+      "sharpe": 0.32,
+      "vol_pct": 10.42,
+      "max_dd_pct": -12.88,
+      "calmar": 0.22
+    },
+    "SPY": {
+      "cagr_pct": 25.64,
+      "sharpe": 1.85,
+      "vol_pct": 12.81,
+      "max_dd_pct": -9.97,
+      "calmar": 2.57
+    },
+    "BTC": {
+      "cagr_pct": 138.04,
+      "sharpe": 1.92,
+      "vol_pct": 52.24,
+      "max_dd_pct": -26.18,
+      "calmar": 5.27
+    }
+  },
+  "oos": {
+    "adaptive_agent_15v": {
+      "cagr_pct": 17.35,
+      "sharpe": 1.29,
+      "vol_pct": 13.04,
+      "max_dd_pct": -7.42,
+      "calmar": 2.34
+    },
+    "adaptive_agent_12v": {
+      "cagr_pct": 14.83,
+      "sharpe": 1.36,
+      "vol_pct": 10.61,
+      "max_dd_pct": -5.89,
+      "calmar": 2.52
+    },
+    "static_equal_weight": {
+      "cagr_pct": 11.47,
+      "sharpe": 1.78,
+      "vol_pct": 6.23,
+      "max_dd_pct": -3.09,
+      "calmar": 3.71
+    },
+    "sector_mom": {
+      "cagr_pct": 20.45,
+      "sharpe": 1.02,
+      "vol_pct": 20.34,
+      "max_dd_pct": -15.66,
+      "calmar": 1.31
+    },
+    "macro_trend_ls": {
+      "cagr_pct": 6.61,
+      "sharpe": 0.88,
+      "vol_pct": 7.63,
+      "max_dd_pct": -7.69,
+      "calmar": 0.86
+    },
+    "sector_mean_rev": {
+      "cagr_pct": 19.85,
+      "sharpe": 1.18,
+      "vol_pct": 16.47,
+      "max_dd_pct": -13.37,
+      "calmar": 1.48
+    },
+    "crypto_funding": {
+      "cagr_pct": 0.35,
+      "sharpe": 0.1,
+      "vol_pct": 14.97,
+      "max_dd_pct": -13.27,
+      "calmar": 0.03
+    },
+    "crypto_trend_ls": {
+      "cagr_pct": 2.78,
+      "sharpe": 0.24,
+      "vol_pct": 18.9,
+      "max_dd_pct": -20.41,
+      "calmar": 0.14
+    },
+    "hard_assets": {
+      "cagr_pct": 13.79,
+      "sharpe": 1.51,
+      "vol_pct": 8.82,
+      "max_dd_pct": -6.56,
+      "calmar": 2.1
+    },
+    "event_catalysts": {
+      "cagr_pct": 10.66,
+      "sharpe": 0.76,
+      "vol_pct": 14.87,
+      "max_dd_pct": -13.38,
+      "calmar": 0.8
+    },
+    "SPY": {
+      "cagr_pct": 12.36,
+      "sharpe": 0.75,
+      "vol_pct": 17.67,
+      "max_dd_pct": -18.76,
+      "calmar": 0.66
+    },
+    "BTC": {
+      "cagr_pct": -20.6,
+      "sharpe": -0.34,
+      "vol_pct": 41.93,
+      "max_dd_pct": -53.06,
+      "calmar": -0.39
+    }
+  },
+  "curves_oos": [
+    {
+      "day": "2025-01-03",
+      "adaptive_agent_15v": 1005.51,
+      "adaptive_agent_12v": 1004.74,
+      "static_equal_weight": 1003.85,
+      "SPY": 1010.02,
+      "BTC": 1050.07
+    },
+    {
+      "day": "2025-01-10",
+      "adaptive_agent_15v": 979.42,
+      "adaptive_agent_12v": 983.13,
+      "static_equal_weight": 990.28,
+      "SPY": 990.46,
+      "BTC": 1013.62
+    },
+    {
+      "day": "2025-01-17",
+      "adaptive_agent_15v": 993.51,
+      "adaptive_agent_12v": 995.13,
+      "static_equal_weight": 999.06,
+      "SPY": 1019.62,
+      "BTC": 1118.09
+    },
+    {
+      "day": "2025-01-24",
+      "adaptive_agent_15v": 999.6,
+      "adaptive_agent_12v": 1000.39,
+      "static_equal_weight": 1003.44,
+      "SPY": 1037.35,
+      "BTC": 1121.91
+    },
+    {
+      "day": "2025-01-31",
+      "adaptive_agent_15v": 991.28,
+      "adaptive_agent_12v": 993.47,
+      "static_equal_weight": 998.93,
+      "SPY": 1026.86,
+      "BTC": 1096.07
+    },
+    {
+      "day": "2025-02-07",
+      "adaptive_agent_15v": 1005.39,
+      "adaptive_agent_12v": 1005.37,
+      "static_equal_weight": 1007.32,
+      "SPY": 1025.06,
+      "BTC": 1033.18
+    },
+    {
+      "day": "2025-02-14",
+      "adaptive_agent_15v": 1012.85,
+      "adaptive_agent_12v": 1011.82,
+      "static_equal_weight": 1012.68,
+      "SPY": 1040.3,
+      "BTC": 1043.67
+    },
+    {
+      "day": "2025-02-21",
+      "adaptive_agent_15v": 1014.71,
+      "adaptive_agent_12v": 1013.28,
+      "static_equal_weight": 1013.22,
+      "SPY": 1023.65,
+      "BTC": 1028.86
+    },
+    {
+      "day": "2025-02-28",
+      "adaptive_agent_15v": 1013.87,
+      "adaptive_agent_12v": 1013.14,
+      "static_equal_weight": 1015.51,
+      "SPY": 1013.82,
+      "BTC": 903.07
+    },
+    {
+      "day": "2025-03-07",
+      "adaptive_agent_15v": 1003.46,
+      "adaptive_agent_12v": 1004.78,
+      "static_equal_weight": 1011.15,
+      "SPY": 982.66,
+      "BTC": 928.43
+    },
+    {
+      "day": "2025-03-14",
+      "adaptive_agent_15v": 1020.39,
+      "adaptive_agent_12v": 1019.22,
+      "static_equal_weight": 1022.11,
+      "SPY": 960.3,
+      "BTC": 898.75
+    },
+    {
+      "day": "2025-03-21",
+      "adaptive_agent_15v": 1020.27,
+      "adaptive_agent_12v": 1019.19,
+      "static_equal_weight": 1022.29,
+      "SPY": 965.19,
+      "BTC": 899.54
+    },
+    {
+      "day": "2025-03-28",
+      "adaptive_agent_15v": 1029.14,
+      "adaptive_agent_12v": 1026.52,
+      "static_equal_weight": 1026.98,
+      "SPY": 950.95,
+      "BTC": 902.86
+    },
+    {
+      "day": "2025-04-04",
+      "adaptive_agent_15v": 996.26,
+      "adaptive_agent_12v": 998.47,
+      "static_equal_weight": 1005.25,
+      "SPY": 864.73,
+      "BTC": 897.4
+    },
+    {
+      "day": "2025-04-11",
+      "adaptive_agent_15v": 1018.95,
+      "adaptive_agent_12v": 1017.38,
+      "static_equal_weight": 1018.21,
+      "SPY": 913.78,
+      "BTC": 892.71
+    },
+    {
+      "day": "2025-04-18",
+      "adaptive_agent_15v": 1035.75,
+      "adaptive_agent_12v": 1031.11,
+      "static_equal_weight": 1026.61,
+      "SPY": 900.89,
+      "BTC": 908.66
+    },
+    {
+      "day": "2025-04-25",
+      "adaptive_agent_15v": 1022.9,
+      "adaptive_agent_12v": 1021.37,
+      "static_equal_weight": 1024.08,
+      "SPY": 942.36,
+      "BTC": 1013.82
+    },
+    {
+      "day": "2025-05-02",
+      "adaptive_agent_15v": 1021.77,
+      "adaptive_agent_12v": 1020.31,
+      "static_equal_weight": 1022.89,
+      "SPY": 969.94,
+      "BTC": 1037.26
+    },
+    {
+      "day": "2025-05-09",
+      "adaptive_agent_15v": 1021.98,
+      "adaptive_agent_12v": 1021.04,
+      "static_equal_weight": 1025.47,
+      "SPY": 965.8,
+      "BTC": 1102.13
+    },
+    {
+      "day": "2025-05-16",
+      "adaptive_agent_15v": 1000.41,
+      "adaptive_agent_12v": 1003.27,
+      "static_equal_weight": 1014.42,
+      "SPY": 1016.9,
+      "BTC": 1107.68
+    },
+    {
+      "day": "2025-05-23",
+      "adaptive_agent_15v": 1014.78,
+      "adaptive_agent_12v": 1015.13,
+      "static_equal_weight": 1021.94,
+      "SPY": 991.08,
+      "BTC": 1148.33
+    },
+    {
+      "day": "2025-05-30",
+      "adaptive_agent_15v": 996.77,
+      "adaptive_agent_12v": 1000.75,
+      "static_equal_weight": 1014.48,
+      "SPY": 1008.67,
+      "BTC": 1113.13
+    },
+    {
+      "day": "2025-06-06",
+      "adaptive_agent_15v": 1013.34,
+      "adaptive_agent_12v": 1014.72,
+      "static_equal_weight": 1024.29,
+      "SPY": 1025.36,
+      "BTC": 1117.32
+    },
+    {
+      "day": "2025-06-13",
+      "adaptive_agent_15v": 1011.82,
+      "adaptive_agent_12v": 1013.79,
+      "static_equal_weight": 1025.0,
+      "SPY": 1021.7,
+      "BTC": 1135.52
+    },
+    {
+      "day": "2025-06-20",
+      "adaptive_agent_15v": 1025.38,
+      "adaptive_agent_12v": 1025.17,
+      "static_equal_weight": 1032.89,
+      "SPY": 1020.05,
+      "BTC": 1105.75
+    },
+    {
+      "day": "2025-06-27",
+      "adaptive_agent_15v": 1014.48,
+      "adaptive_agent_12v": 1016.16,
+      "static_equal_weight": 1027.23,
+      "SPY": 1055.46,
+      "BTC": 1146.2
+    },
+    {
+      "day": "2025-07-04",
+      "adaptive_agent_15v": 1012.29,
+      "adaptive_agent_12v": 1014.53,
+      "static_equal_weight": 1026.69,
+      "SPY": 1073.36,
+      "BTC": 1173.59
+    },
+    {
+      "day": "2025-07-11",
+      "adaptive_agent_15v": 1023.33,
+      "adaptive_agent_12v": 1023.59,
+      "static_equal_weight": 1032.24,
+      "SPY": 1070.41,
+      "BTC": 1257.82
+    },
+    {
+      "day": "2025-07-18",
+      "adaptive_agent_15v": 1023.94,
+      "adaptive_agent_12v": 1025.03,
+      "static_equal_weight": 1036.87,
+      "SPY": 1077.21,
+      "BTC": 1263.02
+    },
+    {
+      "day": "2025-07-25",
+      "adaptive_agent_15v": 1028.45,
+      "adaptive_agent_12v": 1028.76,
+      "static_equal_weight": 1039.24,
+      "SPY": 1093.55,
+      "BTC": 1259.09
+    },
+    {
+      "day": "2025-08-01",
+      "adaptive_agent_15v": 1003.59,
+      "adaptive_agent_12v": 1008.23,
+      "static_equal_weight": 1026.24,
+      "SPY": 1067.15,
+      "BTC": 1212.9
+    },
+    {
+      "day": "2025-08-08",
+      "adaptive_agent_15v": 998.74,
+      "adaptive_agent_12v": 1004.73,
+      "static_equal_weight": 1026.07,
+      "SPY": 1093.68,
+      "BTC": 1248.95
+    },
+    {
+      "day": "2025-08-15",
+      "adaptive_agent_15v": 988.18,
+      "adaptive_agent_12v": 996.06,
+      "static_equal_weight": 1020.89,
+      "SPY": 1104.43,
+      "BTC": 1256.55
+    },
+    {
+      "day": "2025-08-22",
+      "adaptive_agent_15v": 985.76,
+      "adaptive_agent_12v": 994.23,
+      "static_equal_weight": 1020.24,
+      "SPY": 1107.64,
+      "BTC": 1250.94
+    },
+    {
+      "day": "2025-08-29",
+      "adaptive_agent_15v": 987.64,
+      "adaptive_agent_12v": 995.99,
+      "static_equal_weight": 1022.15,
+      "SPY": 1107.19,
+      "BTC": 1160.35
+    },
+    {
+      "day": "2025-09-05",
+      "adaptive_agent_15v": 984.41,
+      "adaptive_agent_12v": 993.1,
+      "static_equal_weight": 1019.18,
+      "SPY": 1110.95,
+      "BTC": 1184.33
+    },
+    {
+      "day": "2025-09-12",
+      "adaptive_agent_15v": 1003.69,
+      "adaptive_agent_12v": 1009.07,
+      "static_equal_weight": 1029.05,
+      "SPY": 1128.41,
+      "BTC": 1242.67
+    },
+    {
+      "day": "2025-09-19",
+      "adaptive_agent_15v": 1006.4,
+      "adaptive_agent_12v": 1010.96,
+      "static_equal_weight": 1028.7,
+      "SPY": 1142.36,
+      "BTC": 1238.25
+    },
+    {
+      "day": "2025-09-26",
+      "adaptive_agent_15v": 1018.28,
+      "adaptive_agent_12v": 1020.31,
+      "static_equal_weight": 1032.54,
+      "SPY": 1139.13,
+      "BTC": 1174.29
+    },
+    {
+      "day": "2025-10-03",
+      "adaptive_agent_15v": 1027.35,
+      "adaptive_agent_12v": 1027.23,
+      "static_equal_weight": 1034.44,
+      "SPY": 1151.85,
+      "BTC": 1308.65
+    },
+    {
+      "day": "2025-10-10",
+      "adaptive_agent_15v": 1027.89,
+      "adaptive_agent_12v": 1027.14,
+      "static_equal_weight": 1031.36,
+      "SPY": 1123.98,
+      "BTC": 1211.77
+    },
+    {
+      "day": "2025-10-17",
+      "adaptive_agent_15v": 1066.04,
+      "adaptive_agent_12v": 1057.72,
+      "static_equal_weight": 1046.3,
+      "SPY": 1143.55,
+      "BTC": 1139.56
+    },
+    {
+      "day": "2025-10-24",
+      "adaptive_agent_15v": 1051.35,
+      "adaptive_agent_12v": 1045.9,
+      "static_equal_weight": 1039.43,
+      "SPY": 1165.68,
+      "BTC": 1188.43
+    },
+    {
+      "day": "2025-10-31",
+      "adaptive_agent_15v": 1051.72,
+      "adaptive_agent_12v": 1046.57,
+      "static_equal_weight": 1042.19,
+      "SPY": 1173.96,
+      "BTC": 1172.61
+    },
+    {
+      "day": "2025-11-07",
+      "adaptive_agent_15v": 1044.51,
+      "adaptive_agent_12v": 1041.89,
+      "static_equal_weight": 1044.47,
+      "SPY": 1154.88,
+      "BTC": 1106.43
+    },
+    {
+      "day": "2025-11-14",
+      "adaptive_agent_15v": 1062.35,
+      "adaptive_agent_12v": 1057.03,
+      "static_equal_weight": 1056.29,
+      "SPY": 1156.53,
+      "BTC": 1010.37
+    },
+    {
+      "day": "2025-11-21",
+      "adaptive_agent_15v": 1064.44,
+      "adaptive_agent_12v": 1059.69,
+      "static_equal_weight": 1062.38,
+      "SPY": 1134.32,
+      "BTC": 910.75
+    },
+    {
+      "day": "2025-11-28",
+      "adaptive_agent_15v": 1079.11,
+      "adaptive_agent_12v": 1071.1,
+      "static_equal_weight": 1067.31,
+      "SPY": 1176.25,
+      "BTC": 973.14
+    },
+    {
+      "day": "2025-12-05",
+      "adaptive_agent_15v": 1072.05,
+      "adaptive_agent_12v": 1065.13,
+      "static_equal_weight": 1062.97,
+      "SPY": 1180.21,
+      "BTC": 956.74
+    },
+    {
+      "day": "2025-12-12",
+      "adaptive_agent_15v": 1085.14,
+      "adaptive_agent_12v": 1076.37,
+      "static_equal_weight": 1072.15,
+      "SPY": 1173.45,
+      "BTC": 966.19
+    },
+    {
+      "day": "2025-12-19",
+      "adaptive_agent_15v": 1103.82,
+      "adaptive_agent_12v": 1091.59,
+      "static_equal_weight": 1081.55,
+      "SPY": 1174.89,
+      "BTC": 943.0
+    },
+    {
+      "day": "2025-12-26",
+      "adaptive_agent_15v": 1144.23,
+      "adaptive_agent_12v": 1123.49,
+      "static_equal_weight": 1097.7,
+      "SPY": 1191.67,
+      "BTC": 934.41
+    },
+    {
+      "day": "2026-01-02",
+      "adaptive_agent_15v": 1119.11,
+      "adaptive_agent_12v": 1104.28,
+      "static_equal_weight": 1090.58,
+      "SPY": 1179.35,
+      "BTC": 962.7
+    },
+    {
+      "day": "2026-01-09",
+      "adaptive_agent_15v": 1155.11,
+      "adaptive_agent_12v": 1133.04,
+      "static_equal_weight": 1106.37,
+      "SPY": 1198.17,
+      "BTC": 968.79
+    },
+    {
+      "day": "2026-01-16",
+      "adaptive_agent_15v": 1178.59,
+      "adaptive_agent_12v": 1150.68,
+      "static_equal_weight": 1112.57,
+      "SPY": 1194.0,
+      "BTC": 1022.43
+    },
+    {
+      "day": "2026-01-23",
+      "adaptive_agent_15v": 1226.9,
+      "adaptive_agent_12v": 1187.08,
+      "static_equal_weight": 1125.93,
+      "SPY": 1189.81,
+      "BTC": 957.99
+    },
+    {
+      "day": "2026-01-30",
+      "adaptive_agent_15v": 1207.4,
+      "adaptive_agent_12v": 1173.5,
+      "static_equal_weight": 1124.38,
+      "SPY": 1194.54,
+      "BTC": 900.45
+    },
+    {
+      "day": "2026-02-06",
+      "adaptive_agent_15v": 1230.38,
+      "adaptive_agent_12v": 1198.27,
+      "static_equal_weight": 1146.65,
+      "SPY": 1192.21,
+      "BTC": 755.17
+    },
+    {
+      "day": "2026-02-13",
+      "adaptive_agent_15v": 1245.91,
+      "adaptive_agent_12v": 1210.74,
+      "static_equal_weight": 1154.3,
+      "SPY": 1176.9,
+      "BTC": 737.01
+    },
+    {
+      "day": "2026-02-20",
+      "adaptive_agent_15v": 1269.64,
+      "adaptive_agent_12v": 1229.78,
+      "static_equal_weight": 1167.18,
+      "SPY": 1190.16,
+      "BTC": 727.88
+    },
+    {
+      "day": "2026-02-27",
+      "adaptive_agent_15v": 1286.27,
+      "adaptive_agent_12v": 1242.93,
+      "static_equal_weight": 1175.22,
+      "SPY": 1184.22,
+      "BTC": 705.15
+    },
+    {
+      "day": "2026-03-06",
+      "adaptive_agent_15v": 1271.02,
+      "adaptive_agent_12v": 1230.81,
+      "static_equal_weight": 1167.26,
+      "SPY": 1160.72,
+      "BTC": 729.28
+    },
+    {
+      "day": "2026-03-13",
+      "adaptive_agent_15v": 1272.57,
+      "adaptive_agent_12v": 1230.91,
+      "static_equal_weight": 1161.78,
+      "SPY": 1143.3,
+      "BTC": 759.59
+    },
+    {
+      "day": "2026-03-20",
+      "adaptive_agent_15v": 1253.96,
+      "adaptive_agent_12v": 1216.1,
+      "static_equal_weight": 1152.83,
+      "SPY": 1122.68,
+      "BTC": 754.82
+    },
+    {
+      "day": "2026-03-27",
+      "adaptive_agent_15v": 1280.12,
+      "adaptive_agent_12v": 1237.11,
+      "static_equal_weight": 1166.84,
+      "SPY": 1097.61,
+      "BTC": 710.04
+    },
+    {
+      "day": "2026-04-03",
+      "adaptive_agent_15v": 1284.77,
+      "adaptive_agent_12v": 1240.61,
+      "static_equal_weight": 1167.93,
+      "SPY": 1135.24,
+      "BTC": 715.93
+    },
+    {
+      "day": "2026-04-10",
+      "adaptive_agent_15v": 1257.24,
+      "adaptive_agent_12v": 1219.05,
+      "static_equal_weight": 1155.17,
+      "SPY": 1176.15,
+      "BTC": 781.12
+    },
+    {
+      "day": "2026-04-17",
+      "adaptive_agent_15v": 1251.65,
+      "adaptive_agent_12v": 1214.61,
+      "static_equal_weight": 1151.89,
+      "SPY": 1229.25,
+      "BTC": 825.51
+    },
+    {
+      "day": "2026-04-24",
+      "adaptive_agent_15v": 1281.1,
+      "adaptive_agent_12v": 1237.79,
+      "static_equal_weight": 1166.9,
+      "SPY": 1235.83,
+      "BTC": 829.03
+    },
+    {
+      "day": "2026-05-01",
+      "adaptive_agent_15v": 1295.95,
+      "adaptive_agent_12v": 1248.73,
+      "static_equal_weight": 1169.93,
+      "SPY": 1247.45,
+      "BTC": 836.77
+    },
+    {
+      "day": "2026-05-08",
+      "adaptive_agent_15v": 1297.45,
+      "adaptive_agent_12v": 1250.62,
+      "static_equal_weight": 1175.92,
+      "SPY": 1276.82,
+      "BTC": 858.26
+    },
+    {
+      "day": "2026-05-15",
+      "adaptive_agent_15v": 1303.18,
+      "adaptive_agent_12v": 1254.74,
+      "static_equal_weight": 1176.5,
+      "SPY": 1279.51,
+      "BTC": 846.26
+    },
+    {
+      "day": "2026-05-22",
+      "adaptive_agent_15v": 1307.22,
+      "adaptive_agent_12v": 1258.33,
+      "static_equal_weight": 1181.47,
+      "SPY": 1290.71,
+      "BTC": 807.97
+    },
+    {
+      "day": "2026-05-29",
+      "adaptive_agent_15v": 1312.8,
+      "adaptive_agent_12v": 1263.0,
+      "static_equal_weight": 1186.14,
+      "SPY": 1309.47,
+      "BTC": 785.33
+    },
+    {
+      "day": "2026-06-05",
+      "adaptive_agent_15v": 1314.53,
+      "adaptive_agent_12v": 1267.24,
+      "static_equal_weight": 1204.8,
+      "SPY": 1276.7,
+      "BTC": 652.07
+    },
+    {
+      "day": "2026-06-12",
+      "adaptive_agent_15v": 1322.56,
+      "adaptive_agent_12v": 1273.63,
+      "static_equal_weight": 1209.62,
+      "SPY": 1283.97,
+      "BTC": 680.12
+    },
+    {
+      "day": "2026-06-19",
+      "adaptive_agent_15v": 1319.78,
+      "adaptive_agent_12v": 1271.23,
+      "static_equal_weight": 1207.38,
+      "SPY": 1295.94,
+      "BTC": 673.2
+    },
+    {
+      "day": "2026-06-26",
+      "adaptive_agent_15v": 1320.42,
+      "adaptive_agent_12v": 1272.79,
+      "static_equal_weight": 1212.72,
+      "SPY": 1265.13,
+      "BTC": 642.37
+    },
+    {
+      "day": "2026-07-03",
+      "adaptive_agent_15v": 1313.19,
+      "adaptive_agent_12v": 1266.81,
+      "static_equal_weight": 1208.04,
+      "SPY": 1292.54,
+      "BTC": 658.1
+    },
+    {
+      "day": "2026-07-10",
+      "adaptive_agent_15v": 1311.82,
+      "adaptive_agent_12v": 1265.5,
+      "static_equal_weight": 1206.57,
+      "SPY": 1310.19,
+      "BTC": 686.37
+    },
+    {
+      "day": "2026-07-17",
+      "adaptive_agent_15v": 1298.89,
+      "adaptive_agent_12v": 1255.7,
+      "static_equal_weight": 1202.64,
+      "SPY": 1289.95,
+      "BTC": 683.93
+    },
+    {
+      "day": "2026-07-24",
+      "adaptive_agent_15v": 1318.48,
+      "adaptive_agent_12v": 1271.24,
+      "static_equal_weight": 1211.56,
+      "SPY": 1282.39,
+      "BTC": 686.06
+    },
+    {
+      "day": "2026-07-31",
+      "adaptive_agent_15v": 1309.91,
+      "adaptive_agent_12v": 1263.79,
+      "static_equal_weight": 1204.71,
+      "SPY": 1296.44,
+      "BTC": 672.31
+    },
+    {
+      "day": "2026-08-07",
+      "adaptive_agent_15v": 1328.48,
+      "adaptive_agent_12v": 1277.31,
+      "static_equal_weight": 1208.77,
+      "SPY": 1341.96,
+      "BTC": 694.43
+    },
+    {
+      "day": "2026-08-14",
+      "adaptive_agent_15v": 1336.15,
+      "adaptive_agent_12v": 1283.6,
+      "static_equal_weight": 1213.22,
+      "SPY": 1347.31,
+      "BTC": 674.05
+    },
+    {
+      "day": "2026-08-21",
+      "adaptive_agent_15v": 1312.65,
+      "adaptive_agent_12v": 1263.38,
+      "static_equal_weight": 1195.43,
+      "SPY": 1328.88,
+      "BTC": 838.44
+    },
+    {
+      "day": "2026-08-28",
+      "adaptive_agent_15v": 1298.68,
+      "adaptive_agent_12v": 1251.7,
+      "static_equal_weight": 1186.54,
+      "SPY": 1335.18,
+      "BTC": 833.04
+    },
+    {
+      "day": "2026-09-04",
+      "adaptive_agent_15v": 1317.67,
+      "adaptive_agent_12v": 1266.46,
+      "static_equal_weight": 1193.32,
+      "SPY": 1336.64,
+      "BTC": 852.75
+    },
+    {
+      "day": "2026-09-11",
+      "adaptive_agent_15v": 1325.07,
+      "adaptive_agent_12v": 1272.91,
+      "static_equal_weight": 1198.8,
+      "SPY": 1326.4,
+      "BTC": 826.01
+    },
+    {
+      "day": "2026-09-18",
+      "adaptive_agent_15v": 1338.03,
+      "adaptive_agent_12v": 1282.81,
+      "static_equal_weight": 1203.45,
+      "SPY": 1325.17,
+      "BTC": 865.91
+    },
+    {
+      "day": "2026-09-25",
+      "adaptive_agent_15v": 1357.1,
+      "adaptive_agent_12v": 1298.27,
+      "static_equal_weight": 1214.63,
+      "SPY": 1341.97,
+      "BTC": 899.45
+    },
+    {
+      "day": "2026-10-02",
+      "adaptive_agent_15v": 1360.44,
+      "adaptive_agent_12v": 1300.86,
+      "static_equal_weight": 1215.76,
+      "SPY": 1339.0,
+      "BTC": 904.4
+    },
+    {
+      "day": "2026-10-09",
+      "adaptive_agent_15v": 1368.12,
+      "adaptive_agent_12v": 1307.26,
+      "static_equal_weight": 1220.77,
+      "SPY": 1354.53,
+      "BTC": 883.52
+    },
+    {
+      "day": "2026-10-16",
+      "adaptive_agent_15v": 1358.06,
+      "adaptive_agent_12v": 1300.41,
+      "static_equal_weight": 1219.39,
+      "SPY": 1327.88,
+      "BTC": 872.33
+    },
+    {
+      "day": "2026-10-23",
+      "adaptive_agent_15v": 1370.19,
+      "adaptive_agent_12v": 1310.4,
+      "static_equal_weight": 1226.33,
+      "SPY": 1322.17,
+      "BTC": 867.76
+    },
+    {
+      "day": "2026-10-30",
+      "adaptive_agent_15v": 1378.66,
+      "adaptive_agent_12v": 1317.37,
+      "static_equal_weight": 1231.45,
+      "SPY": 1314.78,
+      "BTC": 826.27
+    },
+    {
+      "day": "2026-11-06",
+      "adaptive_agent_15v": 1322.82,
+      "adaptive_agent_12v": 1273.27,
+      "static_equal_weight": 1206.96,
+      "SPY": 1279.24,
+      "BTC": 810.74
+    },
+    {
+      "day": "2026-11-13",
+      "adaptive_agent_15v": 1349.82,
+      "adaptive_agent_12v": 1295.65,
+      "static_equal_weight": 1223.59,
+      "SPY": 1312.43,
+      "BTC": 730.49
+    },
+    {
+      "day": "2026-11-20",
+      "adaptive_agent_15v": 1361.2,
+      "adaptive_agent_12v": 1304.46,
+      "static_equal_weight": 1228.84,
+      "SPY": 1200.11,
+      "BTC": 629.34
+    },
+    {
+      "day": "2026-11-27",
+      "adaptive_agent_15v": 1353.72,
+      "adaptive_agent_12v": 1299.3,
+      "static_equal_weight": 1228.23,
+      "SPY": 1246.89,
+      "BTC": 646.25
+    }
+  ],
+  "weight_history": [
+    {
+      "day": "2025-01-03",
+      "scale": 1.8,
+      "sector_mom": 11.6,
+      "macro_trend_ls": 10.2,
+      "sector_mean_rev": 16.1,
+      "crypto_funding": 13.9,
+      "crypto_trend_ls": 17.7,
+      "hard_assets": 10.7,
+      "event_catalysts": 19.8
+    },
+    {
+      "day": "2025-01-10",
+      "scale": 1.8,
+      "sector_mom": 10.5,
+      "macro_trend_ls": 11.2,
+      "sector_mean_rev": 13.4,
+      "crypto_funding": 12.9,
+      "crypto_trend_ls": 16.4,
+      "hard_assets": 13.9,
+      "event_catalysts": 21.8
+    },
+    {
+      "day": "2025-01-17",
+      "scale": 1.8,
+      "sector_mom": 12.0,
+      "macro_trend_ls": 9.3,
+      "sector_mean_rev": 18.7,
+      "crypto_funding": 10.9,
+      "crypto_trend_ls": 15.5,
+      "hard_assets": 14.1,
+      "event_catalysts": 19.4
+    },
+    {
+      "day": "2025-01-24",
+      "scale": 1.8,
+      "sector_mom": 10.8,
+      "macro_trend_ls": 10.3,
+      "sector_mean_rev": 20.5,
+      "crypto_funding": 13.4,
+      "crypto_trend_ls": 13.1,
+      "hard_assets": 13.5,
+      "event_catalysts": 18.4
+    },
+    {
+      "day": "2025-01-31",
+      "scale": 1.8,
+      "sector_mom": 11.4,
+      "macro_trend_ls": 10.6,
+      "sector_mean_rev": 19.8,
+      "crypto_funding": 11.9,
+      "crypto_trend_ls": 13.5,
+      "hard_assets": 14.0,
+      "event_catalysts": 18.9
+    },
+    {
+      "day": "2025-02-07",
+      "scale": 1.8,
+      "sector_mom": 11.9,
+      "macro_trend_ls": 10.5,
+      "sector_mean_rev": 19.6,
+      "crypto_funding": 12.0,
+      "crypto_trend_ls": 14.6,
+      "hard_assets": 14.0,
+      "event_catalysts": 17.5
+    },
+    {
+      "day": "2025-02-14",
+      "scale": 1.8,
+      "sector_mom": 14.2,
+      "macro_trend_ls": 12.7,
+      "sector_mean_rev": 18.5,
+      "crypto_funding": 11.3,
+      "crypto_trend_ls": 12.1,
+      "hard_assets": 14.5,
+      "event_catalysts": 16.7
+    },
+    {
+      "day": "2025-02-21",
+      "scale": 1.8,
+      "sector_mom": 13.8,
+      "macro_trend_ls": 12.7,
+      "sector_mean_rev": 18.3,
+      "crypto_funding": 9.4,
+      "crypto_trend_ls": 13.3,
+      "hard_assets": 15.7,
+      "event_catalysts": 16.8
+    },
+    {
+      "day": "2025-02-28",
+      "scale": 1.8,
+      "sector_mom": 11.6,
+      "macro_trend_ls": 12.7,
+      "sector_mean_rev": 15.3,
+      "crypto_funding": 12.4,
+      "crypto_trend_ls": 17.3,
+      "hard_assets": 12.8,
+      "event_catalysts": 17.9
+    },
+    {
+      "day": "2025-03-07",
+      "scale": 1.8,
+      "sector_mom": 13.8,
+      "macro_trend_ls": 15.3,
+      "sector_mean_rev": 14.3,
+      "crypto_funding": 11.8,
+      "crypto_trend_ls": 13.9,
+      "hard_assets": 12.7,
+      "event_catalysts": 18.3
+    },
+    {
+      "day": "2025-03-14",
+      "scale": 1.8,
+      "sector_mom": 13.4,
+      "macro_trend_ls": 17.4,
+      "sector_mean_rev": 12.8,
+      "crypto_funding": 14.0,
+      "crypto_trend_ls": 14.2,
+      "hard_assets": 13.8,
+      "event_catalysts": 14.5
+    },
+    {
+      "day": "2025-03-21",
+      "scale": 1.8,
+      "sector_mom": 12.4,
+      "macro_trend_ls": 15.8,
+      "sector_mean_rev": 13.2,
+      "crypto_funding": 15.5,
+      "crypto_trend_ls": 14.2,
+      "hard_assets": 14.3,
+      "event_catalysts": 14.6
+    },
+    {
+      "day": "2025-03-28",
+      "scale": 1.8,
+      "sector_mom": 12.6,
+      "macro_trend_ls": 16.5,
+      "sector_mean_rev": 11.6,
+      "crypto_funding": 16.8,
+      "crypto_trend_ls": 13.2,
+      "hard_assets": 15.6,
+      "event_catalysts": 13.6
+    },
+    {
+      "day": "2025-04-04",
+      "scale": 1.8,
+      "sector_mom": 8.4,
+      "macro_trend_ls": 19.3,
+      "sector_mean_rev": 7.1,
+      "crypto_funding": 24.1,
+      "crypto_trend_ls": 16.1,
+      "hard_assets": 10.3,
+      "event_catalysts": 14.6
+    },
+    {
+      "day": "2025-04-11",
+      "scale": 1.8,
+      "sector_mom": 7.6,
+      "macro_trend_ls": 13.5,
+      "sector_mean_rev": 9.8,
+      "crypto_funding": 25.9,
+      "crypto_trend_ls": 14.8,
+      "hard_assets": 9.2,
+      "event_catalysts": 19.2
+    },
+    {
+      "day": "2025-04-18",
+      "scale": 1.8,
+      "sector_mom": 8.0,
+      "macro_trend_ls": 12.9,
+      "sector_mean_rev": 9.1,
+      "crypto_funding": 24.9,
+      "crypto_trend_ls": 12.4,
+      "hard_assets": 9.4,
+      "event_catalysts": 23.2
+    },
+    {
+      "day": "2025-04-25",
+      "scale": 1.8,
+      "sector_mom": 10.9,
+      "macro_trend_ls": 12.3,
+      "sector_mean_rev": 9.9,
+      "crypto_funding": 22.6,
+      "crypto_trend_ls": 12.3,
+      "hard_assets": 10.3,
+      "event_catalysts": 21.7
+    },
+    {
+      "day": "2025-05-02",
+      "scale": 1.8,
+      "sector_mom": 11.2,
+      "macro_trend_ls": 12.5,
+      "sector_mean_rev": 9.9,
+      "crypto_funding": 22.8,
+      "crypto_trend_ls": 12.5,
+      "hard_assets": 9.5,
+      "event_catalysts": 21.6
+    },
+    {
+      "day": "2025-05-09",
+      "scale": 1.8,
+      "sector_mom": 13.0,
+      "macro_trend_ls": 12.6,
+      "sector_mean_rev": 10.4,
+      "crypto_funding": 23.2,
+      "crypto_trend_ls": 13.9,
+      "hard_assets": 10.5,
+      "event_catalysts": 16.4
+    },
+    {
+      "day": "2025-05-16",
+      "scale": 1.8,
+      "sector_mom": 14.2,
+      "macro_trend_ls": 13.8,
+      "sector_mean_rev": 11.2,
+      "crypto_funding": 23.6,
+      "crypto_trend_ls": 13.8,
+      "hard_assets": 10.7,
+      "event_catalysts": 12.7
+    },
+    {
+      "day": "2025-05-23",
+      "scale": 1.8,
+      "sector_mom": 14.7,
+      "macro_trend_ls": 13.5,
+      "sector_mean_rev": 11.2,
+      "crypto_funding": 23.8,
+      "crypto_trend_ls": 13.1,
+      "hard_assets": 11.3,
+      "event_catalysts": 12.4
+    },
+    {
+      "day": "2025-05-30",
+      "scale": 1.8,
+      "sector_mom": 15.6,
+      "macro_trend_ls": 14.0,
+      "sector_mean_rev": 12.6,
+      "crypto_funding": 20.2,
+      "crypto_trend_ls": 12.5,
+      "hard_assets": 11.6,
+      "event_catalysts": 13.4
+    },
+    {
+      "day": "2025-06-06",
+      "scale": 1.8,
+      "sector_mom": 15.4,
+      "macro_trend_ls": 13.5,
+      "sector_mean_rev": 11.5,
+      "crypto_funding": 18.3,
+      "crypto_trend_ls": 11.7,
+      "hard_assets": 12.0,
+      "event_catalysts": 17.5
+    },
+    {
+      "day": "2025-06-13",
+      "scale": 1.8,
+      "sector_mom": 16.1,
+      "macro_trend_ls": 13.7,
+      "sector_mean_rev": 11.8,
+      "crypto_funding": 17.1,
+      "crypto_trend_ls": 12.1,
+      "hard_assets": 15.3,
+      "event_catalysts": 13.9
+    },
+    {
+      "day": "2025-06-20",
+      "scale": 1.8,
+      "sector_mom": 13.7,
+      "macro_trend_ls": 12.3,
+      "sector_mean_rev": 11.2,
+      "crypto_funding": 17.6,
+      "crypto_trend_ls": 12.9,
+      "hard_assets": 15.0,
+      "event_catalysts": 17.3
+    },
+    {
+      "day": "2025-06-27",
+      "scale": 1.8,
+      "sector_mom": 11.8,
+      "macro_trend_ls": 13.9,
+      "sector_mean_rev": 13.0,
+      "crypto_funding": 18.3,
+      "crypto_trend_ls": 12.9,
+      "hard_assets": 12.0,
+      "event_catalysts": 18.1
+    },
+    {
+      "day": "2025-07-04",
+      "scale": 1.8,
+      "sector_mom": 13.1,
+      "macro_trend_ls": 14.9,
+      "sector_mean_rev": 13.1,
+      "crypto_funding": 17.5,
+      "crypto_trend_ls": 11.7,
+      "hard_assets": 13.7,
+      "event_catalysts": 16.1
+    },
+    {
+      "day": "2025-07-11",
+      "scale": 1.8,
+      "sector_mom": 13.2,
+      "macro_trend_ls": 16.2,
+      "sector_mean_rev": 12.3,
+      "crypto_funding": 20.3,
+      "crypto_trend_ls": 10.5,
+      "hard_assets": 14.4,
+      "event_catalysts": 13.2
+    },
+    {
+      "day": "2025-07-18",
+      "scale": 1.8,
+      "sector_mom": 12.2,
+      "macro_trend_ls": 17.8,
+      "sector_mean_rev": 12.1,
+      "crypto_funding": 14.7,
+      "crypto_trend_ls": 16.0,
+      "hard_assets": 13.5,
+      "event_catalysts": 13.8
+    },
+    {
+      "day": "2025-07-25",
+      "scale": 1.8,
+      "sector_mom": 12.9,
+      "macro_trend_ls": 18.7,
+      "sector_mean_rev": 11.9,
+      "crypto_funding": 15.7,
+      "crypto_trend_ls": 15.8,
+      "hard_assets": 12.4,
+      "event_catalysts": 12.6
+    },
+    {
+      "day": "2025-08-01",
+      "scale": 1.8,
+      "sector_mom": 10.5,
+      "macro_trend_ls": 14.1,
+      "sector_mean_rev": 13.2,
+      "crypto_funding": 20.0,
+      "crypto_trend_ls": 13.1,
+      "hard_assets": 14.6,
+      "event_catalysts": 14.4
+    },
+    {
+      "day": "2025-08-08",
+      "scale": 1.8,
+      "sector_mom": 13.3,
+      "macro_trend_ls": 15.4,
+      "sector_mean_rev": 15.4,
+      "crypto_funding": 16.0,
+      "crypto_trend_ls": 11.5,
+      "hard_assets": 14.0,
+      "event_catalysts": 14.4
+    },
+    {
+      "day": "2025-08-15",
+      "scale": 1.8,
+      "sector_mom": 13.6,
+      "macro_trend_ls": 16.6,
+      "sector_mean_rev": 16.1,
+      "crypto_funding": 12.6,
+      "crypto_trend_ls": 12.9,
+      "hard_assets": 13.1,
+      "event_catalysts": 15.1
+    },
+    {
+      "day": "2025-08-22",
+      "scale": 1.8,
+      "sector_mom": 14.8,
+      "macro_trend_ls": 17.0,
+      "sector_mean_rev": 16.6,
+      "crypto_funding": 11.9,
+      "crypto_trend_ls": 14.7,
+      "hard_assets": 14.5,
+      "event_catalysts": 10.5
+    },
+    {
+      "day": "2025-08-29",
+      "scale": 1.8,
+      "sector_mom": 13.5,
+      "macro_trend_ls": 15.0,
+      "sector_mean_rev": 16.9,
+      "crypto_funding": 16.4,
+      "crypto_trend_ls": 12.8,
+      "hard_assets": 15.9,
+      "event_catalysts": 9.5
+    },
+    {
+      "day": "2025-09-05",
+      "scale": 1.8,
+      "sector_mom": 15.8,
+      "macro_trend_ls": 16.2,
+      "sector_mean_rev": 16.8,
+      "crypto_funding": 12.8,
+      "crypto_trend_ls": 12.4,
+      "hard_assets": 18.3,
+      "event_catalysts": 7.7
+    },
+    {
+      "day": "2025-09-12",
+      "scale": 1.8,
+      "sector_mom": 17.7,
+      "macro_trend_ls": 17.6,
+      "sector_mean_rev": 15.5,
+      "crypto_funding": 11.7,
+      "crypto_trend_ls": 11.4,
+      "hard_assets": 19.2,
+      "event_catalysts": 6.9
+    },
+    {
+      "day": "2025-09-19",
+      "scale": 1.8,
+      "sector_mom": 20.5,
+      "macro_trend_ls": 18.7,
+      "sector_mean_rev": 14.9,
+      "crypto_funding": 9.9,
+      "crypto_trend_ls": 10.6,
+      "hard_assets": 18.6,
+      "event_catalysts": 6.8
+    },
+    {
+      "day": "2025-09-26",
+      "scale": 1.8,
+      "sector_mom": 22.5,
+      "macro_trend_ls": 16.8,
+      "sector_mean_rev": 13.6,
+      "crypto_funding": 10.5,
+      "crypto_trend_ls": 7.7,
+      "hard_assets": 22.6,
+      "event_catalysts": 6.4
+    },
+    {
+      "day": "2025-10-03",
+      "scale": 1.8,
+      "sector_mom": 25.6,
+      "macro_trend_ls": 17.5,
+      "sector_mean_rev": 13.1,
+      "crypto_funding": 9.8,
+      "crypto_trend_ls": 6.0,
+      "hard_assets": 21.1,
+      "event_catalysts": 6.9
+    },
+    {
+      "day": "2025-10-10",
+      "scale": 1.8,
+      "sector_mom": 24.9,
+      "macro_trend_ls": 13.7,
+      "sector_mean_rev": 13.1,
+      "crypto_funding": 11.3,
+      "crypto_trend_ls": 5.0,
+      "hard_assets": 24.8,
+      "event_catalysts": 7.2
+    },
+    {
+      "day": "2025-10-17",
+      "scale": 1.8,
+      "sector_mom": 26.5,
+      "macro_trend_ls": 13.9,
+      "sector_mean_rev": 14.2,
+      "crypto_funding": 9.7,
+      "crypto_trend_ls": 5.0,
+      "hard_assets": 24.6,
+      "event_catalysts": 6.1
+    },
+    {
+      "day": "2025-10-24",
+      "scale": 1.8,
+      "sector_mom": 25.5,
+      "macro_trend_ls": 13.4,
+      "sector_mean_rev": 16.0,
+      "crypto_funding": 9.5,
+      "crypto_trend_ls": 5.0,
+      "hard_assets": 22.5,
+      "event_catalysts": 8.0
+    },
+    {
+      "day": "2025-10-31",
+      "scale": 1.8,
+      "sector_mom": 27.3,
+      "macro_trend_ls": 13.5,
+      "sector_mean_rev": 13.8,
+      "crypto_funding": 8.9,
+      "crypto_trend_ls": 5.4,
+      "hard_assets": 20.2,
+      "event_catalysts": 11.0
+    },
+    {
+      "day": "2025-11-07",
+      "scale": 1.8,
+      "sector_mom": 22.3,
+      "macro_trend_ls": 13.6,
+      "sector_mean_rev": 14.8,
+      "crypto_funding": 11.1,
+      "crypto_trend_ls": 6.6,
+      "hard_assets": 20.1,
+      "event_catalysts": 11.4
+    },
+    {
+      "day": "2025-11-14",
+      "scale": 1.8,
+      "sector_mom": 21.7,
+      "macro_trend_ls": 13.8,
+      "sector_mean_rev": 13.7,
+      "crypto_funding": 11.0,
+      "crypto_trend_ls": 7.9,
+      "hard_assets": 19.3,
+      "event_catalysts": 12.6
+    },
+    {
+      "day": "2025-11-21",
+      "scale": 1.8,
+      "sector_mom": 19.8,
+      "macro_trend_ls": 16.2,
+      "sector_mean_rev": 10.7,
+      "crypto_funding": 14.9,
+      "crypto_trend_ls": 10.8,
+      "hard_assets": 17.3,
+      "event_catalysts": 10.3
+    },
+    {
+      "day": "2025-11-28",
+      "scale": 1.8,
+      "sector_mom": 25.9,
+      "macro_trend_ls": 13.1,
+      "sector_mean_rev": 12.9,
+      "crypto_funding": 11.0,
+      "crypto_trend_ls": 8.3,
+      "hard_assets": 19.4,
+      "event_catalysts": 9.5
+    },
+    {
+      "day": "2025-12-05",
+      "scale": 1.8,
+      "sector_mom": 26.2,
+      "macro_trend_ls": 13.0,
+      "sector_mean_rev": 13.2,
+      "crypto_funding": 9.1,
+      "crypto_trend_ls": 9.1,
+      "hard_assets": 19.5,
+      "event_catalysts": 9.9
+    },
+    {
+      "day": "2025-12-12",
+      "scale": 1.8,
+      "sector_mom": 24.7,
+      "macro_trend_ls": 12.6,
+      "sector_mean_rev": 12.4,
+      "crypto_funding": 9.0,
+      "crypto_trend_ls": 8.9,
+      "hard_assets": 18.4,
+      "event_catalysts": 13.9
+    },
+    {
+      "day": "2025-12-19",
+      "scale": 1.8,
+      "sector_mom": 25.0,
+      "macro_trend_ls": 12.6,
+      "sector_mean_rev": 13.3,
+      "crypto_funding": 8.5,
+      "crypto_trend_ls": 9.0,
+      "hard_assets": 18.8,
+      "event_catalysts": 12.8
+    },
+    {
+      "day": "2025-12-26",
+      "scale": 1.8,
+      "sector_mom": 28.0,
+      "macro_trend_ls": 13.3,
+      "sector_mean_rev": 12.4,
+      "crypto_funding": 6.9,
+      "crypto_trend_ls": 8.1,
+      "hard_assets": 20.7,
+      "event_catalysts": 10.6
+    },
+    {
+      "day": "2026-01-02",
+      "scale": 1.8,
+      "sector_mom": 24.4,
+      "macro_trend_ls": 12.1,
+      "sector_mean_rev": 14.4,
+      "crypto_funding": 10.9,
+      "crypto_trend_ls": 7.6,
+      "hard_assets": 18.4,
+      "event_catalysts": 12.3
+    },
+    {
+      "day": "2026-01-09",
+      "scale": 1.8,
+      "sector_mom": 25.8,
+      "macro_trend_ls": 11.4,
+      "sector_mean_rev": 13.5,
+      "crypto_funding": 10.5,
+      "crypto_trend_ls": 6.6,
+      "hard_assets": 19.4,
+      "event_catalysts": 12.9
+    },
+    {
+      "day": "2026-01-16",
+      "scale": 1.8,
+      "sector_mom": 28.6,
+      "macro_trend_ls": 11.0,
+      "sector_mean_rev": 12.8,
+      "crypto_funding": 8.4,
+      "crypto_trend_ls": 6.6,
+      "hard_assets": 20.5,
+      "event_catalysts": 12.2
+    },
+    {
+      "day": "2026-01-23",
+      "scale": 1.8,
+      "sector_mom": 27.2,
+      "macro_trend_ls": 12.0,
+      "sector_mean_rev": 11.6,
+      "crypto_funding": 8.3,
+      "crypto_trend_ls": 5.6,
+      "hard_assets": 25.1,
+      "event_catalysts": 10.2
+    },
+    {
+      "day": "2026-01-30",
+      "scale": 1.3,
+      "sector_mom": 24.7,
+      "macro_trend_ls": 12.8,
+      "sector_mean_rev": 13.5,
+      "crypto_funding": 8.5,
+      "crypto_trend_ls": 8.3,
+      "hard_assets": 21.8,
+      "event_catalysts": 10.4
+    },
+    {
+      "day": "2026-02-06",
+      "scale": 1.62,
+      "sector_mom": 23.7,
+      "macro_trend_ls": 14.0,
+      "sector_mean_rev": 12.0,
+      "crypto_funding": 10.2,
+      "crypto_trend_ls": 11.6,
+      "hard_assets": 18.5,
+      "event_catalysts": 10.0
+    },
+    {
+      "day": "2026-02-13",
+      "scale": 1.54,
+      "sector_mom": 23.8,
+      "macro_trend_ls": 13.5,
+      "sector_mean_rev": 12.7,
+      "crypto_funding": 10.7,
+      "crypto_trend_ls": 11.6,
+      "hard_assets": 18.7,
+      "event_catalysts": 8.9
+    },
+    {
+      "day": "2026-02-20",
+      "scale": 1.52,
+      "sector_mom": 23.2,
+      "macro_trend_ls": 12.8,
+      "sector_mean_rev": 16.0,
+      "crypto_funding": 10.4,
+      "crypto_trend_ls": 10.2,
+      "hard_assets": 19.2,
+      "event_catalysts": 8.2
+    },
+    {
+      "day": "2026-02-27",
+      "scale": 1.54,
+      "sector_mom": 22.6,
+      "macro_trend_ls": 13.7,
+      "sector_mean_rev": 16.1,
+      "crypto_funding": 9.1,
+      "crypto_trend_ls": 9.9,
+      "hard_assets": 20.7,
+      "event_catalysts": 7.8
+    },
+    {
+      "day": "2026-03-06",
+      "scale": 1.67,
+      "sector_mom": 17.9,
+      "macro_trend_ls": 14.0,
+      "sector_mean_rev": 14.5,
+      "crypto_funding": 7.7,
+      "crypto_trend_ls": 10.3,
+      "hard_assets": 26.4,
+      "event_catalysts": 9.3
+    },
+    {
+      "day": "2026-03-13",
+      "scale": 1.52,
+      "sector_mom": 20.6,
+      "macro_trend_ls": 14.2,
+      "sector_mean_rev": 15.3,
+      "crypto_funding": 6.4,
+      "crypto_trend_ls": 9.5,
+      "hard_assets": 27.1,
+      "event_catalysts": 7.0
+    },
+    {
+      "day": "2026-03-20",
+      "scale": 1.53,
+      "sector_mom": 21.9,
+      "macro_trend_ls": 16.6,
+      "sector_mean_rev": 10.5,
+      "crypto_funding": 7.2,
+      "crypto_trend_ls": 10.0,
+      "hard_assets": 26.1,
+      "event_catalysts": 7.7
+    },
+    {
+      "day": "2026-03-27",
+      "scale": 1.45,
+      "sector_mom": 23.4,
+      "macro_trend_ls": 16.8,
+      "sector_mean_rev": 10.6,
+      "crypto_funding": 6.4,
+      "crypto_trend_ls": 10.3,
+      "hard_assets": 24.2,
+      "event_catalysts": 8.4
+    },
+    {
+      "day": "2026-04-03",
+      "scale": 1.4,
+      "sector_mom": 22.9,
+      "macro_trend_ls": 13.6,
+      "sector_mean_rev": 13.5,
+      "crypto_funding": 6.0,
+      "crypto_trend_ls": 10.4,
+      "hard_assets": 26.5,
+      "event_catalysts": 7.1
+    },
+    {
+      "day": "2026-04-10",
+      "scale": 1.46,
+      "sector_mom": 20.4,
+      "macro_trend_ls": 12.1,
+      "sector_mean_rev": 14.3,
+      "crypto_funding": 7.4,
+      "crypto_trend_ls": 9.9,
+      "hard_assets": 26.9,
+      "event_catalysts": 9.1
+    },
+    {
+      "day": "2026-04-17",
+      "scale": 1.49,
+      "sector_mom": 19.2,
+      "macro_trend_ls": 13.6,
+      "sector_mean_rev": 14.0,
+      "crypto_funding": 7.2,
+      "crypto_trend_ls": 10.1,
+      "hard_assets": 26.5,
+      "event_catalysts": 9.4
+    },
+    {
+      "day": "2026-04-24",
+      "scale": 1.36,
+      "sector_mom": 24.3,
+      "macro_trend_ls": 12.3,
+      "sector_mean_rev": 13.3,
+      "crypto_funding": 6.8,
+      "crypto_trend_ls": 9.5,
+      "hard_assets": 24.3,
+      "event_catalysts": 9.6
+    },
+    {
+      "day": "2026-05-01",
+      "scale": 1.28,
+      "sector_mom": 26.8,
+      "macro_trend_ls": 12.5,
+      "sector_mean_rev": 13.4,
+      "crypto_funding": 5.0,
+      "crypto_trend_ls": 9.2,
+      "hard_assets": 23.8,
+      "event_catalysts": 9.2
+    },
+    {
+      "day": "2026-05-08",
+      "scale": 1.37,
+      "sector_mom": 24.6,
+      "macro_trend_ls": 13.0,
+      "sector_mean_rev": 14.7,
+      "crypto_funding": 7.2,
+      "crypto_trend_ls": 8.5,
+      "hard_assets": 22.8,
+      "event_catalysts": 9.3
+    },
+    {
+      "day": "2026-05-15",
+      "scale": 1.33,
+      "sector_mom": 25.4,
+      "macro_trend_ls": 12.0,
+      "sector_mean_rev": 15.5,
+      "crypto_funding": 7.0,
+      "crypto_trend_ls": 7.9,
+      "hard_assets": 22.7,
+      "event_catalysts": 9.4
+    },
+    {
+      "day": "2026-05-22",
+      "scale": 1.36,
+      "sector_mom": 25.0,
+      "macro_trend_ls": 11.7,
+      "sector_mean_rev": 16.1,
+      "crypto_funding": 9.9,
+      "crypto_trend_ls": 7.0,
+      "hard_assets": 20.8,
+      "event_catalysts": 9.5
+    },
+    {
+      "day": "2026-05-29",
+      "scale": 1.38,
+      "sector_mom": 25.0,
+      "macro_trend_ls": 12.5,
+      "sector_mean_rev": 16.3,
+      "crypto_funding": 10.5,
+      "crypto_trend_ls": 7.4,
+      "hard_assets": 18.8,
+      "event_catalysts": 9.5
+    },
+    {
+      "day": "2026-06-05",
+      "scale": 1.7,
+      "sector_mom": 17.0,
+      "macro_trend_ls": 15.2,
+      "sector_mean_rev": 15.8,
+      "crypto_funding": 7.8,
+      "crypto_trend_ls": 16.8,
+      "hard_assets": 16.2,
+      "event_catalysts": 11.2
+    },
+    {
+      "day": "2026-06-12",
+      "scale": 1.8,
+      "sector_mom": 17.6,
+      "macro_trend_ls": 14.4,
+      "sector_mean_rev": 18.0,
+      "crypto_funding": 8.1,
+      "crypto_trend_ls": 14.2,
+      "hard_assets": 15.9,
+      "event_catalysts": 12.0
+    },
+    {
+      "day": "2026-06-19",
+      "scale": 1.8,
+      "sector_mom": 19.0,
+      "macro_trend_ls": 15.8,
+      "sector_mean_rev": 17.1,
+      "crypto_funding": 7.9,
+      "crypto_trend_ls": 14.2,
+      "hard_assets": 15.1,
+      "event_catalysts": 10.9
+    },
+    {
+      "day": "2026-06-26",
+      "scale": 1.8,
+      "sector_mom": 15.3,
+      "macro_trend_ls": 17.7,
+      "sector_mean_rev": 15.7,
+      "crypto_funding": 10.9,
+      "crypto_trend_ls": 15.0,
+      "hard_assets": 14.7,
+      "event_catalysts": 10.7
+    },
+    {
+      "day": "2026-07-03",
+      "scale": 1.8,
+      "sector_mom": 15.4,
+      "macro_trend_ls": 15.2,
+      "sector_mean_rev": 21.0,
+      "crypto_funding": 9.1,
+      "crypto_trend_ls": 14.1,
+      "hard_assets": 14.1,
+      "event_catalysts": 11.2
+    },
+    {
+      "day": "2026-07-10",
+      "scale": 1.8,
+      "sector_mom": 15.9,
+      "macro_trend_ls": 13.8,
+      "sector_mean_rev": 22.7,
+      "crypto_funding": 9.7,
+      "crypto_trend_ls": 12.5,
+      "hard_assets": 14.3,
+      "event_catalysts": 11.1
+    },
+    {
+      "day": "2026-07-17",
+      "scale": 1.8,
+      "sector_mom": 13.1,
+      "macro_trend_ls": 12.6,
+      "sector_mean_rev": 21.3,
+      "crypto_funding": 9.6,
+      "crypto_trend_ls": 12.8,
+      "hard_assets": 15.8,
+      "event_catalysts": 14.8
+    },
+    {
+      "day": "2026-07-24",
+      "scale": 1.8,
+      "sector_mom": 14.7,
+      "macro_trend_ls": 12.0,
+      "sector_mean_rev": 21.6,
+      "crypto_funding": 8.7,
+      "crypto_trend_ls": 12.6,
+      "hard_assets": 16.3,
+      "event_catalysts": 14.1
+    },
+    {
+      "day": "2026-07-31",
+      "scale": 1.8,
+      "sector_mom": 13.8,
+      "macro_trend_ls": 11.9,
+      "sector_mean_rev": 23.8,
+      "crypto_funding": 8.1,
+      "crypto_trend_ls": 12.9,
+      "hard_assets": 15.8,
+      "event_catalysts": 13.8
+    },
+    {
+      "day": "2026-08-07",
+      "scale": 1.8,
+      "sector_mom": 13.6,
+      "macro_trend_ls": 10.1,
+      "sector_mean_rev": 29.3,
+      "crypto_funding": 8.0,
+      "crypto_trend_ls": 12.1,
+      "hard_assets": 14.1,
+      "event_catalysts": 12.9
+    },
+    {
+      "day": "2026-08-14",
+      "scale": 1.8,
+      "sector_mom": 14.8,
+      "macro_trend_ls": 9.7,
+      "sector_mean_rev": 28.2,
+      "crypto_funding": 8.9,
+      "crypto_trend_ls": 10.9,
+      "hard_assets": 14.9,
+      "event_catalysts": 12.6
+    },
+    {
+      "day": "2026-08-21",
+      "scale": 1.8,
+      "sector_mom": 15.8,
+      "macro_trend_ls": 7.8,
+      "sector_mean_rev": 29.3,
+      "crypto_funding": 9.0,
+      "crypto_trend_ls": 6.0,
+      "hard_assets": 18.8,
+      "event_catalysts": 13.2
+    },
+    {
+      "day": "2026-08-28",
+      "scale": 1.8,
+      "sector_mom": 15.5,
+      "macro_trend_ls": 7.6,
+      "sector_mean_rev": 30.6,
+      "crypto_funding": 7.8,
+      "crypto_trend_ls": 6.5,
+      "hard_assets": 16.8,
+      "event_catalysts": 15.2
+    },
+    {
+      "day": "2026-09-04",
+      "scale": 1.8,
+      "sector_mom": 17.5,
+      "macro_trend_ls": 7.7,
+      "sector_mean_rev": 29.6,
+      "crypto_funding": 6.5,
+      "crypto_trend_ls": 6.5,
+      "hard_assets": 18.0,
+      "event_catalysts": 14.3
+    },
+    {
+      "day": "2026-09-11",
+      "scale": 1.8,
+      "sector_mom": 19.3,
+      "macro_trend_ls": 7.0,
+      "sector_mean_rev": 26.6,
+      "crypto_funding": 7.9,
+      "crypto_trend_ls": 6.4,
+      "hard_assets": 18.9,
+      "event_catalysts": 13.9
+    },
+    {
+      "day": "2026-09-18",
+      "scale": 1.8,
+      "sector_mom": 18.6,
+      "macro_trend_ls": 7.0,
+      "sector_mean_rev": 28.5,
+      "crypto_funding": 7.5,
+      "crypto_trend_ls": 6.7,
+      "hard_assets": 17.4,
+      "event_catalysts": 14.3
+    },
+    {
+      "day": "2026-09-25",
+      "scale": 1.8,
+      "sector_mom": 18.8,
+      "macro_trend_ls": 7.9,
+      "sector_mean_rev": 28.4,
+      "crypto_funding": 7.2,
+      "crypto_trend_ls": 8.2,
+      "hard_assets": 15.0,
+      "event_catalysts": 14.6
+    },
+    {
+      "day": "2026-10-02",
+      "scale": 1.8,
+      "sector_mom": 19.7,
+      "macro_trend_ls": 9.2,
+      "sector_mean_rev": 27.3,
+      "crypto_funding": 7.1,
+      "crypto_trend_ls": 7.8,
+      "hard_assets": 14.5,
+      "event_catalysts": 14.4
+    },
+    {
+      "day": "2026-10-09",
+      "scale": 1.8,
+      "sector_mom": 17.7,
+      "macro_trend_ls": 8.3,
+      "sector_mean_rev": 25.9,
+      "crypto_funding": 9.3,
+      "crypto_trend_ls": 6.6,
+      "hard_assets": 14.6,
+      "event_catalysts": 17.6
+    },
+    {
+      "day": "2026-10-16",
+      "scale": 1.8,
+      "sector_mom": 12.7,
+      "macro_trend_ls": 7.1,
+      "sector_mean_rev": 17.8,
+      "crypto_funding": 8.9,
+      "crypto_trend_ls": 6.9,
+      "hard_assets": 17.0,
+      "event_catalysts": 29.5
+    },
+    {
+      "day": "2026-10-23",
+      "scale": 1.8,
+      "sector_mom": 13.5,
+      "macro_trend_ls": 8.6,
+      "sector_mean_rev": 17.9,
+      "crypto_funding": 8.2,
+      "crypto_trend_ls": 6.7,
+      "hard_assets": 17.9,
+      "event_catalysts": 27.2
+    },
+    {
+      "day": "2026-10-30",
+      "scale": 1.8,
+      "sector_mom": 13.9,
+      "macro_trend_ls": 9.1,
+      "sector_mean_rev": 18.6,
+      "crypto_funding": 8.0,
+      "crypto_trend_ls": 7.3,
+      "hard_assets": 17.2,
+      "event_catalysts": 26.0
+    },
+    {
+      "day": "2026-11-06",
+      "scale": 1.8,
+      "sector_mom": 11.2,
+      "macro_trend_ls": 9.9,
+      "sector_mean_rev": 17.4,
+      "crypto_funding": 8.8,
+      "crypto_trend_ls": 10.3,
+      "hard_assets": 15.4,
+      "event_catalysts": 27.0
+    },
+    {
+      "day": "2026-11-13",
+      "scale": 1.8,
+      "sector_mom": 12.4,
+      "macro_trend_ls": 8.0,
+      "sector_mean_rev": 19.6,
+      "crypto_funding": 9.4,
+      "crypto_trend_ls": 14.1,
+      "hard_assets": 11.8,
+      "event_catalysts": 24.7
+    },
+    {
+      "day": "2026-11-20",
+      "scale": 1.8,
+      "sector_mom": 7.6,
+      "macro_trend_ls": 12.8,
+      "sector_mean_rev": 14.4,
+      "crypto_funding": 8.0,
+      "crypto_trend_ls": 19.7,
+      "hard_assets": 11.0,
+      "event_catalysts": 26.6
+    },
+    {
+      "day": "2026-11-27",
+      "scale": 1.8,
+      "sector_mom": 8.3,
+      "macro_trend_ls": 11.3,
+      "sector_mean_rev": 18.3,
+      "crypto_funding": 7.9,
+      "crypto_trend_ls": 18.5,
+      "hard_assets": 11.7,
+      "event_catalysts": 24.0
+    }
+  ]
+}

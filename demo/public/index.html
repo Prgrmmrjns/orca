@@ -85,6 +85,57 @@
 
     <section class="grid" id="kpiStrip"></section>
 
+    <section class="panel" id="agentSection">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+        <h2 style="margin:0">Adaptive Learning Agent (2023–24 Train → 2025+ Online Adapting)</h2>
+        <div class="pills" id="agentBadges"></div>
+      </div>
+      <div class="grid" id="agentKpis" style="margin-top:0;margin-bottom:12px"></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px">
+        <div>
+          <h2>2025–2026 Strict Out-of-Sample Equity (€1,000)</h2>
+          <canvas id="agentOosChart"></canvas>
+        </div>
+        <div>
+          <h2>Iterative Tool Weight Shifts (2025–2026)</h2>
+          <canvas id="agentWeightChart"></canvas>
+        </div>
+      </div>
+      <h2 style="margin-top:16px">Agent Tool Allocation (Learned Online)</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Tool</th><th>Market</th><th class="num">Train 23–24 Sh</th>
+              <th class="num">OOS 25–26 CAGR</th><th class="num">OOS 25–26 Sh</th><th class="num">OOS MaxDD</th>
+              <th class="num">Online Score</th><th class="num">Agent Wt</th>
+            </tr>
+          </thead>
+          <tbody id="agentToolsTable"></tbody>
+        </table>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin-top:16px">
+        <div>
+          <h2>Live Agent Positions (What &amp; How Much)</h2>
+          <div style="overflow-x:auto;max-height:280px">
+            <table>
+              <thead><tr><th>Symbol</th><th>Mkt</th><th>Side</th><th class="num">Wt</th><th class="num">Notional</th><th class="num">Unr. PnL</th></tr></thead>
+              <tbody id="agentPosTable"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h2>Agent Decision Journal</h2>
+          <div style="overflow-x:auto;max-height:280px">
+            <table>
+              <thead><tr><th>Date</th><th>Regime</th><th class="num">Scale</th><th>Rationale</th></tr></thead>
+              <tbody id="agentJournalTable"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="panel">
       <h2>Parallel Books (Live Forward Test vs 2024–2026 Holdout)</h2>
       <div style="overflow-x:auto">
@@ -194,7 +245,8 @@
     const fmtPct = (v) => v == null ? "—" : (v >= 0 ? "+" : "") + Number(v).toFixed(2) + "%";
     const cls = (v) => (v || 0) >= 0 ? "up" : "down";
 
-    let STATE = null, BT = null, EV = null, EV_BT = null, CHART = null, ACTIVE_CHART = "backtest", ACTIVE_BOOK = ORDER[0];
+    let STATE = null, BT = null, EV = null, EV_BT = null, AG = null, AG_BT = null;
+    let CHART = null, AGENT_OOS_CHART = null, AGENT_WT_CHART = null, ACTIVE_CHART = "backtest", ACTIVE_BOOK = ORDER[0];
 
     function renderKpis() {
       const b = STATE.books?.all_weather_combo;
@@ -405,6 +457,115 @@
       </tr>`).join("") || `<tr><td colspan="6" class="muted">No items scanned yet.</td></tr>`;
     }
 
+    function renderAgent() {
+      if (!AG || !AG_BT) return;
+      const reg = AG.regime || {};
+      const oos15 = AG_BT.oos?.adaptive_agent_15v || {};
+      const oosSpy = AG_BT.oos?.SPY || {};
+      const oosBtc = AG_BT.oos?.BTC || {};
+      document.getElementById("agentBadges").innerHTML = `
+        <span class="pill">REGIME: ${reg.regime || "—"}</span>
+        <span class="pill green">SCALE: ${Number(AG.gross_scale || 1).toFixed(2)}x · SPY VOL ${reg.spy_vol20_pct || "—"}%</span>
+      `;
+      document.getElementById("agentKpis").innerHTML = [
+        { lbl: "Live Adaptive Agent", val: fmtEur(AG.equity_eur), sub: `${fmtPct(AG.return_pct)} · ${Object.keys(AG.positions || {}).length} open legs` },
+        { lbl: "OOS 2025–26 CAGR", val: fmtPct(oos15.cagr_pct), sub: `SPY ${fmtPct(oosSpy.cagr_pct)} · BTC ${fmtPct(oosBtc.cagr_pct)}` },
+        { lbl: "OOS 2025–26 Sharpe", val: `${Number(oos15.sharpe || 0).toFixed(2)}`, sub: `SPY ${Number(oosSpy.sharpe || 0).toFixed(2)} · Calmar ${Number(oos15.calmar || 0).toFixed(2)}` },
+        { lbl: "OOS 2025–26 MaxDD", val: `${Number(oos15.max_dd_pct || 0).toFixed(1)}%`, sub: `SPY ${Number(oosSpy.max_dd_pct || 0).toFixed(1)}% · BTC ${Number(oosBtc.max_dd_pct || 0).toFixed(1)}%` },
+      ].map(k => `<div class="kpi"><div class="lbl">${k.lbl}</div><div class="val" style="font-size:20px">${k.val}</div><div class="subv">${k.sub}</div></div>`).join("");
+
+      const oosCtx = document.getElementById("agentOosChart").getContext("2d");
+      if (AGENT_OOS_CHART) AGENT_OOS_CHART.destroy();
+      const cRows = AG_BT.curves_weekly || [];
+      AGENT_OOS_CHART = new Chart(oosCtx, {
+        type: "line",
+        data: {
+          labels: cRows.map(r => r.day),
+          datasets: [
+            { label: "Adaptive Agent (15%v)", data: cRows.map(r => r.adaptive_agent_15v), borderColor: "#7fd4ff", borderWidth: 2.5, pointRadius: 0 },
+            { label: "Adaptive Agent (12%v)", data: cRows.map(r => r.adaptive_agent_12v), borderColor: "#34d399", borderWidth: 1.6, pointRadius: 0 },
+            { label: "Static 7-Tool EW", data: cRows.map(r => r.static_equal_weight), borderColor: "#a78bfa", borderWidth: 1.4, pointRadius: 0 },
+            { label: "SPY", data: cRows.map(r => r.SPY), borderColor: "#94a3b8", borderDash: [5, 4], borderWidth: 1.4, pointRadius: 0 },
+            { label: "BTC", data: cRows.map(r => r.BTC), borderColor: "#fb923c", borderDash: [5, 4], borderWidth: 1.4, pointRadius: 0 },
+          ],
+        },
+        options: {
+          responsive: true,
+          interaction: { mode: "index", intersect: false },
+          plugins: { legend: { labels: { color: "#cfe5f7", boxWidth: 10 } } },
+          scales: {
+            x: { ticks: { color: "#8ab0ca", maxTicksLimit: 8 }, grid: { color: "rgba(28,74,110,0.25)" } },
+            y: { ticks: { color: "#8ab0ca", callback: v => "€" + v }, grid: { color: "rgba(28,74,110,0.35)" } },
+          },
+        },
+      });
+
+      const wtCtx = document.getElementById("agentWeightChart").getContext("2d");
+      if (AGENT_WT_CHART) AGENT_WT_CHART.destroy();
+      const wRows = AG_BT.weight_history || [];
+      const tIds = Object.keys(AG_BT.tools_meta || {});
+      const tCols = ["#7fd4ff", "#34d399", "#fbbf24", "#f472b6", "#fb923c", "#a78bfa", "#38bdf8"];
+      AGENT_WT_CHART = new Chart(wtCtx, {
+        type: "line",
+        data: {
+          labels: wRows.map(r => r.day),
+          datasets: tIds.map((id, idx) => ({
+            label: AG_BT.tools_meta[id]?.title || id,
+            data: wRows.map(r => r[id]),
+            borderColor: tCols[idx % tCols.length],
+            backgroundColor: tCols[idx % tCols.length] + "55",
+            fill: true,
+            borderWidth: 1.2,
+            pointRadius: 0,
+          })),
+        },
+        options: {
+          responsive: true,
+          interaction: { mode: "index", intersect: false },
+          plugins: { legend: { labels: { color: "#cfe5f7", boxWidth: 10 } } },
+          scales: {
+            x: { ticks: { color: "#8ab0ca", maxTicksLimit: 8 }, grid: { color: "rgba(28,74,110,0.25)" } },
+            y: { stacked: true, min: 0, max: 100, ticks: { color: "#8ab0ca", callback: v => v + "%" }, grid: { color: "rgba(28,74,110,0.35)" } },
+          },
+        },
+      });
+
+      document.getElementById("agentToolsTable").innerHTML = tIds.map(id => {
+        const meta = AG_BT.tools_meta[id] || {};
+        const tr = AG_BT.train?.[id] || {};
+        const oo = AG_BT.oos?.[id] || {};
+        const wt = (AG.tool_weights?.[id] || 0) * 100;
+        const sc = AG.tool_scores?.[id];
+        return `<tr>
+          <td><b>${meta.title || id}</b><div class="muted" style="font-size:11px">${meta.description || ""}</div></td>
+          <td class="muted">${meta.market || ""}</td>
+          <td class="num">${Number(tr.sharpe || 0).toFixed(2)}</td>
+          <td class="num ${cls(oo.cagr_pct)}">${fmtPct(oo.cagr_pct)}</td>
+          <td class="num">${Number(oo.sharpe || 0).toFixed(2)}</td>
+          <td class="num down">${Number(oo.max_dd_pct || 0).toFixed(1)}%</td>
+          <td class="num ${cls(sc)}">${sc != null ? Number(sc).toFixed(2) : "—"}</td>
+          <td class="num"><b>${wt.toFixed(1)}%</b></td>
+        </tr>`;
+      }).join("");
+
+      const posList = Object.values(AG.positions || {}).sort((a, b) => Math.abs(b.notional_eur) - Math.abs(a.notional_eur));
+      document.getElementById("agentPosTable").innerHTML = posList.slice(0, 18).map(p => `<tr>
+        <td><b>${p.symbol}</b></td>
+        <td class="muted">${p.market.toUpperCase()}</td>
+        <td class="${p.side === "long" ? "side-long" : "side-short"}">${p.side.toUpperCase()}</td>
+        <td class="num">${(p.target_weight * 100).toFixed(1)}%</td>
+        <td class="num">${fmtEur(p.notional_eur)}</td>
+        <td class="num ${cls(p.unrealized_pnl_eur)}">${fmtEur(p.unrealized_pnl_eur)}</td>
+      </tr>`).join("") || `<tr><td colspan="6" class="muted">No positions</td></tr>`;
+
+      document.getElementById("agentJournalTable").innerHTML = (AG.decision_journal || []).slice(0, 12).map(j => `<tr>
+        <td class="muted">${(j.ts || "").replace("T", " ").slice(0, 16)}</td>
+        <td><span class="tag" style="border:1px solid var(--line);padding:1px 5px;border-radius:4px;font-size:10px">${j.regime}</span></td>
+        <td class="num">${Number(j.gross_scale || 1).toFixed(2)}x</td>
+        <td class="muted">${j.note}</td>
+      </tr>`).join("") || `<tr><td colspan="4" class="muted">No journal entries</td></tr>`;
+    }
+
     document.querySelectorAll("[data-chart]").forEach(btn => {
       btn.onclick = () => {
         document.querySelectorAll("[data-chart]").forEach(x => x.classList.remove("active"));
@@ -415,17 +576,22 @@
     });
 
     async function boot() {
-      const [sRes, bRes, evRes, evBtRes] = await Promise.all([
+      const [sRes, bRes, evRes, evBtRes, agRes, agBtRes] = await Promise.all([
         fetch("/api/v3/state"),
         fetch("/api/v3/backtest"),
         fetch("/api/v3/events"),
         fetch("/api/v3/events/backtest"),
+        fetch("/api/v3/agent"),
+        fetch("/api/v3/agent/backtest"),
       ]);
       STATE = await sRes.json();
       BT = await bRes.json();
       EV = await evRes.json();
       EV_BT = await evBtRes.json();
+      AG = await agRes.json();
+      AG_BT = await agBtRes.json();
       renderKpis();
+      renderAgent();
       renderTable();
       renderChart();
       renderBookDetail();
