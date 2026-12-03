@@ -1,0 +1,907 @@
+{
+  "mode": "paper",
+  "version": "v3",
+  "started_at": "2026-12-03T12:21:33Z",
+  "start_date": "2026-12-03",
+  "spy_start_eur": 682.263318,
+  "btc_start_eur": 54358.704578,
+  "books": {
+    "all_weather_combo": {
+      "id": "all_weather_combo",
+      "title": "All-Weather Combo (Flagship)",
+      "tagline": "40% DualMom+BTC (monthly) + 30% Multi-Asset TSMOM (weekly) + 30% Funding Carry L/S (weekly)",
+      "cadence": "Monthly (40%) + Weekly (60%)",
+      "asset_class": "ETFs + Kraken Perps",
+      "cost_model": "10 bps RT on ETFs; 5 bps taker + 5-15 bps slip/side + real hourly funding on perps",
+      "rules": [
+        "40% sleeve: Cross-Asset Dual Momentum with BTC capped at 20% (rebalanced monthly)",
+        "30% sleeve: Multi-Asset SMA 50/100/200 TSMOM with BTC capped at 15% (rebalanced weekly)",
+        "30% sleeve: BTC-beta-neutral 20-coin Perp Funding Carry L/S (rebalanced weekly)",
+        "Idle ETF sleeve capital parks in SHY (1-3Y US Treasuries) instead of 0% cash"
+      ],
+      "starting_capital_eur": 1000.0,
+      "cash_eur": 299.239389,
+      "equity_eur": 999.17,
+      "return_pct": -0.08,
+      "fees_paid_eur": 0.7606,
+      "funding_total_eur": 0.0,
+      "realized_pnl_eur": 0.0,
+      "last_monthly_rebalance": "2026-12-03",
+      "last_weekly_rebalance": "2026-12-03",
+      "last_funding_ts": "2026-12-03T12:21:45.781212+00:00",
+      "positions": {
+        "ETF:SPY": {
+          "symbol": "SPY",
+          "market": "etf",
+          "side": "long",
+          "qty": 0.1927317,
+          "entry_px_usd": 738.859985,
+          "mark_px_usd": 738.859985,
+          "target_weight": 0.131494,
+          "notional_eur": 131.4938,
+          "unrealized_pnl_eur": 0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:VGK": {
+          "symbol": "VGK",
+          "market": "etf",
+          "side": "long",
+          "qty": 1.80114606,
+          "entry_px_usd": 86.519997,
+          "mark_px_usd": 86.519997,
+          "target_weight": 0.143898,
+          "notional_eur": 143.8982,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:DBC": {
+          "symbol": "DBC",
+          "market": "etf",
+          "side": "long",
+          "qty": 5.11365049,
+          "entry_px_usd": 30.200001,
+          "mark_px_usd": 30.200001,
+          "target_weight": 0.142603,
+          "notional_eur": 142.6027,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:SHY": {
+          "symbol": "SHY",
+          "market": "etf",
+          "side": "long",
+          "qty": 3.7652431,
+          "entry_px_usd": 81.110001,
+          "mark_px_usd": 81.110001,
+          "target_weight": 0.282005,
+          "notional_eur": 282.0053,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:BTC": {
+          "symbol": "BTC",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.00044124,
+          "entry_px_usd": 51869.269189,
+          "mark_px_usd": 51781.252545,
+          "target_weight": -0.021134,
+          "notional_eur": -21.0978,
+          "unrealized_pnl_eur": 0.0359,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:ETH": {
+          "symbol": "ETH",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.01309334,
+          "entry_px_usd": 1510.738501,
+          "mark_px_usd": 1508.146128,
+          "target_weight": -0.018265,
+          "notional_eur": -18.2341,
+          "unrealized_pnl_eur": 0.0313,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:DOT": {
+          "symbol": "DOT",
+          "market": "perp",
+          "side": "long",
+          "qty": 42.30852123,
+          "entry_px_usd": 0.595945,
+          "mark_px_usd": 0.594749,
+          "target_weight": 0.023282,
+          "notional_eur": 23.2355,
+          "unrealized_pnl_eur": -0.0467,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:BCH": {
+          "symbol": "BCH",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.10859047,
+          "entry_px_usd": 194.428591,
+          "mark_px_usd": 194.13162,
+          "target_weight": -0.019496,
+          "notional_eur": -19.4661,
+          "unrealized_pnl_eur": 0.0298,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:ATOM": {
+          "symbol": "ATOM",
+          "market": "perp",
+          "side": "long",
+          "qty": 21.84191349,
+          "entry_px_usd": 1.076617,
+          "mark_px_usd": 1.074682,
+          "target_weight": 0.021714,
+          "notional_eur": 21.6751,
+          "unrealized_pnl_eur": -0.039,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:AAVE": {
+          "symbol": "AAVE",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.20039519,
+          "entry_px_usd": 87.033299,
+          "mark_px_usd": 86.839202,
+          "target_weight": -0.016105,
+          "notional_eur": -16.0692,
+          "unrealized_pnl_eur": 0.0359,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:TRX": {
+          "symbol": "TRX",
+          "market": "perp",
+          "side": "long",
+          "qty": 335.9788531,
+          "entry_px_usd": 0.28381,
+          "mark_px_usd": 0.283553,
+          "target_weight": 0.08805,
+          "notional_eur": 87.9703,
+          "unrealized_pnl_eur": -0.0798,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:INJ": {
+          "symbol": "INJ",
+          "market": "perp",
+          "side": "long",
+          "qty": 3.07237318,
+          "entry_px_usd": 5.975846,
+          "mark_px_usd": 5.963664,
+          "target_weight": 0.016954,
+          "notional_eur": 16.9191,
+          "unrealized_pnl_eur": -0.0346,
+          "funding_accrued_eur": 0.0
+        }
+      },
+      "trades": [
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "INJ",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 16.95,
+          "px_usd": 5.9758,
+          "fee_eur": 0.0339,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "TRX",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 88.05,
+          "px_usd": 0.2838,
+          "fee_eur": 0.1761,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "AAVE",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 16.11,
+          "px_usd": 87.0333,
+          "fee_eur": 0.0322,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "ATOM",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 21.71,
+          "px_usd": 1.0766,
+          "fee_eur": 0.0434,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "BCH",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 19.5,
+          "px_usd": 194.4286,
+          "fee_eur": 0.039,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "DOT",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 23.28,
+          "px_usd": 0.5959,
+          "fee_eur": 0.0466,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "ETH",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 18.27,
+          "px_usd": 1510.7385,
+          "fee_eur": 0.0183,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "BTC",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 21.13,
+          "px_usd": 51869.2692,
+          "fee_eur": 0.0211,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "SHY",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 282.01,
+          "px_usd": 81.11,
+          "fee_eur": 0.141,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "DBC",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 142.6,
+          "px_usd": 30.2,
+          "fee_eur": 0.0713,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "VGK",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 143.9,
+          "px_usd": 86.52,
+          "fee_eur": 0.0719,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "SPY",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 131.49,
+          "px_usd": 738.86,
+          "fee_eur": 0.0657,
+          "realized_pnl_eur": 0.0
+        }
+      ],
+      "equity_history": [
+        {
+          "day": "2026-12-03",
+          "equity_eur": 999.1722366090377,
+          "spy_eur": 1000.0,
+          "btc_eur": 1000.0
+        }
+      ],
+      "sleeve_weights": {
+        "dm": {
+          "SPY": 0.30715271,
+          "VGK": 0.35974544,
+          "DBC": 0.33310185
+        },
+        "ts": {
+          "SPY": 0.02877561,
+          "DBC": 0.03120666,
+          "SHY": 0.94001773
+        },
+        "fc": {
+          "BTC": -0.07044561,
+          "ETH": -0.06088475,
+          "DOT": 0.0776073,
+          "BCH": -0.06498609,
+          "ATOM": 0.07238035,
+          "AAVE": -0.05368356,
+          "TRX": 0.29350017,
+          "INJ": 0.05651217
+        }
+      },
+      "vs_spy_pct": -0.08,
+      "next_rebalance": "Monthly (40%) + Weekly (60%)"
+    },
+    "dual_momentum_btc": {
+      "id": "dual_momentum_btc",
+      "title": "Dual Momentum + BTC",
+      "tagline": "Monthly Keller/Faber composite momentum (1/3/6/12m) across global ETFs + 20% capped BTC",
+      "cadence": "Monthly",
+      "asset_class": "ETFs + Spot BTC",
+      "cost_model": "10 bps round-trip (5 bps/side)",
+      "rules": [
+        "Universe: SPY, QQQ, VGK, EEM, GLD, TLT, DBC, BTC-USD + safe asset SHY",
+        "Composite score = mean of 21d, 63d, 126d, and 252d total returns",
+        "Select top 3 risk assets exceeding SHY score; inverse-60d-vol weighted; scaled by len(selected)/3",
+        "BTC-USD capped at 20% total book weight; uninvested balance sits in SHY"
+      ],
+      "starting_capital_eur": 1000.0,
+      "cash_eur": -0.5,
+      "equity_eur": 999.5,
+      "return_pct": -0.05,
+      "fees_paid_eur": 0.5,
+      "funding_total_eur": 0.0,
+      "realized_pnl_eur": 0.0,
+      "last_monthly_rebalance": "2026-12-03",
+      "last_weekly_rebalance": null,
+      "last_funding_ts": "2026-12-03T12:21:45.781212+00:00",
+      "positions": {
+        "ETF:SPY": {
+          "symbol": "SPY",
+          "market": "etf",
+          "side": "long",
+          "qty": 0.45019672,
+          "entry_px_usd": 738.859985,
+          "mark_px_usd": 738.859985,
+          "target_weight": 0.307153,
+          "notional_eur": 307.1527,
+          "unrealized_pnl_eur": 0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:VGK": {
+          "symbol": "VGK",
+          "market": "etf",
+          "side": "long",
+          "qty": 4.50286502,
+          "entry_px_usd": 86.519997,
+          "mark_px_usd": 86.519997,
+          "target_weight": 0.359745,
+          "notional_eur": 359.7454,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:DBC": {
+          "symbol": "DBC",
+          "market": "etf",
+          "side": "long",
+          "qty": 11.94483667,
+          "entry_px_usd": 30.200001,
+          "mark_px_usd": 30.200001,
+          "target_weight": 0.333102,
+          "notional_eur": 333.1018,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        }
+      },
+      "trades": [
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "DBC",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 333.1,
+          "px_usd": 30.2,
+          "fee_eur": 0.1666,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "VGK",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 359.75,
+          "px_usd": 86.52,
+          "fee_eur": 0.1799,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "SPY",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 307.15,
+          "px_usd": 738.86,
+          "fee_eur": 0.1536,
+          "realized_pnl_eur": 0.0
+        }
+      ],
+      "equity_history": [
+        {
+          "day": "2026-12-03",
+          "equity_eur": 999.499997578197,
+          "spy_eur": 1000.0,
+          "btc_eur": 1000.0
+        }
+      ],
+      "vs_spy_pct": -0.05,
+      "next_rebalance": "1st trading day of next month"
+    },
+    "dual_momentum_etf": {
+      "id": "dual_momentum_etf",
+      "title": "Dual Momentum (Pure ETFs)",
+      "tagline": "A/B control for Dual Momentum without crypto (SPY, QQQ, VGK, EEM, GLD, TLT, DBC + SHY)",
+      "cadence": "Monthly",
+      "asset_class": "ETFs only",
+      "cost_model": "10 bps round-trip (5 bps/side)",
+      "rules": [
+        "Identical monthly composite momentum and inverse-vol sizing to Dual Momentum + BTC",
+        "Excludes BTC-USD completely as an A/B benchmark",
+        "Uninvested balance parks in SHY"
+      ],
+      "starting_capital_eur": 1000.0,
+      "cash_eur": -0.5,
+      "equity_eur": 999.5,
+      "return_pct": -0.05,
+      "fees_paid_eur": 0.5,
+      "funding_total_eur": 0.0,
+      "realized_pnl_eur": 0.0,
+      "last_monthly_rebalance": "2026-12-03",
+      "last_weekly_rebalance": null,
+      "last_funding_ts": "2026-12-03T12:21:45.781212+00:00",
+      "positions": {
+        "ETF:SPY": {
+          "symbol": "SPY",
+          "market": "etf",
+          "side": "long",
+          "qty": 0.45019672,
+          "entry_px_usd": 738.859985,
+          "mark_px_usd": 738.859985,
+          "target_weight": 0.307153,
+          "notional_eur": 307.1527,
+          "unrealized_pnl_eur": 0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:VGK": {
+          "symbol": "VGK",
+          "market": "etf",
+          "side": "long",
+          "qty": 4.50286502,
+          "entry_px_usd": 86.519997,
+          "mark_px_usd": 86.519997,
+          "target_weight": 0.359745,
+          "notional_eur": 359.7454,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:DBC": {
+          "symbol": "DBC",
+          "market": "etf",
+          "side": "long",
+          "qty": 11.94483667,
+          "entry_px_usd": 30.200001,
+          "mark_px_usd": 30.200001,
+          "target_weight": 0.333102,
+          "notional_eur": 333.1018,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        }
+      },
+      "trades": [
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "DBC",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 333.1,
+          "px_usd": 30.2,
+          "fee_eur": 0.1666,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "VGK",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 359.75,
+          "px_usd": 86.52,
+          "fee_eur": 0.1799,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "SPY",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 307.15,
+          "px_usd": 738.86,
+          "fee_eur": 0.1536,
+          "realized_pnl_eur": 0.0
+        }
+      ],
+      "equity_history": [
+        {
+          "day": "2026-12-03",
+          "equity_eur": 999.499997578197,
+          "spy_eur": 1000.0,
+          "btc_eur": 1000.0
+        }
+      ],
+      "vs_spy_pct": -0.05,
+      "next_rebalance": "1st trading day of next month"
+    },
+    "multi_asset_tsmom": {
+      "id": "multi_asset_tsmom",
+      "title": "Multi-Asset TSMOM",
+      "tagline": "Weekly SMA 50/100/200 trend ensemble across 7 macro ETFs + 15% capped BTC + SHY",
+      "cadence": "Weekly (Friday)",
+      "asset_class": "ETFs + Spot BTC",
+      "cost_model": "10 bps round-trip (5 bps/side)",
+      "rules": [
+        "Trend signal per asset = fraction of {50d, 100d, 200d} SMAs below current price (0, 1/3, 2/3, 1)",
+        "Weight = signal * (14% vol target / 8) / 60d annualized realized volatility",
+        "BTC-USD capped at 15%; total risk weights normalized if > 100%; remainder in SHY"
+      ],
+      "starting_capital_eur": 1000.0,
+      "cash_eur": -0.5,
+      "equity_eur": 999.5,
+      "return_pct": -0.05,
+      "fees_paid_eur": 0.5,
+      "funding_total_eur": 0.0,
+      "realized_pnl_eur": 0.0,
+      "last_monthly_rebalance": null,
+      "last_weekly_rebalance": "2026-12-03",
+      "last_funding_ts": "2026-12-03T12:21:45.781212+00:00",
+      "positions": {
+        "ETF:SPY": {
+          "symbol": "SPY",
+          "market": "etf",
+          "side": "long",
+          "qty": 0.04217669,
+          "entry_px_usd": 738.859985,
+          "mark_px_usd": 738.859985,
+          "target_weight": 0.028776,
+          "notional_eur": 28.7756,
+          "unrealized_pnl_eur": 0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:DBC": {
+          "symbol": "DBC",
+          "market": "etf",
+          "side": "long",
+          "qty": 1.1190525,
+          "entry_px_usd": 30.200001,
+          "mark_px_usd": 30.200001,
+          "target_weight": 0.031207,
+          "notional_eur": 31.2067,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        },
+        "ETF:SHY": {
+          "symbol": "SHY",
+          "market": "etf",
+          "side": "long",
+          "qty": 12.5508103,
+          "entry_px_usd": 81.110001,
+          "mark_px_usd": 81.110001,
+          "target_weight": 0.940018,
+          "notional_eur": 940.0177,
+          "unrealized_pnl_eur": -0.0,
+          "funding_accrued_eur": 0.0
+        }
+      },
+      "trades": [
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "SHY",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 940.02,
+          "px_usd": 81.11,
+          "fee_eur": 0.47,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "DBC",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 31.21,
+          "px_usd": 30.2,
+          "fee_eur": 0.0156,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "etf",
+          "symbol": "SPY",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 28.78,
+          "px_usd": 738.86,
+          "fee_eur": 0.0144,
+          "realized_pnl_eur": 0.0
+        }
+      ],
+      "equity_history": [
+        {
+          "day": "2026-12-03",
+          "equity_eur": 999.4999985906715,
+          "spy_eur": 1000.0,
+          "btc_eur": 1000.0
+        }
+      ],
+      "vs_spy_pct": -0.05,
+      "next_rebalance": "Weekly (Fri / >=7d)"
+    },
+    "funding_carry_ls": {
+      "id": "funding_carry_ls",
+      "title": "Funding Carry L/S (Perps)",
+      "tagline": "Weekly BTC-beta-neutral L/S on 20 Kraken perps: long lowest funding, short highest funding",
+      "cadence": "Weekly (Friday)",
+      "asset_class": "Kraken Perps (20 coins)",
+      "cost_model": "5 bps taker + 5 bps major / 15 bps alt slip per side + real hourly Kraken funding",
+      "rules": [
+        "Rank 20 liquid Kraken Futures perps by 21-day mean daily funding rate",
+        "Long the 4 lowest-funding coins (+50% gross, inv-30d-vol); short the 4 highest-funding (-50% gross, inv-30d-vol)",
+        "Scale short leg by clip(beta_long / beta_short, 0.5, 1.5) using 60d BTC covariance",
+        "Accrues actual Kraken hourly funding rates on open positions"
+      ],
+      "starting_capital_eur": 1000.0,
+      "cash_eur": 998.63133,
+      "equity_eur": 998.41,
+      "return_pct": -0.16,
+      "fees_paid_eur": 1.36867,
+      "funding_total_eur": 0.0,
+      "realized_pnl_eur": 0.0,
+      "last_monthly_rebalance": null,
+      "last_weekly_rebalance": "2026-12-03",
+      "last_funding_ts": "2026-12-03T12:21:45.781212+00:00",
+      "positions": {
+        "PERP:BTC": {
+          "symbol": "BTC",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.0014708,
+          "entry_px_usd": 51869.269189,
+          "mark_px_usd": 51781.252545,
+          "target_weight": -0.070446,
+          "notional_eur": -70.326,
+          "unrealized_pnl_eur": 0.1195,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:ETH": {
+          "symbol": "ETH",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.04364448,
+          "entry_px_usd": 1510.738501,
+          "mark_px_usd": 1508.146128,
+          "target_weight": -0.060885,
+          "notional_eur": -60.7803,
+          "unrealized_pnl_eur": 0.1045,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:DOT": {
+          "symbol": "DOT",
+          "market": "perp",
+          "side": "long",
+          "qty": 141.02840409,
+          "entry_px_usd": 0.595945,
+          "mark_px_usd": 0.594749,
+          "target_weight": 0.077607,
+          "notional_eur": 77.4516,
+          "unrealized_pnl_eur": -0.1557,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:BCH": {
+          "symbol": "BCH",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.36196819,
+          "entry_px_usd": 194.428591,
+          "mark_px_usd": 194.13162,
+          "target_weight": -0.064986,
+          "notional_eur": -64.8868,
+          "unrealized_pnl_eur": 0.0993,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:ATOM": {
+          "symbol": "ATOM",
+          "market": "perp",
+          "side": "long",
+          "qty": 72.80639506,
+          "entry_px_usd": 1.076617,
+          "mark_px_usd": 1.074682,
+          "target_weight": 0.07238,
+          "notional_eur": 72.2503,
+          "unrealized_pnl_eur": -0.1301,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:AAVE": {
+          "symbol": "AAVE",
+          "market": "perp",
+          "side": "short",
+          "qty": -0.66798389,
+          "entry_px_usd": 87.033299,
+          "mark_px_usd": 86.839202,
+          "target_weight": -0.053684,
+          "notional_eur": -53.5638,
+          "unrealized_pnl_eur": 0.1197,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:TRX": {
+          "symbol": "TRX",
+          "market": "perp",
+          "side": "long",
+          "qty": 1119.92952304,
+          "entry_px_usd": 0.28381,
+          "mark_px_usd": 0.283553,
+          "target_weight": 0.2935,
+          "notional_eur": 293.2343,
+          "unrealized_pnl_eur": -0.2658,
+          "funding_accrued_eur": 0.0
+        },
+        "PERP:INJ": {
+          "symbol": "INJ",
+          "market": "perp",
+          "side": "long",
+          "qty": 10.24124455,
+          "entry_px_usd": 5.975846,
+          "mark_px_usd": 5.963664,
+          "target_weight": 0.056512,
+          "notional_eur": 56.397,
+          "unrealized_pnl_eur": -0.1152,
+          "funding_accrued_eur": 0.0
+        }
+      },
+      "trades": [
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "INJ",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 56.51,
+          "px_usd": 5.9758,
+          "fee_eur": 0.113,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "TRX",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 293.5,
+          "px_usd": 0.2838,
+          "fee_eur": 0.587,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "AAVE",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 53.68,
+          "px_usd": 87.0333,
+          "fee_eur": 0.1074,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "ATOM",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 72.38,
+          "px_usd": 1.0766,
+          "fee_eur": 0.1448,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "BCH",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 64.99,
+          "px_usd": 194.4286,
+          "fee_eur": 0.13,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "DOT",
+          "action": "open",
+          "side": "long",
+          "notional_eur": 77.61,
+          "px_usd": 0.5959,
+          "fee_eur": 0.1552,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "ETH",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 60.88,
+          "px_usd": 1510.7385,
+          "fee_eur": 0.0609,
+          "realized_pnl_eur": 0.0
+        },
+        {
+          "ts": "2026-12-03T12:21:33Z",
+          "market": "perp",
+          "symbol": "BTC",
+          "action": "open",
+          "side": "short",
+          "notional_eur": 70.45,
+          "px_usd": 51869.2692,
+          "fee_eur": 0.0704,
+          "realized_pnl_eur": 0.0
+        }
+      ],
+      "equity_history": [
+        {
+          "day": "2026-12-03",
+          "equity_eur": 998.4074588931304,
+          "spy_eur": 1000.0,
+          "btc_eur": 1000.0
+        }
+      ],
+      "vs_spy_pct": -0.16,
+      "next_rebalance": "Weekly (Fri / >=7d)"
+    }
+  },
+  "run_log": [
+    {
+      "ts": "2026-12-03T12:21:45Z",
+      "etf_bar": "2026-12-02",
+      "eur_usd": 1.082954,
+      "fills": 0,
+      "funding_eur": 0.0
+    },
+    {
+      "ts": "2026-12-03T12:21:33Z",
+      "etf_bar": "2026-12-02",
+      "eur_usd": 1.082954,
+      "fills": 29,
+      "funding_eur": 0.0
+    }
+  ],
+  "updated_at": "2026-12-03T12:21:45Z",
+  "eur_usd": 1.082954,
+  "spy_equity_eur": 1000.0,
+  "btc_equity_eur": 1000.0
+}

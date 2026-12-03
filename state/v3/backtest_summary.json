@@ -1,0 +1,3811 @@
+{
+  "version": "v3",
+  "full_window": "2020-04-01 -> 2026-11-25",
+  "holdout_window": "2024-01-01 -> 2026-11-25",
+  "books_meta": {
+    "all_weather_combo": {
+      "title": "All-Weather Combo (Flagship)",
+      "tagline": "40% DualMom+BTC (monthly) + 30% Multi-Asset TSMOM (weekly) + 30% Funding Carry L/S (weekly)",
+      "cadence": "Monthly (40%) + Weekly (60%)",
+      "asset_class": "ETFs + Kraken Perps",
+      "cost_model": "10 bps RT on ETFs; 5 bps taker + 5-15 bps slip/side + real hourly funding on perps",
+      "rules": [
+        "40% sleeve: Cross-Asset Dual Momentum with BTC capped at 20% (rebalanced monthly)",
+        "30% sleeve: Multi-Asset SMA 50/100/200 TSMOM with BTC capped at 15% (rebalanced weekly)",
+        "30% sleeve: BTC-beta-neutral 20-coin Perp Funding Carry L/S (rebalanced weekly)",
+        "Idle ETF sleeve capital parks in SHY (1-3Y US Treasuries) instead of 0% cash"
+      ]
+    },
+    "dual_momentum_btc": {
+      "title": "Dual Momentum + BTC",
+      "tagline": "Monthly Keller/Faber composite momentum (1/3/6/12m) across global ETFs + 20% capped BTC",
+      "cadence": "Monthly",
+      "asset_class": "ETFs + Spot BTC",
+      "cost_model": "10 bps round-trip (5 bps/side)",
+      "rules": [
+        "Universe: SPY, QQQ, VGK, EEM, GLD, TLT, DBC, BTC-USD + safe asset SHY",
+        "Composite score = mean of 21d, 63d, 126d, and 252d total returns",
+        "Select top 3 risk assets exceeding SHY score; inverse-60d-vol weighted; scaled by len(selected)/3",
+        "BTC-USD capped at 20% total book weight; uninvested balance sits in SHY"
+      ]
+    },
+    "dual_momentum_etf": {
+      "title": "Dual Momentum (Pure ETFs)",
+      "tagline": "A/B control for Dual Momentum without crypto (SPY, QQQ, VGK, EEM, GLD, TLT, DBC + SHY)",
+      "cadence": "Monthly",
+      "asset_class": "ETFs only",
+      "cost_model": "10 bps round-trip (5 bps/side)",
+      "rules": [
+        "Identical monthly composite momentum and inverse-vol sizing to Dual Momentum + BTC",
+        "Excludes BTC-USD completely as an A/B benchmark",
+        "Uninvested balance parks in SHY"
+      ]
+    },
+    "multi_asset_tsmom": {
+      "title": "Multi-Asset TSMOM",
+      "tagline": "Weekly SMA 50/100/200 trend ensemble across 7 macro ETFs + 15% capped BTC + SHY",
+      "cadence": "Weekly (Friday)",
+      "asset_class": "ETFs + Spot BTC",
+      "cost_model": "10 bps round-trip (5 bps/side)",
+      "rules": [
+        "Trend signal per asset = fraction of {50d, 100d, 200d} SMAs below current price (0, 1/3, 2/3, 1)",
+        "Weight = signal * (14% vol target / 8) / 60d annualized realized volatility",
+        "BTC-USD capped at 15%; total risk weights normalized if > 100%; remainder in SHY"
+      ]
+    },
+    "funding_carry_ls": {
+      "title": "Funding Carry L/S (Perps)",
+      "tagline": "Weekly BTC-beta-neutral L/S on 20 Kraken perps: long lowest funding, short highest funding",
+      "cadence": "Weekly (Friday)",
+      "asset_class": "Kraken Perps (20 coins)",
+      "cost_model": "5 bps taker + 5 bps major / 15 bps alt slip per side + real hourly Kraken funding",
+      "rules": [
+        "Rank 20 liquid Kraken Futures perps by 21-day mean daily funding rate",
+        "Long the 4 lowest-funding coins (+50% gross, inv-30d-vol); short the 4 highest-funding (-50% gross, inv-30d-vol)",
+        "Scale short leg by clip(beta_long / beta_short, 0.5, 1.5) using 60d BTC covariance",
+        "Accrues actual Kraken hourly funding rates on open positions"
+      ]
+    }
+  },
+  "full": {
+    "all_weather_combo": {
+      "cagr_pct": 18.25,
+      "sharpe": 1.66,
+      "vol_pct": 10.41,
+      "max_dd_pct": -13.08,
+      "calmar": 1.39
+    },
+    "dual_momentum_btc": {
+      "cagr_pct": 23.5,
+      "sharpe": 1.43,
+      "vol_pct": 15.57,
+      "max_dd_pct": -15.97,
+      "calmar": 1.47
+    },
+    "dual_momentum_etf": {
+      "cagr_pct": 14.98,
+      "sharpe": 1.08,
+      "vol_pct": 13.75,
+      "max_dd_pct": -14.85,
+      "calmar": 1.01
+    },
+    "multi_asset_tsmom": {
+      "cagr_pct": 6.95,
+      "sharpe": 1.08,
+      "vol_pct": 6.44,
+      "max_dd_pct": -9.36,
+      "calmar": 0.74
+    },
+    "funding_carry_ls": {
+      "cagr_pct": 20.18,
+      "sharpe": 0.91,
+      "vol_pct": 23.07,
+      "max_dd_pct": -28.22,
+      "calmar": 0.72
+    },
+    "SPY": {
+      "cagr_pct": 18.23,
+      "sharpe": 1.04,
+      "vol_pct": 17.58,
+      "max_dd_pct": -24.5,
+      "calmar": 0.74
+    },
+    "BTC": {
+      "cagr_pct": 40.1,
+      "sharpe": 0.88,
+      "vol_pct": 57.21,
+      "max_dd_pct": -76.63,
+      "calmar": 0.52
+    }
+  },
+  "holdout": {
+    "all_weather_combo": {
+      "cagr_pct": 15.24,
+      "sharpe": 1.51,
+      "vol_pct": 9.71,
+      "max_dd_pct": -8.55,
+      "calmar": 1.78
+    },
+    "dual_momentum_btc": {
+      "cagr_pct": 22.43,
+      "sharpe": 1.35,
+      "vol_pct": 15.87,
+      "max_dd_pct": -14.27,
+      "calmar": 1.57
+    },
+    "dual_momentum_etf": {
+      "cagr_pct": 17.64,
+      "sharpe": 1.18,
+      "vol_pct": 14.75,
+      "max_dd_pct": -14.27,
+      "calmar": 1.24
+    },
+    "multi_asset_tsmom": {
+      "cagr_pct": 8.62,
+      "sharpe": 1.2,
+      "vol_pct": 7.09,
+      "max_dd_pct": -4.75,
+      "calmar": 1.81
+    },
+    "funding_carry_ls": {
+      "cagr_pct": 10.43,
+      "sharpe": 0.61,
+      "vol_pct": 19.0,
+      "max_dd_pct": -13.98,
+      "calmar": 0.75
+    },
+    "SPY": {
+      "cagr_pct": 16.54,
+      "sharpe": 1.03,
+      "vol_pct": 16.08,
+      "max_dd_pct": -18.76,
+      "calmar": 0.88
+    },
+    "BTC": {
+      "cagr_pct": 13.28,
+      "sharpe": 0.5,
+      "vol_pct": 47.65,
+      "max_dd_pct": -53.06,
+      "calmar": 0.25
+    }
+  },
+  "yearly_pct": {
+    "2020": {
+      "all_weather_combo": 32.6,
+      "dual_momentum_btc": 52.1,
+      "dual_momentum_etf": 22.2,
+      "multi_asset_tsmom": 8.8,
+      "funding_carry_ls": 29.7,
+      "SPY": 18.3,
+      "BTC": 303.2
+    },
+    "2021": {
+      "all_weather_combo": 34.3,
+      "dual_momentum_btc": 27.7,
+      "dual_momentum_etf": 28.6,
+      "multi_asset_tsmom": 7.4,
+      "funding_carry_ls": 70.4,
+      "SPY": 28.7,
+      "BTC": 59.7
+    },
+    "2022": {
+      "all_weather_combo": -6.4,
+      "dual_momentum_btc": -8.7,
+      "dual_momentum_etf": -9.2,
+      "multi_asset_tsmom": -5.7,
+      "funding_carry_ls": -5.5,
+      "SPY": -18.2,
+      "BTC": -64.1
+    },
+    "2023": {
+      "all_weather_combo": 19.3,
+      "dual_momentum_btc": 26.9,
+      "dual_momentum_etf": 11.6,
+      "multi_asset_tsmom": 8.9,
+      "funding_carry_ls": 18.6,
+      "SPY": 26.2,
+      "BTC": 153.6
+    },
+    "2024": {
+      "all_weather_combo": 25.0,
+      "dual_momentum_btc": 35.2,
+      "dual_momentum_etf": 23.5,
+      "multi_asset_tsmom": 9.2,
+      "funding_carry_ls": 25.5,
+      "SPY": 24.9,
+      "BTC": 121.9
+    },
+    "2025": {
+      "all_weather_combo": 19.0,
+      "dual_momentum_btc": 28.6,
+      "dual_momentum_etf": 25.4,
+      "multi_asset_tsmom": 12.2,
+      "funding_carry_ls": 11.8,
+      "SPY": 17.7,
+      "BTC": -6.3
+    },
+    "2026": {
+      "all_weather_combo": 1.7,
+      "dual_momentum_btc": 5.1,
+      "dual_momentum_etf": 5.1,
+      "multi_asset_tsmom": 2.7,
+      "funding_carry_ls": -5.0,
+      "SPY": 9.2,
+      "BTC": -32.7
+    }
+  },
+  "correlations": {
+    "all_weather_combo": {
+      "all_weather_combo": 1.0,
+      "dual_momentum_btc": 0.74,
+      "dual_momentum_etf": 0.69,
+      "multi_asset_tsmom": 0.66,
+      "funding_carry_ls": 0.65,
+      "SPY": 0.43,
+      "BTC": 0.39
+    },
+    "dual_momentum_btc": {
+      "all_weather_combo": 0.74,
+      "dual_momentum_btc": 1.0,
+      "dual_momentum_etf": 0.91,
+      "multi_asset_tsmom": 0.81,
+      "funding_carry_ls": -0.01,
+      "SPY": 0.56,
+      "BTC": 0.53
+    },
+    "dual_momentum_etf": {
+      "all_weather_combo": 0.69,
+      "dual_momentum_btc": 0.91,
+      "dual_momentum_etf": 1.0,
+      "multi_asset_tsmom": 0.81,
+      "funding_carry_ls": -0.01,
+      "SPY": 0.62,
+      "BTC": 0.29
+    },
+    "multi_asset_tsmom": {
+      "all_weather_combo": 0.66,
+      "dual_momentum_btc": 0.81,
+      "dual_momentum_etf": 0.81,
+      "multi_asset_tsmom": 1.0,
+      "funding_carry_ls": -0.02,
+      "SPY": 0.56,
+      "BTC": 0.41
+    },
+    "funding_carry_ls": {
+      "all_weather_combo": 0.65,
+      "dual_momentum_btc": -0.01,
+      "dual_momentum_etf": -0.01,
+      "multi_asset_tsmom": -0.02,
+      "funding_carry_ls": 1.0,
+      "SPY": -0.02,
+      "BTC": -0.01
+    },
+    "SPY": {
+      "all_weather_combo": 0.43,
+      "dual_momentum_btc": 0.56,
+      "dual_momentum_etf": 0.62,
+      "multi_asset_tsmom": 0.56,
+      "funding_carry_ls": -0.02,
+      "SPY": 1.0,
+      "BTC": 0.36
+    },
+    "BTC": {
+      "all_weather_combo": 0.39,
+      "dual_momentum_btc": 0.53,
+      "dual_momentum_etf": 0.29,
+      "multi_asset_tsmom": 0.41,
+      "funding_carry_ls": -0.01,
+      "SPY": 0.36,
+      "BTC": 1.0
+    }
+  },
+  "rejected": [
+    {
+      "name": "LowRisk / Anti-Lottery L/S (standalone)",
+      "result": "-32.1%/yr, -81.2% MaxDD in 2020-2023 (despite +4.1%/yr in 2024-2026)",
+      "why": "Failed in-sample regime check; shorting high-beta alts in bull runs crushed equity."
+    },
+    {
+      "name": "Liquid Stock Shock-Down Short (miss_short proxy)",
+      "result": "-8.2% to -34.0%/yr across 2019-2026 on 60 liquid US large caps",
+      "why": "Nov 2026 17-trade win was small-sample/microcap noise; negative EV after 20 bps + borrow."
+    },
+    {
+      "name": "Binance Delisting Event Trades",
+      "result": "Only 2 matches in 250 announcements across 20 liquid Kraken perps",
+      "why": "Sample size far too small for an automated strategy book."
+    },
+    {
+      "name": "Antonacci GEM (SPY / VGK / EEM / SHY)",
+      "result": "+0.5%/yr, Sharpe 0.12, -39.5% MaxDD in 2018-2023",
+      "why": "Single-winner switching whipsawed badly in 2018-2023; strictly dominated by Top-3 Multi-Asset DualMom."
+    },
+    {
+      "name": "LLM Headline Trading (Claude Haiku / Opus)",
+      "result": "-0.5%/trade in Prompt Lab (n=59, holdout t=-1.7) + API fees",
+      "why": "Public RSS/Telegram latency (30s-2.5m) cannot beat 20 bps perp round-trip costs."
+    }
+  ],
+  "curves_weekly": [
+    {
+      "day": "2020-04-03",
+      "all_weather_combo": 1006.91,
+      "dual_momentum_btc": 1018.35,
+      "dual_momentum_etf": 1018.34,
+      "multi_asset_tsmom": 1003.87,
+      "funding_carry_ls": 994.78,
+      "SPY": 962.91,
+      "BTC": 1045.78
+    },
+    {
+      "day": "2020-04-10",
+      "all_weather_combo": 1023.24,
+      "dual_momentum_btc": 1029.28,
+      "dual_momentum_etf": 1029.27,
+      "multi_asset_tsmom": 1005.76,
+      "funding_carry_ls": 1032.48,
+      "SPY": 1079.34,
+      "BTC": 1134.1
+    },
+    {
+      "day": "2020-04-17",
+      "all_weather_combo": 1026.79,
+      "dual_momentum_btc": 1033.31,
+      "dual_momentum_etf": 1033.29,
+      "multi_asset_tsmom": 1007.44,
+      "funding_carry_ls": 1037.17,
+      "SPY": 1112.09,
+      "BTC": 1102.12
+    },
+    {
+      "day": "2020-04-24",
+      "all_weather_combo": 1037.33,
+      "dual_momentum_btc": 1048.87,
+      "dual_momentum_etf": 1048.86,
+      "multi_asset_tsmom": 1009.47,
+      "funding_carry_ls": 1049.77,
+      "SPY": 1097.85,
+      "BTC": 1172.75
+    },
+    {
+      "day": "2020-05-01",
+      "all_weather_combo": 1038.06,
+      "dual_momentum_btc": 1042.22,
+      "dual_momentum_etf": 1032.45,
+      "multi_asset_tsmom": 1008.85,
+      "funding_carry_ls": 1061.66,
+      "SPY": 1097.15,
+      "BTC": 1376.81
+    },
+    {
+      "day": "2020-05-08",
+      "all_weather_combo": 1045.47,
+      "dual_momentum_btc": 1049.56,
+      "dual_momentum_etf": 1038.15,
+      "multi_asset_tsmom": 1012.3,
+      "funding_carry_ls": 1073.07,
+      "SPY": 1134.59,
+      "BTC": 1528.69
+    },
+    {
+      "day": "2020-05-15",
+      "all_weather_combo": 1054.53,
+      "dual_momentum_btc": 1061.53,
+      "dual_momentum_etf": 1052.91,
+      "multi_asset_tsmom": 1012.97,
+      "funding_carry_ls": 1086.77,
+      "SPY": 1110.69,
+      "BTC": 1448.78
+    },
+    {
+      "day": "2020-05-22",
+      "all_weather_combo": 1043.63,
+      "dual_momentum_btc": 1054.72,
+      "dual_momentum_etf": 1054.67,
+      "multi_asset_tsmom": 1013.49,
+      "funding_carry_ls": 1057.97,
+      "SPY": 1146.23,
+      "BTC": 1426.17
+    },
+    {
+      "day": "2020-05-29",
+      "all_weather_combo": 1039.68,
+      "dual_momentum_btc": 1053.11,
+      "dual_momentum_etf": 1053.12,
+      "multi_asset_tsmom": 1015.72,
+      "funding_carry_ls": 1044.24,
+      "SPY": 1180.68,
+      "BTC": 1466.01
+    },
+    {
+      "day": "2020-06-05",
+      "all_weather_combo": 1030.43,
+      "dual_momentum_btc": 1045.28,
+      "dual_momentum_etf": 1029.13,
+      "multi_asset_tsmom": 1016.54,
+      "funding_carry_ls": 1022.46,
+      "SPY": 1238.95,
+      "BTC": 1501.18
+    },
+    {
+      "day": "2020-06-12",
+      "all_weather_combo": 1039.25,
+      "dual_momentum_btc": 1056.39,
+      "dual_momentum_etf": 1052.98,
+      "multi_asset_tsmom": 1013.74,
+      "funding_carry_ls": 1039.16,
+      "SPY": 1180.25,
+      "BTC": 1472.49
+    },
+    {
+      "day": "2020-06-19",
+      "all_weather_combo": 1047.78,
+      "dual_momentum_btc": 1068.85,
+      "dual_momentum_etf": 1065.34,
+      "multi_asset_tsmom": 1017.63,
+      "funding_carry_ls": 1047.19,
+      "SPY": 1202.71,
+      "BTC": 1442.54
+    },
+    {
+      "day": "2020-06-26",
+      "all_weather_combo": 1040.97,
+      "dual_momentum_btc": 1072.58,
+      "dual_momentum_etf": 1075.82,
+      "multi_asset_tsmom": 1016.53,
+      "funding_carry_ls": 1020.63,
+      "SPY": 1169.24,
+      "BTC": 1423.11
+    },
+    {
+      "day": "2020-07-03",
+      "all_weather_combo": 1046.47,
+      "dual_momentum_btc": 1086.72,
+      "dual_momentum_etf": 1085.44,
+      "multi_asset_tsmom": 1024.45,
+      "funding_carry_ls": 1012.78,
+      "SPY": 1216.7,
+      "BTC": 1416.98
+    },
+    {
+      "day": "2020-07-10",
+      "all_weather_combo": 1098.29,
+      "dual_momentum_btc": 1110.67,
+      "dual_momentum_etf": 1109.36,
+      "multi_asset_tsmom": 1036.7,
+      "funding_carry_ls": 1136.76,
+      "SPY": 1237.59,
+      "BTC": 1441.11
+    },
+    {
+      "day": "2020-07-17",
+      "all_weather_combo": 1104.28,
+      "dual_momentum_btc": 1110.07,
+      "dual_momentum_etf": 1108.76,
+      "multi_asset_tsmom": 1038.27,
+      "funding_carry_ls": 1156.0,
+      "SPY": 1253.68,
+      "BTC": 1421.32
+    },
+    {
+      "day": "2020-07-24",
+      "all_weather_combo": 1122.37,
+      "dual_momentum_btc": 1135.85,
+      "dual_momentum_etf": 1134.51,
+      "multi_asset_tsmom": 1048.6,
+      "funding_carry_ls": 1171.89,
+      "SPY": 1250.41,
+      "BTC": 1481.2
+    },
+    {
+      "day": "2020-07-31",
+      "all_weather_combo": 1147.88,
+      "dual_momentum_btc": 1165.82,
+      "dual_momentum_etf": 1164.44,
+      "multi_asset_tsmom": 1065.57,
+      "funding_carry_ls": 1200.01,
+      "SPY": 1272.38,
+      "BTC": 1758.67
+    },
+    {
+      "day": "2020-08-07",
+      "all_weather_combo": 1153.21,
+      "dual_momentum_btc": 1195.83,
+      "dual_momentum_etf": 1181.0,
+      "multi_asset_tsmom": 1077.7,
+      "funding_carry_ls": 1163.71,
+      "SPY": 1303.75,
+      "BTC": 1801.85
+    },
+    {
+      "day": "2020-08-14",
+      "all_weather_combo": 1151.89,
+      "dual_momentum_btc": 1170.38,
+      "dual_momentum_etf": 1144.36,
+      "multi_asset_tsmom": 1069.24,
+      "funding_carry_ls": 1200.82,
+      "SPY": 1312.6,
+      "BTC": 1827.85
+    },
+    {
+      "day": "2020-08-21",
+      "all_weather_combo": 1163.83,
+      "dual_momentum_btc": 1180.06,
+      "dual_momentum_etf": 1160.58,
+      "multi_asset_tsmom": 1072.98,
+      "funding_carry_ls": 1223.83,
+      "SPY": 1322.89,
+      "BTC": 1800.45
+    },
+    {
+      "day": "2020-08-28",
+      "all_weather_combo": 1181.75,
+      "dual_momentum_btc": 1202.48,
+      "dual_momentum_etf": 1162.98,
+      "multi_asset_tsmom": 1081.31,
+      "funding_carry_ls": 1244.88,
+      "SPY": 1366.14,
+      "BTC": 1792.69
+    },
+    {
+      "day": "2020-09-04",
+      "all_weather_combo": 1167.77,
+      "dual_momentum_btc": 1159.76,
+      "dual_momentum_etf": 1140.48,
+      "multi_asset_tsmom": 1064.32,
+      "funding_carry_ls": 1273.26,
+      "SPY": 1334.93,
+      "BTC": 1632.61
+    },
+    {
+      "day": "2020-09-11",
+      "all_weather_combo": 1158.89,
+      "dual_momentum_btc": 1139.49,
+      "dual_momentum_etf": 1116.32,
+      "multi_asset_tsmom": 1056.35,
+      "funding_carry_ls": 1280.22,
+      "SPY": 1301.77,
+      "BTC": 1615.39
+    },
+    {
+      "day": "2020-09-18",
+      "all_weather_combo": 1165.72,
+      "dual_momentum_btc": 1147.14,
+      "dual_momentum_etf": 1111.05,
+      "multi_asset_tsmom": 1059.66,
+      "funding_carry_ls": 1289.62,
+      "SPY": 1293.64,
+      "BTC": 1699.83
+    },
+    {
+      "day": "2020-09-25",
+      "all_weather_combo": 1167.1,
+      "dual_momentum_btc": 1127.43,
+      "dual_momentum_etf": 1097.19,
+      "multi_asset_tsmom": 1042.72,
+      "funding_carry_ls": 1345.77,
+      "SPY": 1286.12,
+      "BTC": 1660.71
+    },
+    {
+      "day": "2020-10-02",
+      "all_weather_combo": 1161.23,
+      "dual_momentum_btc": 1134.45,
+      "dual_momentum_etf": 1110.7,
+      "multi_asset_tsmom": 1045.89,
+      "funding_carry_ls": 1307.61,
+      "SPY": 1306.12,
+      "BTC": 1642.58
+    },
+    {
+      "day": "2020-10-09",
+      "all_weather_combo": 1187.3,
+      "dual_momentum_btc": 1181.04,
+      "dual_momentum_etf": 1155.92,
+      "multi_asset_tsmom": 1058.29,
+      "funding_carry_ls": 1318.37,
+      "SPY": 1357.02,
+      "BTC": 1718.45
+    },
+    {
+      "day": "2020-10-16",
+      "all_weather_combo": 1181.7,
+      "dual_momentum_btc": 1190.31,
+      "dual_momentum_etf": 1156.78,
+      "multi_asset_tsmom": 1055.85,
+      "funding_carry_ls": 1286.63,
+      "SPY": 1358.74,
+      "BTC": 1758.46
+    },
+    {
+      "day": "2020-10-23",
+      "all_weather_combo": 1188.04,
+      "dual_momentum_btc": 1210.62,
+      "dual_momentum_etf": 1158.23,
+      "multi_asset_tsmom": 1060.12,
+      "funding_carry_ls": 1275.03,
+      "SPY": 1352.83,
+      "BTC": 2008.43
+    },
+    {
+      "day": "2020-10-30",
+      "all_weather_combo": 1176.05,
+      "dual_momentum_btc": 1164.74,
+      "dual_momentum_etf": 1103.22,
+      "multi_asset_tsmom": 1037.16,
+      "funding_carry_ls": 1324.62,
+      "SPY": 1277.56,
+      "BTC": 2103.94
+    },
+    {
+      "day": "2020-11-06",
+      "all_weather_combo": 1209.19,
+      "dual_momentum_btc": 1273.43,
+      "dual_momentum_etf": 1175.33,
+      "multi_asset_tsmom": 1053.1,
+      "funding_carry_ls": 1268.91,
+      "SPY": 1369.97,
+      "BTC": 2417.57
+    },
+    {
+      "day": "2020-11-13",
+      "all_weather_combo": 1221.85,
+      "dual_momentum_btc": 1286.15,
+      "dual_momentum_etf": 1162.29,
+      "multi_asset_tsmom": 1058.88,
+      "funding_carry_ls": 1287.66,
+      "SPY": 1401.03,
+      "BTC": 2534.35
+    },
+    {
+      "day": "2020-11-20",
+      "all_weather_combo": 1256.67,
+      "dual_momentum_btc": 1329.71,
+      "dual_momentum_etf": 1165.42,
+      "multi_asset_tsmom": 1067.79,
+      "funding_carry_ls": 1340.19,
+      "SPY": 1390.19,
+      "BTC": 2892.12
+    },
+    {
+      "day": "2020-11-27",
+      "all_weather_combo": 1245.98,
+      "dual_momentum_btc": 1333.76,
+      "dual_momentum_etf": 1164.21,
+      "multi_asset_tsmom": 1073.48,
+      "funding_carry_ls": 1289.96,
+      "SPY": 1422.82,
+      "BTC": 2657.14
+    },
+    {
+      "day": "2020-12-04",
+      "all_weather_combo": 1280.85,
+      "dual_momentum_btc": 1383.31,
+      "dual_momentum_etf": 1183.58,
+      "multi_asset_tsmom": 1083.7,
+      "funding_carry_ls": 1333.88,
+      "SPY": 1447.0,
+      "BTC": 2904.3
+    },
+    {
+      "day": "2020-12-11",
+      "all_weather_combo": 1274.92,
+      "dual_momentum_btc": 1368.6,
+      "dual_momentum_etf": 1174.89,
+      "multi_asset_tsmom": 1081.44,
+      "funding_carry_ls": 1334.79,
+      "SPY": 1433.11,
+      "BTC": 2804.77
+    },
+    {
+      "day": "2020-12-18",
+      "all_weather_combo": 1329.47,
+      "dual_momentum_btc": 1452.32,
+      "dual_momentum_etf": 1195.23,
+      "multi_asset_tsmom": 1102.38,
+      "funding_carry_ls": 1387.95,
+      "SPY": 1450.54,
+      "BTC": 3593.61
+    },
+    {
+      "day": "2020-12-25",
+      "all_weather_combo": 1323.85,
+      "dual_momentum_btc": 1446.39,
+      "dual_momentum_etf": 1187.04,
+      "multi_asset_tsmom": 1100.36,
+      "funding_carry_ls": 1376.52,
+      "SPY": 1449.83,
+      "BTC": 3686.48
+    },
+    {
+      "day": "2021-01-01",
+      "all_weather_combo": 1346.16,
+      "dual_momentum_btc": 1527.92,
+      "dual_momentum_etf": 1211.16,
+      "multi_asset_tsmom": 1115.35,
+      "funding_carry_ls": 1331.01,
+      "SPY": 1469.0,
+      "BTC": 4504.32
+    },
+    {
+      "day": "2021-01-08",
+      "all_weather_combo": 1395.82,
+      "dual_momentum_btc": 1652.67,
+      "dual_momentum_etf": 1250.83,
+      "multi_asset_tsmom": 1143.13,
+      "funding_carry_ls": 1318.32,
+      "SPY": 1498.0,
+      "BTC": 6336.37
+    },
+    {
+      "day": "2021-01-15",
+      "all_weather_combo": 1398.1,
+      "dual_momentum_btc": 1615.04,
+      "dual_momentum_etf": 1233.45,
+      "multi_asset_tsmom": 1133.37,
+      "funding_carry_ls": 1377.37,
+      "SPY": 1476.15,
+      "BTC": 5719.43
+    },
+    {
+      "day": "2021-01-22",
+      "all_weather_combo": 1448.9,
+      "dual_momentum_btc": 1643.46,
+      "dual_momentum_etf": 1268.84,
+      "multi_asset_tsmom": 1140.02,
+      "funding_carry_ls": 1504.51,
+      "SPY": 1504.37,
+      "BTC": 5126.2
+    },
+    {
+      "day": "2021-01-29",
+      "all_weather_combo": 1431.77,
+      "dual_momentum_btc": 1594.64,
+      "dual_momentum_etf": 1221.16,
+      "multi_asset_tsmom": 1125.33,
+      "funding_carry_ls": 1524.09,
+      "SPY": 1454.03,
+      "BTC": 5329.75
+    },
+    {
+      "day": "2021-02-05",
+      "all_weather_combo": 1506.35,
+      "dual_momentum_btc": 1690.47,
+      "dual_momentum_etf": 1281.94,
+      "multi_asset_tsmom": 1151.83,
+      "funding_carry_ls": 1631.27,
+      "SPY": 1523.34,
+      "BTC": 5924.28
+    },
+    {
+      "day": "2021-02-12",
+      "all_weather_combo": 1601.98,
+      "dual_momentum_btc": 1764.54,
+      "dual_momentum_etf": 1313.41,
+      "multi_asset_tsmom": 1170.46,
+      "funding_carry_ls": 1846.14,
+      "SPY": 1542.71,
+      "BTC": 7378.08
+    },
+    {
+      "day": "2021-02-19",
+      "all_weather_combo": 1642.67,
+      "dual_momentum_btc": 1777.39,
+      "dual_momentum_etf": 1312.44,
+      "multi_asset_tsmom": 1171.99,
+      "funding_carry_ls": 1982.66,
+      "SPY": 1532.46,
+      "BTC": 8680.11
+    },
+    {
+      "day": "2021-02-26",
+      "all_weather_combo": 1614.03,
+      "dual_momentum_btc": 1653.21,
+      "dual_momentum_etf": 1275.02,
+      "multi_asset_tsmom": 1148.98,
+      "funding_carry_ls": 2097.61,
+      "SPY": 1494.46,
+      "BTC": 7197.13
+    },
+    {
+      "day": "2021-03-05",
+      "all_weather_combo": 1592.77,
+      "dual_momentum_btc": 1681.24,
+      "dual_momentum_etf": 1288.42,
+      "multi_asset_tsmom": 1156.21,
+      "funding_carry_ls": 1948.28,
+      "SPY": 1507.31,
+      "BTC": 7599.01
+    },
+    {
+      "day": "2021-03-12",
+      "all_weather_combo": 1646.13,
+      "dual_momentum_btc": 1720.47,
+      "dual_momentum_etf": 1300.02,
+      "multi_asset_tsmom": 1169.38,
+      "funding_carry_ls": 2082.58,
+      "SPY": 1548.29,
+      "BTC": 8904.37
+    },
+    {
+      "day": "2021-03-19",
+      "all_weather_combo": 1631.66,
+      "dual_momentum_btc": 1687.63,
+      "dual_momentum_etf": 1280.21,
+      "multi_asset_tsmom": 1163.22,
+      "funding_carry_ls": 2084.49,
+      "SPY": 1535.31,
+      "BTC": 9061.95
+    },
+    {
+      "day": "2021-03-26",
+      "all_weather_combo": 1645.46,
+      "dual_momentum_btc": 1685.46,
+      "dual_momentum_etf": 1277.43,
+      "multi_asset_tsmom": 1164.78,
+      "funding_carry_ls": 2144.02,
+      "SPY": 1560.93,
+      "BTC": 8563.5
+    },
+    {
+      "day": "2021-04-02",
+      "all_weather_combo": 1705.82,
+      "dual_momentum_btc": 1718.68,
+      "dual_momentum_etf": 1294.77,
+      "multi_asset_tsmom": 1171.81,
+      "funding_carry_ls": 2336.56,
+      "SPY": 1579.18,
+      "BTC": 9178.3
+    },
+    {
+      "day": "2021-04-09",
+      "all_weather_combo": 1707.33,
+      "dual_momentum_btc": 1738.2,
+      "dual_momentum_etf": 1320.53,
+      "multi_asset_tsmom": 1179.9,
+      "funding_carry_ls": 2285.82,
+      "SPY": 1622.07,
+      "BTC": 9046.16
+    },
+    {
+      "day": "2021-04-16",
+      "all_weather_combo": 1718.31,
+      "dual_momentum_btc": 1792.58,
+      "dual_momentum_etf": 1349.51,
+      "multi_asset_tsmom": 1192.49,
+      "funding_carry_ls": 2208.27,
+      "SPY": 1644.82,
+      "BTC": 9563.0
+    },
+    {
+      "day": "2021-04-23",
+      "all_weather_combo": 1777.99,
+      "dual_momentum_btc": 1761.0,
+      "dual_momentum_etf": 1350.84,
+      "multi_asset_tsmom": 1188.32,
+      "funding_carry_ls": 2528.55,
+      "SPY": 1642.77,
+      "BTC": 7935.47
+    },
+    {
+      "day": "2021-04-30",
+      "all_weather_combo": 1794.07,
+      "dual_momentum_btc": 1795.93,
+      "dual_momentum_etf": 1356.4,
+      "multi_asset_tsmom": 1188.88,
+      "funding_carry_ls": 2536.62,
+      "SPY": 1644.97,
+      "BTC": 8969.31
+    },
+    {
+      "day": "2021-05-07",
+      "all_weather_combo": 1830.67,
+      "dual_momentum_btc": 1856.57,
+      "dual_momentum_etf": 1389.85,
+      "multi_asset_tsmom": 1202.44,
+      "funding_carry_ls": 2565.42,
+      "SPY": 1663.97,
+      "BTC": 8908.15
+    },
+    {
+      "day": "2021-05-14",
+      "all_weather_combo": 1814.64,
+      "dual_momentum_btc": 1818.81,
+      "dual_momentum_etf": 1372.28,
+      "multi_asset_tsmom": 1188.38,
+      "funding_carry_ls": 2590.36,
+      "SPY": 1642.14,
+      "BTC": 7747.06
+    },
+    {
+      "day": "2021-05-21",
+      "all_weather_combo": 1764.1,
+      "dual_momentum_btc": 1770.13,
+      "dual_momentum_etf": 1370.98,
+      "multi_asset_tsmom": 1184.05,
+      "funding_carry_ls": 2450.33,
+      "SPY": 1635.67,
+      "BTC": 5793.87
+    },
+    {
+      "day": "2021-05-28",
+      "all_weather_combo": 1779.06,
+      "dual_momentum_btc": 1787.95,
+      "dual_momentum_etf": 1394.23,
+      "multi_asset_tsmom": 1193.96,
+      "funding_carry_ls": 2465.31,
+      "SPY": 1655.77,
+      "BTC": 5544.27
+    },
+    {
+      "day": "2021-06-04",
+      "all_weather_combo": 1794.08,
+      "dual_momentum_btc": 1820.87,
+      "dual_momentum_etf": 1410.78,
+      "multi_asset_tsmom": 1201.42,
+      "funding_carry_ls": 2458.78,
+      "SPY": 1665.87,
+      "BTC": 5730.15
+    },
+    {
+      "day": "2021-06-11",
+      "all_weather_combo": 1790.65,
+      "dual_momentum_btc": 1836.91,
+      "dual_momentum_etf": 1419.27,
+      "multi_asset_tsmom": 1204.73,
+      "funding_carry_ls": 2407.32,
+      "SPY": 1672.61,
+      "BTC": 5798.49
+    },
+    {
+      "day": "2021-06-18",
+      "all_weather_combo": 1759.27,
+      "dual_momentum_btc": 1774.53,
+      "dual_momentum_etf": 1379.93,
+      "multi_asset_tsmom": 1182.52,
+      "funding_carry_ls": 2419.56,
+      "SPY": 1640.94,
+      "BTC": 5558.2
+    },
+    {
+      "day": "2021-06-25",
+      "all_weather_combo": 1779.84,
+      "dual_momentum_btc": 1788.0,
+      "dual_momentum_etf": 1412.42,
+      "multi_asset_tsmom": 1190.6,
+      "funding_carry_ls": 2471.66,
+      "SPY": 1687.18,
+      "BTC": 4913.73
+    },
+    {
+      "day": "2021-07-02",
+      "all_weather_combo": 1801.34,
+      "dual_momentum_btc": 1814.96,
+      "dual_momentum_etf": 1428.38,
+      "multi_asset_tsmom": 1200.5,
+      "funding_carry_ls": 2500.22,
+      "SPY": 1715.29,
+      "BTC": 5264.62
+    },
+    {
+      "day": "2021-07-09",
+      "all_weather_combo": 1774.93,
+      "dual_momentum_btc": 1803.85,
+      "dual_momentum_etf": 1425.45,
+      "multi_asset_tsmom": 1198.19,
+      "funding_carry_ls": 2403.71,
+      "SPY": 1722.41,
+      "BTC": 5249.24
+    },
+    {
+      "day": "2021-07-16",
+      "all_weather_combo": 1768.68,
+      "dual_momentum_btc": 1781.71,
+      "dual_momentum_etf": 1413.72,
+      "multi_asset_tsmom": 1193.15,
+      "funding_carry_ls": 2425.0,
+      "SPY": 1705.88,
+      "BTC": 4880.15
+    },
+    {
+      "day": "2021-07-23",
+      "all_weather_combo": 1776.49,
+      "dual_momentum_btc": 1821.47,
+      "dual_momentum_etf": 1440.52,
+      "multi_asset_tsmom": 1203.12,
+      "funding_carry_ls": 2367.58,
+      "SPY": 1739.89,
+      "BTC": 5215.62
+    },
+    {
+      "day": "2021-07-30",
+      "all_weather_combo": 1807.31,
+      "dual_momentum_btc": 1862.73,
+      "dual_momentum_etf": 1442.19,
+      "multi_asset_tsmom": 1205.01,
+      "funding_carry_ls": 2427.7,
+      "SPY": 1734.24,
+      "BTC": 6559.7
+    },
+    {
+      "day": "2021-08-06",
+      "all_weather_combo": 1798.88,
+      "dual_momentum_btc": 1856.13,
+      "dual_momentum_etf": 1442.93,
+      "multi_asset_tsmom": 1203.44,
+      "funding_carry_ls": 2404.27,
+      "SPY": 1749.98,
+      "BTC": 6649.92
+    },
+    {
+      "day": "2021-08-13",
+      "all_weather_combo": 1813.3,
+      "dual_momentum_btc": 1878.85,
+      "dual_momentum_etf": 1449.84,
+      "multi_asset_tsmom": 1210.91,
+      "funding_carry_ls": 2412.66,
+      "SPY": 1763.54,
+      "BTC": 7422.89
+    },
+    {
+      "day": "2021-08-20",
+      "all_weather_combo": 1752.76,
+      "dual_momentum_btc": 1835.28,
+      "dual_momentum_etf": 1422.24,
+      "multi_asset_tsmom": 1201.01,
+      "funding_carry_ls": 2240.12,
+      "SPY": 1753.42,
+      "BTC": 7662.98
+    },
+    {
+      "day": "2021-08-27",
+      "all_weather_combo": 1784.55,
+      "dual_momentum_btc": 1908.64,
+      "dual_momentum_etf": 1467.93,
+      "multi_asset_tsmom": 1213.27,
+      "funding_carry_ls": 2232.7,
+      "SPY": 1780.67,
+      "BTC": 7619.41
+    },
+    {
+      "day": "2021-09-03",
+      "all_weather_combo": 1805.92,
+      "dual_momentum_btc": 1925.08,
+      "dual_momentum_etf": 1481.06,
+      "multi_asset_tsmom": 1219.33,
+      "funding_carry_ls": 2284.4,
+      "SPY": 1791.86,
+      "BTC": 7769.55
+    },
+    {
+      "day": "2021-09-10",
+      "all_weather_combo": 1779.24,
+      "dual_momentum_btc": 1885.42,
+      "dual_momentum_etf": 1463.59,
+      "multi_asset_tsmom": 1202.48,
+      "funding_carry_ls": 2265.49,
+      "SPY": 1761.64,
+      "BTC": 6971.02
+    },
+    {
+      "day": "2021-09-17",
+      "all_weather_combo": 1785.8,
+      "dual_momentum_btc": 1880.0,
+      "dual_momentum_etf": 1458.16,
+      "multi_asset_tsmom": 1199.6,
+      "funding_carry_ls": 2307.05,
+      "SPY": 1751.26,
+      "BTC": 7341.22
+    },
+    {
+      "day": "2021-09-24",
+      "all_weather_combo": 1780.94,
+      "dual_momentum_btc": 1874.32,
+      "dual_momentum_etf": 1467.27,
+      "multi_asset_tsmom": 1197.19,
+      "funding_carry_ls": 2298.83,
+      "SPY": 1761.22,
+      "BTC": 6653.54
+    },
+    {
+      "day": "2021-10-01",
+      "all_weather_combo": 1774.06,
+      "dual_momentum_btc": 1843.99,
+      "dual_momentum_etf": 1441.34,
+      "multi_asset_tsmom": 1187.98,
+      "funding_carry_ls": 2336.34,
+      "SPY": 1722.85,
+      "BTC": 7473.15
+    },
+    {
+      "day": "2021-10-08",
+      "all_weather_combo": 1808.24,
+      "dual_momentum_btc": 1887.7,
+      "dual_momentum_etf": 1456.94,
+      "multi_asset_tsmom": 1192.4,
+      "funding_carry_ls": 2404.05,
+      "SPY": 1737.22,
+      "BTC": 8381.86
+    },
+    {
+      "day": "2021-10-15",
+      "all_weather_combo": 1854.71,
+      "dual_momentum_btc": 1957.98,
+      "dual_momentum_etf": 1489.69,
+      "multi_asset_tsmom": 1204.66,
+      "funding_carry_ls": 2465.51,
+      "SPY": 1768.99,
+      "BTC": 9566.29
+    },
+    {
+      "day": "2021-10-22",
+      "all_weather_combo": 1856.31,
+      "dual_momentum_btc": 1968.62,
+      "dual_momentum_etf": 1506.14,
+      "multi_asset_tsmom": 1208.78,
+      "funding_carry_ls": 2446.27,
+      "SPY": 1797.76,
+      "BTC": 9426.25
+    },
+    {
+      "day": "2021-10-29",
+      "all_weather_combo": 1837.68,
+      "dual_momentum_btc": 2000.89,
+      "dual_momentum_etf": 1527.93,
+      "multi_asset_tsmom": 1215.84,
+      "funding_carry_ls": 2297.08,
+      "SPY": 1822.08,
+      "BTC": 9664.76
+    },
+    {
+      "day": "2021-11-05",
+      "all_weather_combo": 1884.45,
+      "dual_momentum_btc": 2023.79,
+      "dual_momentum_etf": 1553.95,
+      "multi_asset_tsmom": 1229.1,
+      "funding_carry_ls": 2432.04,
+      "SPY": 1858.9,
+      "BTC": 9493.56
+    },
+    {
+      "day": "2021-11-12",
+      "all_weather_combo": 1896.59,
+      "dual_momentum_btc": 2030.76,
+      "dual_momentum_etf": 1550.02,
+      "multi_asset_tsmom": 1230.58,
+      "funding_carry_ls": 2469.8,
+      "SPY": 1853.9,
+      "BTC": 9964.2
+    },
+    {
+      "day": "2021-11-19",
+      "all_weather_combo": 1900.26,
+      "dual_momentum_btc": 2016.46,
+      "dual_momentum_etf": 1555.29,
+      "multi_asset_tsmom": 1223.26,
+      "funding_carry_ls": 2523.77,
+      "SPY": 1860.33,
+      "BTC": 9026.68
+    },
+    {
+      "day": "2021-11-26",
+      "all_weather_combo": 1883.21,
+      "dual_momentum_btc": 1937.19,
+      "dual_momentum_etf": 1509.95,
+      "multi_asset_tsmom": 1195.98,
+      "funding_carry_ls": 2639.64,
+      "SPY": 1820.97,
+      "BTC": 8320.04
+    },
+    {
+      "day": "2021-12-03",
+      "all_weather_combo": 1847.62,
+      "dual_momentum_btc": 1898.06,
+      "dual_momentum_etf": 1481.77,
+      "multi_asset_tsmom": 1191.71,
+      "funding_carry_ls": 2550.98,
+      "SPY": 1798.95,
+      "BTC": 8324.46
+    },
+    {
+      "day": "2021-12-10",
+      "all_weather_combo": 1883.03,
+      "dual_momentum_btc": 1941.33,
+      "dual_momentum_etf": 1540.39,
+      "multi_asset_tsmom": 1195.4,
+      "funding_carry_ls": 2625.08,
+      "SPY": 1867.67,
+      "BTC": 7337.46
+    },
+    {
+      "day": "2021-12-17",
+      "all_weather_combo": 1844.56,
+      "dual_momentum_btc": 1892.39,
+      "dual_momentum_etf": 1505.26,
+      "multi_asset_tsmom": 1189.13,
+      "funding_carry_ls": 2547.6,
+      "SPY": 1830.95,
+      "BTC": 7175.76
+    },
+    {
+      "day": "2021-12-24",
+      "all_weather_combo": 1823.75,
+      "dual_momentum_btc": 1957.11,
+      "dual_momentum_etf": 1548.13,
+      "multi_asset_tsmom": 1194.28,
+      "funding_carry_ls": 2331.67,
+      "SPY": 1873.67,
+      "BTC": 7887.46
+    },
+    {
+      "day": "2021-12-31",
+      "all_weather_combo": 1808.45,
+      "dual_momentum_btc": 1951.22,
+      "dual_momentum_etf": 1557.51,
+      "multi_asset_tsmom": 1198.24,
+      "funding_carry_ls": 2268.18,
+      "SPY": 1891.03,
+      "BTC": 7191.96
+    },
+    {
+      "day": "2022-01-07",
+      "all_weather_combo": 1770.06,
+      "dual_momentum_btc": 1920.3,
+      "dual_momentum_etf": 1532.56,
+      "multi_asset_tsmom": 1183.03,
+      "funding_carry_ls": 2184.48,
+      "SPY": 1855.71,
+      "BTC": 6454.45
+    },
+    {
+      "day": "2022-01-14",
+      "all_weather_combo": 1791.24,
+      "dual_momentum_btc": 1943.16,
+      "dual_momentum_etf": 1541.51,
+      "multi_asset_tsmom": 1184.22,
+      "funding_carry_ls": 2234.76,
+      "SPY": 1850.26,
+      "BTC": 6693.91
+    },
+    {
+      "day": "2022-01-21",
+      "all_weather_combo": 1748.72,
+      "dual_momentum_btc": 1852.55,
+      "dual_momentum_etf": 1472.74,
+      "multi_asset_tsmom": 1170.79,
+      "funding_carry_ls": 2222.95,
+      "SPY": 1743.8,
+      "BTC": 5662.27
+    },
+    {
+      "day": "2022-01-28",
+      "all_weather_combo": 1767.48,
+      "dual_momentum_btc": 1879.68,
+      "dual_momentum_etf": 1484.7,
+      "multi_asset_tsmom": 1165.83,
+      "funding_carry_ls": 2268.09,
+      "SPY": 1759.6,
+      "BTC": 5868.37
+    },
+    {
+      "day": "2022-02-04",
+      "all_weather_combo": 1795.65,
+      "dual_momentum_btc": 1912.58,
+      "dual_momentum_etf": 1518.69,
+      "multi_asset_tsmom": 1165.73,
+      "funding_carry_ls": 2335.79,
+      "SPY": 1786.48,
+      "BTC": 6445.59
+    },
+    {
+      "day": "2022-02-11",
+      "all_weather_combo": 1782.7,
+      "dual_momentum_btc": 1900.1,
+      "dual_momentum_etf": 1508.78,
+      "multi_asset_tsmom": 1168.85,
+      "funding_carry_ls": 2293.26,
+      "SPY": 1753.67,
+      "BTC": 6586.47
+    },
+    {
+      "day": "2022-02-18",
+      "all_weather_combo": 1778.85,
+      "dual_momentum_btc": 1887.42,
+      "dual_momentum_etf": 1498.71,
+      "multi_asset_tsmom": 1172.51,
+      "funding_carry_ls": 2289.68,
+      "SPY": 1728.87,
+      "BTC": 6217.3
+    },
+    {
+      "day": "2022-02-25",
+      "all_weather_combo": 1784.51,
+      "dual_momentum_btc": 1889.98,
+      "dual_momentum_etf": 1500.74,
+      "multi_asset_tsmom": 1172.63,
+      "funding_carry_ls": 2308.79,
+      "SPY": 1742.88,
+      "BTC": 6090.45
+    },
+    {
+      "day": "2022-03-04",
+      "all_weather_combo": 1829.1,
+      "dual_momentum_btc": 1979.96,
+      "dual_momentum_etf": 1572.19,
+      "multi_asset_tsmom": 1202.78,
+      "funding_carry_ls": 2296.3,
+      "SPY": 1720.66,
+      "BTC": 6078.55
+    },
+    {
+      "day": "2022-03-11",
+      "all_weather_combo": 1826.41,
+      "dual_momentum_btc": 1948.68,
+      "dual_momentum_etf": 1547.35,
+      "multi_asset_tsmom": 1195.99,
+      "funding_carry_ls": 2346.15,
+      "SPY": 1672.49,
+      "BTC": 6025.33
+    },
+    {
+      "day": "2022-03-18",
+      "all_weather_combo": 1798.9,
+      "dual_momentum_btc": 1944.87,
+      "dual_momentum_etf": 1544.33,
+      "multi_asset_tsmom": 1187.05,
+      "funding_carry_ls": 2251.83,
+      "SPY": 1775.33,
+      "BTC": 6492.23
+    },
+    {
+      "day": "2022-03-25",
+      "all_weather_combo": 1840.78,
+      "dual_momentum_btc": 2006.23,
+      "dual_momentum_etf": 1593.05,
+      "multi_asset_tsmom": 1189.71,
+      "funding_carry_ls": 2326.72,
+      "SPY": 1807.96,
+      "BTC": 6887.9
+    },
+    {
+      "day": "2022-04-01",
+      "all_weather_combo": 1802.94,
+      "dual_momentum_btc": 1968.89,
+      "dual_momentum_etf": 1563.4,
+      "multi_asset_tsmom": 1184.41,
+      "funding_carry_ls": 2234.27,
+      "SPY": 1808.88,
+      "BTC": 7188.1
+    },
+    {
+      "day": "2022-04-08",
+      "all_weather_combo": 1820.41,
+      "dual_momentum_btc": 1979.19,
+      "dual_momentum_etf": 1571.58,
+      "multi_asset_tsmom": 1180.99,
+      "funding_carry_ls": 2297.71,
+      "SPY": 1787.51,
+      "BTC": 6567.79
+    },
+    {
+      "day": "2022-04-15",
+      "all_weather_combo": 1821.82,
+      "dual_momentum_btc": 2000.51,
+      "dual_momentum_etf": 1588.5,
+      "multi_asset_tsmom": 1185.41,
+      "funding_carry_ls": 2262.31,
+      "SPY": 1748.45,
+      "BTC": 6202.47
+    },
+    {
+      "day": "2022-04-22",
+      "all_weather_combo": 1786.88,
+      "dual_momentum_btc": 1949.65,
+      "dual_momentum_etf": 1548.12,
+      "multi_asset_tsmom": 1176.91,
+      "funding_carry_ls": 2209.93,
+      "SPY": 1701.53,
+      "BTC": 6172.16
+    },
+    {
+      "day": "2022-04-29",
+      "all_weather_combo": 1777.73,
+      "dual_momentum_btc": 1919.19,
+      "dual_momentum_etf": 1523.93,
+      "multi_asset_tsmom": 1176.39,
+      "funding_carry_ls": 2219.08,
+      "SPY": 1645.45,
+      "BTC": 5996.58
+    },
+    {
+      "day": "2022-05-06",
+      "all_weather_combo": 1753.07,
+      "dual_momentum_btc": 1923.46,
+      "dual_momentum_etf": 1527.32,
+      "multi_asset_tsmom": 1177.75,
+      "funding_carry_ls": 2107.03,
+      "SPY": 1642.82,
+      "BTC": 5597.59
+    },
+    {
+      "day": "2022-05-13",
+      "all_weather_combo": 1732.91,
+      "dual_momentum_btc": 1889.17,
+      "dual_momentum_etf": 1500.1,
+      "multi_asset_tsmom": 1179.01,
+      "funding_carry_ls": 2073.1,
+      "SPY": 1604.4,
+      "BTC": 4548.02
+    },
+    {
+      "day": "2022-05-20",
+      "all_weather_combo": 1726.56,
+      "dual_momentum_btc": 1905.07,
+      "dual_momentum_etf": 1512.72,
+      "multi_asset_tsmom": 1180.06,
+      "funding_carry_ls": 2022.65,
+      "SPY": 1556.11,
+      "BTC": 4535.23
+    },
+    {
+      "day": "2022-05-27",
+      "all_weather_combo": 1735.67,
+      "dual_momentum_btc": 1926.55,
+      "dual_momentum_etf": 1529.78,
+      "multi_asset_tsmom": 1185.6,
+      "funding_carry_ls": 2018.25,
+      "SPY": 1658.47,
+      "BTC": 4446.21
+    },
+    {
+      "day": "2022-06-03",
+      "all_weather_combo": 1726.0,
+      "dual_momentum_btc": 1934.46,
+      "dual_momentum_etf": 1536.06,
+      "multi_asset_tsmom": 1183.41,
+      "funding_carry_ls": 1973.5,
+      "SPY": 1639.62,
+      "BTC": 4613.45
+    },
+    {
+      "day": "2022-06-10",
+      "all_weather_combo": 1717.23,
+      "dual_momentum_btc": 1933.14,
+      "dual_momentum_etf": 1535.02,
+      "multi_asset_tsmom": 1177.53,
+      "funding_carry_ls": 1951.66,
+      "SPY": 1556.79,
+      "BTC": 4517.07
+    },
+    {
+      "day": "2022-06-17",
+      "all_weather_combo": 1752.77,
+      "dual_momentum_btc": 1896.56,
+      "dual_momentum_etf": 1505.96,
+      "multi_asset_tsmom": 1170.33,
+      "funding_carry_ls": 2151.91,
+      "SPY": 1467.49,
+      "BTC": 3179.47
+    },
+    {
+      "day": "2022-06-24",
+      "all_weather_combo": 1772.63,
+      "dual_momentum_btc": 1879.53,
+      "dual_momentum_etf": 1492.44,
+      "multi_asset_tsmom": 1170.98,
+      "funding_carry_ls": 2258.94,
+      "SPY": 1564.64,
+      "BTC": 3297.54
+    },
+    {
+      "day": "2022-07-01",
+      "all_weather_combo": 1772.42,
+      "dual_momentum_btc": 1860.4,
+      "dual_momentum_etf": 1477.26,
+      "multi_asset_tsmom": 1174.43,
+      "funding_carry_ls": 2282.09,
+      "SPY": 1529.18,
+      "BTC": 2992.77
+    },
+    {
+      "day": "2022-07-08",
+      "all_weather_combo": 1750.56,
+      "dual_momentum_btc": 1818.16,
+      "dual_momentum_etf": 1443.71,
+      "multi_asset_tsmom": 1167.42,
+      "funding_carry_ls": 2270.44,
+      "SPY": 1558.98,
+      "BTC": 3375.11
+    },
+    {
+      "day": "2022-07-15",
+      "all_weather_combo": 1734.88,
+      "dual_momentum_btc": 1785.97,
+      "dual_momentum_etf": 1418.16,
+      "multi_asset_tsmom": 1166.65,
+      "funding_carry_ls": 2257.64,
+      "SPY": 1544.78,
+      "BTC": 3236.14
+    },
+    {
+      "day": "2022-07-22",
+      "all_weather_combo": 1749.1,
+      "dual_momentum_btc": 1793.14,
+      "dual_momentum_etf": 1423.85,
+      "multi_asset_tsmom": 1171.04,
+      "funding_carry_ls": 2298.51,
+      "SPY": 1584.73,
+      "BTC": 3527.91
+    },
+    {
+      "day": "2022-07-29",
+      "all_weather_combo": 1769.68,
+      "dual_momentum_btc": 1831.83,
+      "dual_momentum_etf": 1454.56,
+      "multi_asset_tsmom": 1176.11,
+      "funding_carry_ls": 2312.21,
+      "SPY": 1652.52,
+      "BTC": 3697.15
+    },
+    {
+      "day": "2022-08-05",
+      "all_weather_combo": 1760.52,
+      "dual_momentum_btc": 1801.41,
+      "dual_momentum_etf": 1430.42,
+      "multi_asset_tsmom": 1169.45,
+      "funding_carry_ls": 2336.83,
+      "SPY": 1658.46,
+      "BTC": 3617.11
+    },
+    {
+      "day": "2022-08-12",
+      "all_weather_combo": 1779.27,
+      "dual_momentum_btc": 1850.78,
+      "dual_momentum_etf": 1469.61,
+      "multi_asset_tsmom": 1174.77,
+      "funding_carry_ls": 2324.33,
+      "SPY": 1713.13,
+      "BTC": 3790.06
+    },
+    {
+      "day": "2022-08-19",
+      "all_weather_combo": 1758.22,
+      "dual_momentum_btc": 1840.47,
+      "dual_momentum_etf": 1461.42,
+      "multi_asset_tsmom": 1166.26,
+      "funding_carry_ls": 2266.17,
+      "SPY": 1693.23,
+      "BTC": 3242.54
+    },
+    {
+      "day": "2022-08-26",
+      "all_weather_combo": 1757.37,
+      "dual_momentum_btc": 1829.45,
+      "dual_momentum_etf": 1452.68,
+      "multi_asset_tsmom": 1159.58,
+      "funding_carry_ls": 2293.58,
+      "SPY": 1625.73,
+      "BTC": 3146.63
+    },
+    {
+      "day": "2022-09-02",
+      "all_weather_combo": 1732.26,
+      "dual_momentum_btc": 1785.16,
+      "dual_momentum_etf": 1417.51,
+      "multi_asset_tsmom": 1154.38,
+      "funding_carry_ls": 2268.41,
+      "SPY": 1573.3,
+      "BTC": 3101.55
+    },
+    {
+      "day": "2022-09-09",
+      "all_weather_combo": 1738.95,
+      "dual_momentum_btc": 1783.3,
+      "dual_momentum_etf": 1416.04,
+      "multi_asset_tsmom": 1151.18,
+      "funding_carry_ls": 2306.48,
+      "SPY": 1630.9,
+      "BTC": 3320.75
+    },
+    {
+      "day": "2022-09-16",
+      "all_weather_combo": 1715.44,
+      "dual_momentum_btc": 1765.58,
+      "dual_momentum_etf": 1401.96,
+      "multi_asset_tsmom": 1139.76,
+      "funding_carry_ls": 2255.46,
+      "SPY": 1552.86,
+      "BTC": 3070.92
+    },
+    {
+      "day": "2022-09-23",
+      "all_weather_combo": 1699.02,
+      "dual_momentum_btc": 1738.57,
+      "dual_momentum_etf": 1380.51,
+      "multi_asset_tsmom": 1133.34,
+      "funding_carry_ls": 2242.19,
+      "SPY": 1481.94,
+      "BTC": 2997.16
+    },
+    {
+      "day": "2022-09-30",
+      "all_weather_combo": 1702.98,
+      "dual_momentum_btc": 1736.25,
+      "dual_momentum_etf": 1378.68,
+      "multi_asset_tsmom": 1133.2,
+      "funding_carry_ls": 2263.6,
+      "SPY": 1438.56,
+      "BTC": 3017.99
+    },
+    {
+      "day": "2022-10-07",
+      "all_weather_combo": 1731.2,
+      "dual_momentum_btc": 1784.48,
+      "dual_momentum_etf": 1416.97,
+      "multi_asset_tsmom": 1132.2,
+      "funding_carry_ls": 2306.92,
+      "SPY": 1461.15,
+      "BTC": 3035.86
+    },
+    {
+      "day": "2022-10-14",
+      "all_weather_combo": 1706.07,
+      "dual_momentum_btc": 1762.95,
+      "dual_momentum_etf": 1399.87,
+      "multi_asset_tsmom": 1127.88,
+      "funding_carry_ls": 2241.14,
+      "SPY": 1440.37,
+      "BTC": 2979.77
+    },
+    {
+      "day": "2022-10-21",
+      "all_weather_combo": 1691.73,
+      "dual_momentum_btc": 1757.63,
+      "dual_momentum_etf": 1395.64,
+      "multi_asset_tsmom": 1129.22,
+      "funding_carry_ls": 2184.48,
+      "SPY": 1507.47,
+      "BTC": 2977.72
+    },
+    {
+      "day": "2022-10-28",
+      "all_weather_combo": 1692.64,
+      "dual_momentum_btc": 1770.17,
+      "dual_momentum_etf": 1405.6,
+      "multi_asset_tsmom": 1131.73,
+      "funding_carry_ls": 2162.43,
+      "SPY": 1566.8,
+      "BTC": 3198.71
+    },
+    {
+      "day": "2022-11-04",
+      "all_weather_combo": 1675.59,
+      "dual_momentum_btc": 1795.38,
+      "dual_momentum_etf": 1425.63,
+      "multi_asset_tsmom": 1128.23,
+      "funding_carry_ls": 2057.12,
+      "SPY": 1515.77,
+      "BTC": 3284.42
+    },
+    {
+      "day": "2022-11-11",
+      "all_weather_combo": 1682.51,
+      "dual_momentum_btc": 1794.15,
+      "dual_momentum_etf": 1424.65,
+      "multi_asset_tsmom": 1133.88,
+      "funding_carry_ls": 2076.1,
+      "SPY": 1605.02,
+      "BTC": 2645.63
+    },
+    {
+      "day": "2022-11-18",
+      "all_weather_combo": 1667.82,
+      "dual_momentum_btc": 1768.89,
+      "dual_momentum_etf": 1404.59,
+      "multi_asset_tsmom": 1127.08,
+      "funding_carry_ls": 2066.91,
+      "SPY": 1595.03,
+      "BTC": 2593.37
+    },
+    {
+      "day": "2022-11-25",
+      "all_weather_combo": 1667.48,
+      "dual_momentum_btc": 1761.28,
+      "dual_momentum_etf": 1398.54,
+      "multi_asset_tsmom": 1130.59,
+      "funding_carry_ls": 2070.06,
+      "SPY": 1620.4,
+      "BTC": 2566.04
+    },
+    {
+      "day": "2022-12-02",
+      "all_weather_combo": 1676.22,
+      "dual_momentum_btc": 1789.28,
+      "dual_momentum_etf": 1420.78,
+      "multi_asset_tsmom": 1141.3,
+      "funding_carry_ls": 2042.89,
+      "SPY": 1638.85,
+      "BTC": 2654.08
+    },
+    {
+      "day": "2022-12-09",
+      "all_weather_combo": 1666.77,
+      "dual_momentum_btc": 1755.05,
+      "dual_momentum_etf": 1393.6,
+      "multi_asset_tsmom": 1134.34,
+      "funding_carry_ls": 2069.33,
+      "SPY": 1583.95,
+      "BTC": 2660.99
+    },
+    {
+      "day": "2022-12-16",
+      "all_weather_combo": 1678.67,
+      "dual_momentum_btc": 1750.75,
+      "dual_momentum_etf": 1390.19,
+      "multi_asset_tsmom": 1133.81,
+      "funding_carry_ls": 2126.37,
+      "SPY": 1550.73,
+      "BTC": 2585.56
+    },
+    {
+      "day": "2022-12-23",
+      "all_weather_combo": 1688.61,
+      "dual_momentum_btc": 1768.46,
+      "dual_momentum_etf": 1404.25,
+      "multi_asset_tsmom": 1130.64,
+      "funding_carry_ls": 2145.4,
+      "SPY": 1549.27,
+      "BTC": 2608.77
+    },
+    {
+      "day": "2022-12-30",
+      "all_weather_combo": 1692.85,
+      "dual_momentum_btc": 1781.04,
+      "dual_momentum_etf": 1414.24,
+      "multi_asset_tsmom": 1129.78,
+      "funding_carry_ls": 2144.48,
+      "SPY": 1547.33,
+      "BTC": 2578.58
+    },
+    {
+      "day": "2023-01-06",
+      "all_weather_combo": 1722.95,
+      "dual_momentum_btc": 1796.25,
+      "dual_momentum_etf": 1426.31,
+      "multi_asset_tsmom": 1143.38,
+      "funding_carry_ls": 2220.99,
+      "SPY": 1570.19,
+      "BTC": 2632.85
+    },
+    {
+      "day": "2023-01-13",
+      "all_weather_combo": 1773.31,
+      "dual_momentum_btc": 1863.44,
+      "dual_momentum_etf": 1479.67,
+      "multi_asset_tsmom": 1154.91,
+      "funding_carry_ls": 2304.57,
+      "SPY": 1612.35,
+      "BTC": 3092.2
+    },
+    {
+      "day": "2023-01-20",
+      "all_weather_combo": 1789.49,
+      "dual_momentum_btc": 1874.81,
+      "dual_momentum_etf": 1488.7,
+      "multi_asset_tsmom": 1160.52,
+      "funding_carry_ls": 2344.7,
+      "SPY": 1601.75,
+      "BTC": 3521.95
+    },
+    {
+      "day": "2023-01-27",
+      "all_weather_combo": 1786.92,
+      "dual_momentum_btc": 1868.32,
+      "dual_momentum_etf": 1483.55,
+      "multi_asset_tsmom": 1165.97,
+      "funding_carry_ls": 2333.25,
+      "SPY": 1641.4,
+      "BTC": 3584.41
+    },
+    {
+      "day": "2023-02-03",
+      "all_weather_combo": 1779.88,
+      "dual_momentum_btc": 1841.81,
+      "dual_momentum_etf": 1462.49,
+      "multi_asset_tsmom": 1161.51,
+      "funding_carry_ls": 2355.17,
+      "SPY": 1668.39,
+      "BTC": 3641.97
+    },
+    {
+      "day": "2023-02-10",
+      "all_weather_combo": 1774.22,
+      "dual_momentum_btc": 1824.37,
+      "dual_momentum_etf": 1448.64,
+      "multi_asset_tsmom": 1149.28,
+      "funding_carry_ls": 2385.03,
+      "SPY": 1650.95,
+      "BTC": 3362.69
+    },
+    {
+      "day": "2023-02-17",
+      "all_weather_combo": 1750.89,
+      "dual_momentum_btc": 1818.12,
+      "dual_momentum_etf": 1443.68,
+      "multi_asset_tsmom": 1152.57,
+      "funding_carry_ls": 2284.98,
+      "SPY": 1647.79,
+      "BTC": 3815.34
+    },
+    {
+      "day": "2023-02-24",
+      "all_weather_combo": 1729.1,
+      "dual_momentum_btc": 1771.4,
+      "dual_momentum_etf": 1406.58,
+      "multi_asset_tsmom": 1134.23,
+      "funding_carry_ls": 2304.67,
+      "SPY": 1603.77,
+      "BTC": 3602.95
+    },
+    {
+      "day": "2023-03-03",
+      "all_weather_combo": 1745.98,
+      "dual_momentum_btc": 1796.32,
+      "dual_momentum_etf": 1428.52,
+      "multi_asset_tsmom": 1142.33,
+      "funding_carry_ls": 2319.43,
+      "SPY": 1635.37,
+      "BTC": 3473.2
+    },
+    {
+      "day": "2023-03-10",
+      "all_weather_combo": 1710.36,
+      "dual_momentum_btc": 1748.53,
+      "dual_momentum_etf": 1418.16,
+      "multi_asset_tsmom": 1124.62,
+      "funding_carry_ls": 2279.91,
+      "SPY": 1561.41,
+      "BTC": 3135.33
+    },
+    {
+      "day": "2023-03-17",
+      "all_weather_combo": 1777.14,
+      "dual_momentum_btc": 1861.92,
+      "dual_momentum_etf": 1439.6,
+      "multi_asset_tsmom": 1147.26,
+      "funding_carry_ls": 2333.47,
+      "SPY": 1583.94,
+      "BTC": 4259.27
+    },
+    {
+      "day": "2023-03-24",
+      "all_weather_combo": 1774.65,
+      "dual_momentum_btc": 1882.1,
+      "dual_momentum_etf": 1452.71,
+      "multi_asset_tsmom": 1152.68,
+      "funding_carry_ls": 2277.68,
+      "SPY": 1607.33,
+      "BTC": 4270.04
+    },
+    {
+      "day": "2023-03-31",
+      "all_weather_combo": 1794.57,
+      "dual_momentum_btc": 1925.65,
+      "dual_momentum_etf": 1470.58,
+      "multi_asset_tsmom": 1159.87,
+      "funding_carry_ls": 2278.4,
+      "SPY": 1662.73,
+      "BTC": 4423.06
+    },
+    {
+      "day": "2023-04-07",
+      "all_weather_combo": 1798.14,
+      "dual_momentum_btc": 1923.77,
+      "dual_momentum_etf": 1481.6,
+      "multi_asset_tsmom": 1166.24,
+      "funding_carry_ls": 2283.59,
+      "SPY": 1661.92,
+      "BTC": 4355.6
+    },
+    {
+      "day": "2023-04-14",
+      "all_weather_combo": 1835.03,
+      "dual_momentum_btc": 1969.86,
+      "dual_momentum_etf": 1494.3,
+      "multi_asset_tsmom": 1168.84,
+      "funding_carry_ls": 2361.64,
+      "SPY": 1675.2,
+      "BTC": 4734.8
+    },
+    {
+      "day": "2023-04-21",
+      "all_weather_combo": 1827.51,
+      "dual_momentum_btc": 1942.0,
+      "dual_momentum_etf": 1488.54,
+      "multi_asset_tsmom": 1158.28,
+      "funding_carry_ls": 2395.24,
+      "SPY": 1674.14,
+      "BTC": 4236.44
+    },
+    {
+      "day": "2023-04-28",
+      "all_weather_combo": 1849.68,
+      "dual_momentum_btc": 1976.53,
+      "dual_momentum_etf": 1498.54,
+      "multi_asset_tsmom": 1166.82,
+      "funding_carry_ls": 2417.03,
+      "SPY": 1689.29,
+      "BTC": 4556.9
+    },
+    {
+      "day": "2023-05-05",
+      "all_weather_combo": 1856.89,
+      "dual_momentum_btc": 1980.69,
+      "dual_momentum_etf": 1507.88,
+      "multi_asset_tsmom": 1168.62,
+      "funding_carry_ls": 2437.08,
+      "SPY": 1675.89,
+      "BTC": 4587.05
+    },
+    {
+      "day": "2023-05-12",
+      "all_weather_combo": 1850.25,
+      "dual_momentum_btc": 1946.73,
+      "dual_momentum_etf": 1500.59,
+      "multi_asset_tsmom": 1160.87,
+      "funding_carry_ls": 2479.97,
+      "SPY": 1671.67,
+      "BTC": 4163.14
+    },
+    {
+      "day": "2023-05-19",
+      "all_weather_combo": 1868.25,
+      "dual_momentum_btc": 1981.02,
+      "dual_momentum_etf": 1510.13,
+      "multi_asset_tsmom": 1161.49,
+      "funding_carry_ls": 2500.87,
+      "SPY": 1700.22,
+      "BTC": 4176.36
+    },
+    {
+      "day": "2023-05-26",
+      "all_weather_combo": 1879.93,
+      "dual_momentum_btc": 1985.0,
+      "dual_momentum_etf": 1505.17,
+      "multi_asset_tsmom": 1159.43,
+      "funding_carry_ls": 2550.06,
+      "SPY": 1705.9,
+      "BTC": 4149.83
+    },
+    {
+      "day": "2023-06-02",
+      "all_weather_combo": 1895.0,
+      "dual_momentum_btc": 1978.07,
+      "dual_momentum_etf": 1515.82,
+      "multi_asset_tsmom": 1166.43,
+      "funding_carry_ls": 2614.84,
+      "SPY": 1737.99,
+      "BTC": 4232.19
+    },
+    {
+      "day": "2023-06-09",
+      "all_weather_combo": 1887.08,
+      "dual_momentum_btc": 1976.32,
+      "dual_momentum_etf": 1521.0,
+      "multi_asset_tsmom": 1168.07,
+      "funding_carry_ls": 2577.47,
+      "SPY": 1746.03,
+      "BTC": 4112.73
+    },
+    {
+      "day": "2023-06-16",
+      "all_weather_combo": 1916.35,
+      "dual_momentum_btc": 2004.15,
+      "dual_momentum_etf": 1551.72,
+      "multi_asset_tsmom": 1182.09,
+      "funding_carry_ls": 2631.33,
+      "SPY": 1791.49,
+      "BTC": 4088.98
+    },
+    {
+      "day": "2023-06-23",
+      "all_weather_combo": 1922.72,
+      "dual_momentum_btc": 2015.67,
+      "dual_momentum_etf": 1527.81,
+      "multi_asset_tsmom": 1169.13,
+      "funding_carry_ls": 2668.77,
+      "SPY": 1766.01,
+      "BTC": 4767.38
+    },
+    {
+      "day": "2023-06-30",
+      "all_weather_combo": 1927.4,
+      "dual_momentum_btc": 2030.33,
+      "dual_momentum_etf": 1549.91,
+      "multi_asset_tsmom": 1177.77,
+      "funding_carry_ls": 2644.08,
+      "SPY": 1807.06,
+      "BTC": 4733.49
+    },
+    {
+      "day": "2023-07-07",
+      "all_weather_combo": 1919.68,
+      "dual_momentum_btc": 2011.01,
+      "dual_momentum_etf": 1524.84,
+      "multi_asset_tsmom": 1167.94,
+      "funding_carry_ls": 2664.34,
+      "SPY": 1787.78,
+      "BTC": 4712.52
+    },
+    {
+      "day": "2023-07-14",
+      "all_weather_combo": 1960.26,
+      "dual_momentum_btc": 2061.13,
+      "dual_momentum_etf": 1581.22,
+      "multi_asset_tsmom": 1188.74,
+      "funding_carry_ls": 2715.62,
+      "SPY": 1831.52,
+      "BTC": 4711.25
+    },
+    {
+      "day": "2023-07-21",
+      "all_weather_combo": 1937.08,
+      "dual_momentum_btc": 2057.3,
+      "dual_momentum_etf": 1583.48,
+      "multi_asset_tsmom": 1188.12,
+      "funding_carry_ls": 2617.47,
+      "SPY": 1843.34,
+      "BTC": 4645.19
+    },
+    {
+      "day": "2023-07-28",
+      "all_weather_combo": 1954.74,
+      "dual_momentum_btc": 2077.96,
+      "dual_momentum_etf": 1599.52,
+      "multi_asset_tsmom": 1198.15,
+      "funding_carry_ls": 2639.86,
+      "SPY": 1862.67,
+      "BTC": 4553.64
+    },
+    {
+      "day": "2023-08-04",
+      "all_weather_combo": 1924.67,
+      "dual_momentum_btc": 2030.51,
+      "dual_momentum_etf": 1556.59,
+      "multi_asset_tsmom": 1179.4,
+      "funding_carry_ls": 2625.69,
+      "SPY": 1821.45,
+      "BTC": 4515.56
+    },
+    {
+      "day": "2023-08-11",
+      "all_weather_combo": 1916.73,
+      "dual_momentum_btc": 2020.23,
+      "dual_momentum_etf": 1549.17,
+      "multi_asset_tsmom": 1173.38,
+      "funding_carry_ls": 2620.52,
+      "SPY": 1816.72,
+      "BTC": 4565.82
+    },
+    {
+      "day": "2023-08-18",
+      "all_weather_combo": 1920.73,
+      "dual_momentum_btc": 1950.69,
+      "dual_momentum_etf": 1511.76,
+      "multi_asset_tsmom": 1151.9,
+      "funding_carry_ls": 2813.46,
+      "SPY": 1779.42,
+      "BTC": 4045.81
+    },
+    {
+      "day": "2023-08-25",
+      "all_weather_combo": 1928.26,
+      "dual_momentum_btc": 1969.66,
+      "dual_momentum_etf": 1525.19,
+      "multi_asset_tsmom": 1154.78,
+      "funding_carry_ls": 2806.34,
+      "SPY": 1793.57,
+      "BTC": 4045.52
+    },
+    {
+      "day": "2023-09-01",
+      "all_weather_combo": 1946.53,
+      "dual_momentum_btc": 2018.47,
+      "dual_momentum_etf": 1562.37,
+      "multi_asset_tsmom": 1167.4,
+      "funding_carry_ls": 2772.2,
+      "SPY": 1839.31,
+      "BTC": 4007.17
+    },
+    {
+      "day": "2023-09-08",
+      "all_weather_combo": 1930.75,
+      "dual_momentum_btc": 1997.6,
+      "dual_momentum_etf": 1539.57,
+      "multi_asset_tsmom": 1159.24,
+      "funding_carry_ls": 2754.84,
+      "SPY": 1816.19,
+      "BTC": 4023.46
+    },
+    {
+      "day": "2023-09-15",
+      "all_weather_combo": 1936.61,
+      "dual_momentum_btc": 2001.28,
+      "dual_momentum_etf": 1541.7,
+      "multi_asset_tsmom": 1162.3,
+      "funding_carry_ls": 2768.53,
+      "SPY": 1813.81,
+      "BTC": 4132.65
+    },
+    {
+      "day": "2023-09-22",
+      "all_weather_combo": 1903.08,
+      "dual_momentum_btc": 1948.23,
+      "dual_momentum_etf": 1498.98,
+      "multi_asset_tsmom": 1152.95,
+      "funding_carry_ls": 2728.9,
+      "SPY": 1760.83,
+      "BTC": 4128.13
+    },
+    {
+      "day": "2023-09-29",
+      "all_weather_combo": 1907.13,
+      "dual_momentum_btc": 1945.45,
+      "dual_momentum_etf": 1489.11,
+      "multi_asset_tsmom": 1147.6,
+      "funding_carry_ls": 2765.92,
+      "SPY": 1748.8,
+      "BTC": 4179.72
+    },
+    {
+      "day": "2023-10-06",
+      "all_weather_combo": 1906.66,
+      "dual_momentum_btc": 1926.91,
+      "dual_momentum_etf": 1473.45,
+      "multi_asset_tsmom": 1141.69,
+      "funding_carry_ls": 2812.9,
+      "SPY": 1757.23,
+      "BTC": 4340.45
+    },
+    {
+      "day": "2023-10-13",
+      "all_weather_combo": 1914.95,
+      "dual_momentum_btc": 1952.8,
+      "dual_momentum_etf": 1498.83,
+      "multi_asset_tsmom": 1145.14,
+      "funding_carry_ls": 2794.81,
+      "SPY": 1765.25,
+      "BTC": 4172.05
+    },
+    {
+      "day": "2023-10-20",
+      "all_weather_combo": 1934.52,
+      "dual_momentum_btc": 1979.8,
+      "dual_momentum_etf": 1481.48,
+      "multi_asset_tsmom": 1149.6,
+      "funding_carry_ls": 2827.23,
+      "SPY": 1723.07,
+      "BTC": 4610.12
+    },
+    {
+      "day": "2023-10-27",
+      "all_weather_combo": 1949.14,
+      "dual_momentum_btc": 2005.34,
+      "dual_momentum_etf": 1455.64,
+      "multi_asset_tsmom": 1158.53,
+      "funding_carry_ls": 2826.75,
+      "SPY": 1680.07,
+      "BTC": 5266.61
+    },
+    {
+      "day": "2023-11-03",
+      "all_weather_combo": 1961.52,
+      "dual_momentum_btc": 2039.76,
+      "dual_momentum_etf": 1483.46,
+      "multi_asset_tsmom": 1162.08,
+      "funding_carry_ls": 2813.14,
+      "SPY": 1778.3,
+      "BTC": 5394.35
+    },
+    {
+      "day": "2023-11-10",
+      "all_weather_combo": 1960.68,
+      "dual_momentum_btc": 2051.88,
+      "dual_momentum_etf": 1464.96,
+      "multi_asset_tsmom": 1160.98,
+      "funding_carry_ls": 2787.22,
+      "SPY": 1802.51,
+      "BTC": 5795.31
+    },
+    {
+      "day": "2023-11-17",
+      "all_weather_combo": 1949.94,
+      "dual_momentum_btc": 2085.69,
+      "dual_momentum_etf": 1484.39,
+      "multi_asset_tsmom": 1173.6,
+      "funding_carry_ls": 2645.99,
+      "SPY": 1844.16,
+      "BTC": 5683.91
+    },
+    {
+      "day": "2023-11-24",
+      "all_weather_combo": 1968.87,
+      "dual_momentum_btc": 2112.93,
+      "dual_momentum_etf": 1495.36,
+      "multi_asset_tsmom": 1181.67,
+      "funding_carry_ls": 2667.17,
+      "SPY": 1862.61,
+      "BTC": 5858.42
+    },
+    {
+      "day": "2023-12-01",
+      "all_weather_combo": 1987.18,
+      "dual_momentum_btc": 2145.96,
+      "dual_momentum_etf": 1510.77,
+      "multi_asset_tsmom": 1195.4,
+      "funding_carry_ls": 2663.35,
+      "SPY": 1878.16,
+      "BTC": 6008.83
+    },
+    {
+      "day": "2023-12-08",
+      "all_weather_combo": 1992.25,
+      "dual_momentum_btc": 2198.98,
+      "dual_momentum_etf": 1516.03,
+      "multi_asset_tsmom": 1196.42,
+      "funding_carry_ls": 2597.17,
+      "SPY": 1882.66,
+      "BTC": 6859.61
+    },
+    {
+      "day": "2023-12-15",
+      "all_weather_combo": 2021.29,
+      "dual_momentum_btc": 2234.2,
+      "dual_momentum_etf": 1553.41,
+      "multi_asset_tsmom": 1214.69,
+      "funding_carry_ls": 2627.68,
+      "SPY": 1927.79,
+      "BTC": 6512.2
+    },
+    {
+      "day": "2023-12-22",
+      "all_weather_combo": 2010.07,
+      "dual_momentum_btc": 2269.0,
+      "dual_momentum_etf": 1571.95,
+      "multi_asset_tsmom": 1225.69,
+      "funding_carry_ls": 2502.53,
+      "SPY": 1945.54,
+      "BTC": 6833.41
+    },
+    {
+      "day": "2023-12-29",
+      "all_weather_combo": 2019.13,
+      "dual_momentum_btc": 2260.48,
+      "dual_momentum_etf": 1578.66,
+      "multi_asset_tsmom": 1230.06,
+      "funding_carry_ls": 2543.04,
+      "SPY": 1952.35,
+      "BTC": 6538.55
+    },
+    {
+      "day": "2024-01-05",
+      "all_weather_combo": 1985.76,
+      "dual_momentum_btc": 2229.96,
+      "dual_momentum_etf": 1545.91,
+      "multi_asset_tsmom": 1215.06,
+      "funding_carry_ls": 2479.29,
+      "SPY": 1922.0,
+      "BTC": 6859.0
+    },
+    {
+      "day": "2024-01-12",
+      "all_weather_combo": 1993.49,
+      "dual_momentum_btc": 2270.79,
+      "dual_momentum_etf": 1573.62,
+      "multi_asset_tsmom": 1223.67,
+      "funding_carry_ls": 2433.46,
+      "SPY": 1957.98,
+      "BTC": 6655.62
+    },
+    {
+      "day": "2024-01-19",
+      "all_weather_combo": 2013.93,
+      "dual_momentum_btc": 2301.01,
+      "dual_momentum_etf": 1584.85,
+      "multi_asset_tsmom": 1217.29,
+      "funding_carry_ls": 2486.37,
+      "SPY": 1981.6,
+      "BTC": 6463.85
+    },
+    {
+      "day": "2024-01-26",
+      "all_weather_combo": 2031.94,
+      "dual_momentum_btc": 2320.26,
+      "dual_momentum_etf": 1605.84,
+      "multi_asset_tsmom": 1223.94,
+      "funding_carry_ls": 2518.97,
+      "SPY": 2002.06,
+      "BTC": 6494.67
+    },
+    {
+      "day": "2024-02-02",
+      "all_weather_combo": 2036.86,
+      "dual_momentum_btc": 2357.2,
+      "dual_momentum_etf": 1618.77,
+      "multi_asset_tsmom": 1229.66,
+      "funding_carry_ls": 2474.13,
+      "SPY": 2030.56,
+      "BTC": 6707.29
+    },
+    {
+      "day": "2024-02-09",
+      "all_weather_combo": 2067.96,
+      "dual_momentum_btc": 2412.96,
+      "dual_momentum_etf": 1637.62,
+      "multi_asset_tsmom": 1237.8,
+      "funding_carry_ls": 2505.5,
+      "SPY": 2058.7,
+      "BTC": 7322.53
+    },
+    {
+      "day": "2024-02-16",
+      "all_weather_combo": 2088.26,
+      "dual_momentum_btc": 2420.95,
+      "dual_momentum_etf": 1632.35,
+      "multi_asset_tsmom": 1239.79,
+      "funding_carry_ls": 2572.0,
+      "SPY": 2051.76,
+      "BTC": 8101.12
+    },
+    {
+      "day": "2024-02-23",
+      "all_weather_combo": 2091.38,
+      "dual_momentum_btc": 2448.17,
+      "dual_momentum_etf": 1659.13,
+      "multi_asset_tsmom": 1251.46,
+      "funding_carry_ls": 2521.91,
+      "SPY": 2086.01,
+      "BTC": 7879.29
+    },
+    {
+      "day": "2024-03-01",
+      "all_weather_combo": 2132.06,
+      "dual_momentum_btc": 2535.53,
+      "dual_momentum_etf": 1677.43,
+      "multi_asset_tsmom": 1272.0,
+      "funding_carry_ls": 2524.46,
+      "SPY": 2106.55,
+      "BTC": 9697.79
+    },
+    {
+      "day": "2024-03-08",
+      "all_weather_combo": 2165.03,
+      "dual_momentum_btc": 2543.81,
+      "dual_momentum_etf": 1678.23,
+      "multi_asset_tsmom": 1288.33,
+      "funding_carry_ls": 2609.79,
+      "SPY": 2101.91,
+      "BTC": 10607.84
+    },
+    {
+      "day": "2024-03-15",
+      "all_weather_combo": 2139.56,
+      "dual_momentum_btc": 2536.68,
+      "dual_momentum_etf": 1674.26,
+      "multi_asset_tsmom": 1282.53,
+      "funding_carry_ls": 2528.79,
+      "SPY": 2100.65,
+      "BTC": 10779.25
+    },
+    {
+      "day": "2024-03-22",
+      "all_weather_combo": 2161.54,
+      "dual_momentum_btc": 2574.11,
+      "dual_momentum_etf": 1704.19,
+      "multi_asset_tsmom": 1289.87,
+      "funding_carry_ls": 2550.71,
+      "SPY": 2147.54,
+      "BTC": 9905.62
+    },
+    {
+      "day": "2024-03-29",
+      "all_weather_combo": 2185.07,
+      "dual_momentum_btc": 2602.97,
+      "dual_momentum_etf": 1707.93,
+      "multi_asset_tsmom": 1304.28,
+      "funding_carry_ls": 2576.53,
+      "SPY": 2155.21,
+      "BTC": 10987.55
+    },
+    {
+      "day": "2024-04-05",
+      "all_weather_combo": 2188.61,
+      "dual_momentum_btc": 2573.54,
+      "dual_momentum_etf": 1726.99,
+      "multi_asset_tsmom": 1309.98,
+      "funding_carry_ls": 2617.38,
+      "SPY": 2136.09,
+      "BTC": 10536.01
+    },
+    {
+      "day": "2024-04-12",
+      "all_weather_combo": 2186.96,
+      "dual_momentum_btc": 2547.12,
+      "dual_momentum_etf": 1720.68,
+      "multi_asset_tsmom": 1298.69,
+      "funding_carry_ls": 2668.56,
+      "SPY": 2104.86,
+      "BTC": 10436.34
+    },
+    {
+      "day": "2024-04-19",
+      "all_weather_combo": 2125.35,
+      "dual_momentum_btc": 2442.59,
+      "dual_momentum_etf": 1689.02,
+      "multi_asset_tsmom": 1279.66,
+      "funding_carry_ls": 2603.2,
+      "SPY": 2040.21,
+      "BTC": 9915.68
+    },
+    {
+      "day": "2024-04-26",
+      "all_weather_combo": 2168.82,
+      "dual_momentum_btc": 2513.05,
+      "dual_momentum_etf": 1709.89,
+      "multi_asset_tsmom": 1288.71,
+      "funding_carry_ls": 2662.07,
+      "SPY": 2094.18,
+      "BTC": 9901.98
+    },
+    {
+      "day": "2024-05-03",
+      "all_weather_combo": 2179.5,
+      "dual_momentum_btc": 2528.33,
+      "dual_momentum_etf": 1708.63,
+      "multi_asset_tsmom": 1289.86,
+      "funding_carry_ls": 2680.21,
+      "SPY": 2106.67,
+      "BTC": 9767.56
+    },
+    {
+      "day": "2024-05-10",
+      "all_weather_combo": 2200.49,
+      "dual_momentum_btc": 2559.5,
+      "dual_momentum_etf": 1743.55,
+      "multi_asset_tsmom": 1305.97,
+      "funding_carry_ls": 2688.46,
+      "SPY": 2146.02,
+      "BTC": 9441.86
+    },
+    {
+      "day": "2024-05-17",
+      "all_weather_combo": 2231.51,
+      "dual_momentum_btc": 2628.34,
+      "dual_momentum_etf": 1778.58,
+      "multi_asset_tsmom": 1331.67,
+      "funding_carry_ls": 2665.83,
+      "SPY": 2181.49,
+      "BTC": 10413.97
+    },
+    {
+      "day": "2024-05-24",
+      "all_weather_combo": 2226.16,
+      "dual_momentum_btc": 2647.85,
+      "dual_momentum_etf": 1764.89,
+      "multi_asset_tsmom": 1322.7,
+      "funding_carry_ls": 2636.17,
+      "SPY": 2181.45,
+      "BTC": 10642.94
+    },
+    {
+      "day": "2024-05-31",
+      "all_weather_combo": 2209.94,
+      "dual_momentum_btc": 2622.88,
+      "dual_momentum_etf": 1752.78,
+      "multi_asset_tsmom": 1310.24,
+      "funding_carry_ls": 2629.88,
+      "SPY": 2172.92,
+      "BTC": 10482.24
+    },
+    {
+      "day": "2024-06-07",
+      "all_weather_combo": 2222.19,
+      "dual_momentum_btc": 2674.41,
+      "dual_momentum_etf": 1772.33,
+      "multi_asset_tsmom": 1313.36,
+      "funding_carry_ls": 2603.68,
+      "SPY": 2200.28,
+      "BTC": 10769.75
+    },
+    {
+      "day": "2024-06-14",
+      "all_weather_combo": 2241.42,
+      "dual_momentum_btc": 2719.86,
+      "dual_momentum_etf": 1779.95,
+      "multi_asset_tsmom": 1322.81,
+      "funding_carry_ls": 2600.92,
+      "SPY": 2236.42,
+      "BTC": 10252.33
+    },
+    {
+      "day": "2024-06-21",
+      "all_weather_combo": 2247.37,
+      "dual_momentum_btc": 2723.26,
+      "dual_momentum_etf": 1789.87,
+      "multi_asset_tsmom": 1325.38,
+      "funding_carry_ls": 2614.36,
+      "SPY": 2250.78,
+      "BTC": 9954.92
+    },
+    {
+      "day": "2024-06-28",
+      "all_weather_combo": 2258.13,
+      "dual_momentum_btc": 2706.11,
+      "dual_momentum_etf": 1786.54,
+      "multi_asset_tsmom": 1318.64,
+      "funding_carry_ls": 2691.9,
+      "SPY": 2249.58,
+      "BTC": 9368.45
+    },
+    {
+      "day": "2024-07-05",
+      "all_weather_combo": 2287.5,
+      "dual_momentum_btc": 2748.76,
+      "dual_momentum_etf": 1832.97,
+      "multi_asset_tsmom": 1342.41,
+      "funding_carry_ls": 2703.4,
+      "SPY": 2292.66,
+      "BTC": 8800.36
+    },
+    {
+      "day": "2024-07-12",
+      "all_weather_combo": 2312.09,
+      "dual_momentum_btc": 2766.89,
+      "dual_momentum_etf": 1844.07,
+      "multi_asset_tsmom": 1350.98,
+      "funding_carry_ls": 2759.11,
+      "SPY": 2314.77,
+      "BTC": 8992.49
+    },
+    {
+      "day": "2024-07-19",
+      "all_weather_combo": 2287.18,
+      "dual_momentum_btc": 2745.98,
+      "dual_momentum_etf": 1803.07,
+      "multi_asset_tsmom": 1322.63,
+      "funding_carry_ls": 2744.91,
+      "SPY": 2269.3,
+      "BTC": 10360.9
+    },
+    {
+      "day": "2024-07-26",
+      "all_weather_combo": 2267.57,
+      "dual_momentum_btc": 2714.16,
+      "dual_momentum_etf": 1780.14,
+      "multi_asset_tsmom": 1317.24,
+      "funding_carry_ls": 2718.74,
+      "SPY": 2250.49,
+      "BTC": 10547.57
+    },
+    {
+      "day": "2024-08-02",
+      "all_weather_combo": 2242.78,
+      "dual_momentum_btc": 2661.6,
+      "dual_momentum_etf": 1757.96,
+      "multi_asset_tsmom": 1316.93,
+      "funding_carry_ls": 2689.7,
+      "SPY": 2202.79,
+      "BTC": 9538.51
+    },
+    {
+      "day": "2024-08-09",
+      "all_weather_combo": 2241.81,
+      "dual_momentum_btc": 2659.23,
+      "dual_momentum_etf": 1758.4,
+      "multi_asset_tsmom": 1312.6,
+      "funding_carry_ls": 2695.31,
+      "SPY": 2203.16,
+      "BTC": 9455.42
+    },
+    {
+      "day": "2024-08-16",
+      "all_weather_combo": 2274.08,
+      "dual_momentum_btc": 2736.11,
+      "dual_momentum_etf": 1832.9,
+      "multi_asset_tsmom": 1330.07,
+      "funding_carry_ls": 2685.32,
+      "SPY": 2291.29,
+      "BTC": 9146.97
+    },
+    {
+      "day": "2024-08-23",
+      "all_weather_combo": 2334.89,
+      "dual_momentum_btc": 2786.48,
+      "dual_momentum_etf": 1849.96,
+      "multi_asset_tsmom": 1343.25,
+      "funding_carry_ls": 2831.77,
+      "SPY": 2323.62,
+      "BTC": 9954.63
+    },
+    {
+      "day": "2024-08-30",
+      "all_weather_combo": 2316.04,
+      "dual_momentum_btc": 2761.08,
+      "dual_momentum_etf": 1846.71,
+      "multi_asset_tsmom": 1335.03,
+      "funding_carry_ls": 2807.08,
+      "SPY": 2330.02,
+      "BTC": 9181.98
+    },
+    {
+      "day": "2024-09-06",
+      "all_weather_combo": 2262.56,
+      "dual_momentum_btc": 2674.93,
+      "dual_momentum_etf": 1786.2,
+      "multi_asset_tsmom": 1316.7,
+      "funding_carry_ls": 2746.26,
+      "SPY": 2233.63,
+      "BTC": 8378.9
+    },
+    {
+      "day": "2024-09-13",
+      "all_weather_combo": 2319.49,
+      "dual_momentum_btc": 2801.93,
+      "dual_momentum_etf": 1863.76,
+      "multi_asset_tsmom": 1334.84,
+      "funding_carry_ls": 2765.51,
+      "SPY": 2323.12,
+      "BTC": 9407.46
+    },
+    {
+      "day": "2024-09-20",
+      "all_weather_combo": 2356.1,
+      "dual_momentum_btc": 2852.46,
+      "dual_momentum_etf": 1891.04,
+      "multi_asset_tsmom": 1342.44,
+      "funding_carry_ls": 2828.68,
+      "SPY": 2356.12,
+      "BTC": 9814.64
+    },
+    {
+      "day": "2024-09-27",
+      "all_weather_combo": 2368.57,
+      "dual_momentum_btc": 2887.48,
+      "dual_momentum_etf": 1907.97,
+      "multi_asset_tsmom": 1361.31,
+      "funding_carry_ls": 2792.38,
+      "SPY": 2369.47,
+      "BTC": 10218.09
+    },
+    {
+      "day": "2024-10-04",
+      "all_weather_combo": 2364.8,
+      "dual_momentum_btc": 2873.31,
+      "dual_momentum_etf": 1911.45,
+      "multi_asset_tsmom": 1350.99,
+      "funding_carry_ls": 2817.05,
+      "SPY": 2375.73,
+      "BTC": 9639.84
+    },
+    {
+      "day": "2024-10-11",
+      "all_weather_combo": 2377.24,
+      "dual_momentum_btc": 2892.29,
+      "dual_momentum_etf": 1926.82,
+      "multi_asset_tsmom": 1351.09,
+      "funding_carry_ls": 2841.15,
+      "SPY": 2403.1,
+      "BTC": 9698.48
+    },
+    {
+      "day": "2024-10-18",
+      "all_weather_combo": 2403.43,
+      "dual_momentum_btc": 2965.94,
+      "dual_momentum_etf": 1951.79,
+      "multi_asset_tsmom": 1352.59,
+      "funding_carry_ls": 2845.96,
+      "SPY": 2423.87,
+      "BTC": 10626.27
+    },
+    {
+      "day": "2024-10-25",
+      "all_weather_combo": 2405.77,
+      "dual_momentum_btc": 2956.28,
+      "dual_momentum_etf": 1952.15,
+      "multi_asset_tsmom": 1345.14,
+      "funding_carry_ls": 2883.35,
+      "SPY": 2400.86,
+      "BTC": 10350.38
+    },
+    {
+      "day": "2024-11-01",
+      "all_weather_combo": 2409.83,
+      "dual_momentum_btc": 2948.98,
+      "dual_momentum_etf": 1932.58,
+      "multi_asset_tsmom": 1336.67,
+      "funding_carry_ls": 2926.83,
+      "SPY": 2367.69,
+      "BTC": 10791.47
+    },
+    {
+      "day": "2024-11-08",
+      "all_weather_combo": 2437.9,
+      "dual_momentum_btc": 3019.7,
+      "dual_momentum_etf": 1980.85,
+      "multi_asset_tsmom": 1355.1,
+      "funding_carry_ls": 2906.62,
+      "SPY": 2480.26,
+      "BTC": 11888.45
+    },
+    {
+      "day": "2024-11-15",
+      "all_weather_combo": 2404.92,
+      "dual_momentum_btc": 2988.25,
+      "dual_momentum_etf": 1914.6,
+      "multi_asset_tsmom": 1342.29,
+      "funding_carry_ls": 2842.21,
+      "SPY": 2428.68,
+      "BTC": 14143.66
+    },
+    {
+      "day": "2024-11-22",
+      "all_weather_combo": 2468.4,
+      "dual_momentum_btc": 3128.76,
+      "dual_momentum_etf": 1975.16,
+      "multi_asset_tsmom": 1357.26,
+      "funding_carry_ls": 2882.34,
+      "SPY": 2469.15,
+      "BTC": 15375.54
+    },
+    {
+      "day": "2024-11-29",
+      "all_weather_combo": 2471.94,
+      "dual_momentum_btc": 3104.36,
+      "dual_momentum_etf": 1975.43,
+      "multi_asset_tsmom": 1358.24,
+      "funding_carry_ls": 2923.41,
+      "SPY": 2498.34,
+      "BTC": 15136.96
+    },
+    {
+      "day": "2024-12-06",
+      "all_weather_combo": 2615.8,
+      "dual_momentum_btc": 3163.02,
+      "dual_momentum_etf": 1994.79,
+      "multi_asset_tsmom": 1367.64,
+      "funding_carry_ls": 3381.42,
+      "SPY": 2520.15,
+      "BTC": 15518.9
+    },
+    {
+      "day": "2024-12-13",
+      "all_weather_combo": 2554.03,
+      "dual_momentum_btc": 3167.73,
+      "dual_momentum_etf": 1997.75,
+      "multi_asset_tsmom": 1360.42,
+      "funding_carry_ls": 3130.34,
+      "SPY": 2505.22,
+      "BTC": 15757.86
+    },
+    {
+      "day": "2024-12-20",
+      "all_weather_combo": 2541.9,
+      "dual_momentum_btc": 3099.02,
+      "dual_momentum_etf": 1964.37,
+      "multi_asset_tsmom": 1347.13,
+      "funding_carry_ls": 3201.74,
+      "SPY": 2459.32,
+      "BTC": 15182.69
+    },
+    {
+      "day": "2024-12-27",
+      "all_weather_combo": 2538.87,
+      "dual_momentum_btc": 3107.53,
+      "dual_momentum_etf": 1973.27,
+      "multi_asset_tsmom": 1348.1,
+      "funding_carry_ls": 3171.94,
+      "SPY": 2475.38,
+      "BTC": 14624.95
+    },
+    {
+      "day": "2025-01-03",
+      "all_weather_combo": 2558.8,
+      "dual_momentum_btc": 3100.72,
+      "dual_momentum_etf": 1969.78,
+      "multi_asset_tsmom": 1350.09,
+      "funding_carry_ls": 3259.63,
+      "SPY": 2462.65,
+      "BTC": 15237.28
+    },
+    {
+      "day": "2025-01-10",
+      "all_weather_combo": 2532.44,
+      "dual_momentum_btc": 3084.93,
+      "dual_momentum_etf": 1953.6,
+      "multi_asset_tsmom": 1345.8,
+      "funding_carry_ls": 3179.87,
+      "SPY": 2414.97,
+      "BTC": 14708.29
+    },
+    {
+      "day": "2025-01-17",
+      "all_weather_combo": 2575.53,
+      "dual_momentum_btc": 3169.47,
+      "dual_momentum_etf": 1995.57,
+      "multi_asset_tsmom": 1361.13,
+      "funding_carry_ls": 3207.0,
+      "SPY": 2486.07,
+      "BTC": 16224.23
+    },
+    {
+      "day": "2025-01-24",
+      "all_weather_combo": 2600.48,
+      "dual_momentum_btc": 3227.54,
+      "dual_momentum_etf": 2034.04,
+      "multi_asset_tsmom": 1370.86,
+      "funding_carry_ls": 3208.31,
+      "SPY": 2529.29,
+      "BTC": 16279.74
+    },
+    {
+      "day": "2025-01-31",
+      "all_weather_combo": 2584.01,
+      "dual_momentum_btc": 3215.4,
+      "dual_momentum_etf": 2024.71,
+      "multi_asset_tsmom": 1366.61,
+      "funding_carry_ls": 3165.95,
+      "SPY": 2503.71,
+      "BTC": 15904.75
+    },
+    {
+      "day": "2025-02-07",
+      "all_weather_combo": 2584.92,
+      "dual_momentum_btc": 3221.78,
+      "dual_momentum_etf": 2037.38,
+      "multi_asset_tsmom": 1369.44,
+      "funding_carry_ls": 3154.07,
+      "SPY": 2499.34,
+      "BTC": 14992.14
+    },
+    {
+      "day": "2025-02-14",
+      "all_weather_combo": 2612.63,
+      "dual_momentum_btc": 3277.98,
+      "dual_momentum_etf": 2072.17,
+      "multi_asset_tsmom": 1391.32,
+      "funding_carry_ls": 3142.08,
+      "SPY": 2536.49,
+      "BTC": 15144.33
+    },
+    {
+      "day": "2025-02-21",
+      "all_weather_combo": 2588.66,
+      "dual_momentum_btc": 3266.81,
+      "dual_momentum_etf": 2056.79,
+      "multi_asset_tsmom": 1391.1,
+      "funding_carry_ls": 3059.14,
+      "SPY": 2495.89,
+      "BTC": 14929.47
+    },
+    {
+      "day": "2025-02-28",
+      "all_weather_combo": 2556.9,
+      "dual_momentum_btc": 3125.62,
+      "dual_momentum_etf": 2010.96,
+      "multi_asset_tsmom": 1366.22,
+      "funding_carry_ls": 3168.92,
+      "SPY": 2471.92,
+      "BTC": 13104.16
+    },
+    {
+      "day": "2025-03-07",
+      "all_weather_combo": 2585.62,
+      "dual_momentum_btc": 3224.36,
+      "dual_momentum_etf": 2033.5,
+      "multi_asset_tsmom": 1371.85,
+      "funding_carry_ls": 3140.84,
+      "SPY": 2395.96,
+      "BTC": 13472.19
+    },
+    {
+      "day": "2025-03-14",
+      "all_weather_combo": 2616.32,
+      "dual_momentum_btc": 3228.99,
+      "dual_momentum_etf": 2026.85,
+      "multi_asset_tsmom": 1373.48,
+      "funding_carry_ls": 3255.2,
+      "SPY": 2341.42,
+      "BTC": 13041.43
+    },
+    {
+      "day": "2025-03-21",
+      "all_weather_combo": 2631.15,
+      "dual_momentum_btc": 3238.27,
+      "dual_momentum_etf": 2034.36,
+      "multi_asset_tsmom": 1377.65,
+      "funding_carry_ls": 3293.09,
+      "SPY": 2353.34,
+      "BTC": 13052.94
+    },
+    {
+      "day": "2025-03-28",
+      "all_weather_combo": 2647.43,
+      "dual_momentum_btc": 3251.37,
+      "dual_momentum_etf": 2030.04,
+      "multi_asset_tsmom": 1377.32,
+      "funding_carry_ls": 3343.43,
+      "SPY": 2318.63,
+      "BTC": 13101.07
+    },
+    {
+      "day": "2025-04-04",
+      "all_weather_combo": 2607.15,
+      "dual_momentum_btc": 3107.91,
+      "dual_momentum_etf": 1920.24,
+      "multi_asset_tsmom": 1349.27,
+      "funding_carry_ls": 3441.68,
+      "SPY": 2108.4,
+      "BTC": 13021.97
+    },
+    {
+      "day": "2025-04-11",
+      "all_weather_combo": 2659.84,
+      "dual_momentum_btc": 3189.89,
+      "dual_momentum_etf": 1989.77,
+      "multi_asset_tsmom": 1344.55,
+      "funding_carry_ls": 3561.65,
+      "SPY": 2227.99,
+      "BTC": 12953.79
+    },
+    {
+      "day": "2025-04-18",
+      "all_weather_combo": 2718.23,
+      "dual_momentum_btc": 3264.76,
+      "dual_momentum_etf": 2038.0,
+      "multi_asset_tsmom": 1354.24,
+      "funding_carry_ls": 3685.11,
+      "SPY": 2196.57,
+      "BTC": 13185.35
+    },
+    {
+      "day": "2025-04-25",
+      "all_weather_combo": 2733.4,
+      "dual_momentum_btc": 3302.67,
+      "dual_momentum_etf": 2054.62,
+      "multi_asset_tsmom": 1358.88,
+      "funding_carry_ls": 3683.6,
+      "SPY": 2297.68,
+      "BTC": 14711.25
+    },
+    {
+      "day": "2025-05-02",
+      "all_weather_combo": 2711.11,
+      "dual_momentum_btc": 3247.62,
+      "dual_momentum_etf": 2020.43,
+      "multi_asset_tsmom": 1361.4,
+      "funding_carry_ls": 3658.4,
+      "SPY": 2364.94,
+      "BTC": 15051.32
+    },
+    {
+      "day": "2025-05-09",
+      "all_weather_combo": 2723.36,
+      "dual_momentum_btc": 3331.31,
+      "dual_momentum_etf": 2042.6,
+      "multi_asset_tsmom": 1367.03,
+      "funding_carry_ls": 3573.49,
+      "SPY": 2354.84,
+      "BTC": 15992.63
+    },
+    {
+      "day": "2025-05-16",
+      "all_weather_combo": 2692.51,
+      "dual_momentum_btc": 3289.41,
+      "dual_momentum_etf": 2019.19,
+      "multi_asset_tsmom": 1368.5,
+      "funding_carry_ls": 3494.33,
+      "SPY": 2479.44,
+      "BTC": 16073.15
+    },
+    {
+      "day": "2025-05-23",
+      "all_weather_combo": 2741.49,
+      "dual_momentum_btc": 3406.29,
+      "dual_momentum_etf": 2066.73,
+      "multi_asset_tsmom": 1374.2,
+      "funding_carry_ls": 3526.06,
+      "SPY": 2416.48,
+      "BTC": 16663.1
+    },
+    {
+      "day": "2025-05-30",
+      "all_weather_combo": 2718.67,
+      "dual_momentum_btc": 3364.88,
+      "dual_momentum_etf": 2057.18,
+      "multi_asset_tsmom": 1373.07,
+      "funding_carry_ls": 3487.33,
+      "SPY": 2459.37,
+      "BTC": 16152.25
+    },
+    {
+      "day": "2025-06-06",
+      "all_weather_combo": 2718.22,
+      "dual_momentum_btc": 3390.04,
+      "dual_momentum_etf": 2080.01,
+      "multi_asset_tsmom": 1378.26,
+      "funding_carry_ls": 3437.07,
+      "SPY": 2500.06,
+      "BTC": 16213.09
+    },
+    {
+      "day": "2025-06-13",
+      "all_weather_combo": 2737.56,
+      "dual_momentum_btc": 3445.9,
+      "dual_momentum_etf": 2102.63,
+      "multi_asset_tsmom": 1387.73,
+      "funding_carry_ls": 3419.56,
+      "SPY": 2491.13,
+      "BTC": 16477.22
+    },
+    {
+      "day": "2025-06-20",
+      "all_weather_combo": 2727.36,
+      "dual_momentum_btc": 3377.58,
+      "dual_momentum_etf": 2073.18,
+      "multi_asset_tsmom": 1386.23,
+      "funding_carry_ls": 3472.04,
+      "SPY": 2487.11,
+      "BTC": 16045.24
+    },
+    {
+      "day": "2025-06-27",
+      "all_weather_combo": 2736.43,
+      "dual_momentum_btc": 3405.29,
+      "dual_momentum_etf": 2095.72,
+      "multi_asset_tsmom": 1392.97,
+      "funding_carry_ls": 3455.58,
+      "SPY": 2573.45,
+      "BTC": 16632.14
+    },
+    {
+      "day": "2025-07-04",
+      "all_weather_combo": 2747.04,
+      "dual_momentum_btc": 3455.32,
+      "dual_momentum_etf": 2125.15,
+      "multi_asset_tsmom": 1400.84,
+      "funding_carry_ls": 3413.51,
+      "SPY": 2617.1,
+      "BTC": 17029.67
+    },
+    {
+      "day": "2025-07-11",
+      "all_weather_combo": 2789.21,
+      "dual_momentum_btc": 3513.85,
+      "dual_momentum_etf": 2123.08,
+      "multi_asset_tsmom": 1405.03,
+      "funding_carry_ls": 3500.78,
+      "SPY": 2609.9,
+      "BTC": 18251.82
+    },
+    {
+      "day": "2025-07-18",
+      "all_weather_combo": 2760.84,
+      "dual_momentum_btc": 3503.26,
+      "dual_momentum_etf": 2127.63,
+      "multi_asset_tsmom": 1409.48,
+      "funding_carry_ls": 3385.48,
+      "SPY": 2626.47,
+      "BTC": 18327.34
+    },
+    {
+      "day": "2025-07-25",
+      "all_weather_combo": 2785.11,
+      "dual_momentum_btc": 3526.51,
+      "dual_momentum_etf": 2147.36,
+      "multi_asset_tsmom": 1417.41,
+      "funding_carry_ls": 3435.17,
+      "SPY": 2666.31,
+      "BTC": 18270.29
+    },
+    {
+      "day": "2025-08-01",
+      "all_weather_combo": 2741.28,
+      "dual_momentum_btc": 3417.69,
+      "dual_momentum_etf": 2083.33,
+      "multi_asset_tsmom": 1393.48,
+      "funding_carry_ls": 3455.12,
+      "SPY": 2601.95,
+      "BTC": 17599.99
+    },
+    {
+      "day": "2025-08-08",
+      "all_weather_combo": 2793.75,
+      "dual_momentum_btc": 3510.93,
+      "dual_momentum_etf": 2138.5,
+      "multi_asset_tsmom": 1415.1,
+      "funding_carry_ls": 3496.44,
+      "SPY": 2666.65,
+      "BTC": 18123.18
+    },
+    {
+      "day": "2025-08-15",
+      "all_weather_combo": 2797.02,
+      "dual_momentum_btc": 3502.71,
+      "dual_momentum_etf": 2141.03,
+      "multi_asset_tsmom": 1419.33,
+      "funding_carry_ls": 3509.14,
+      "SPY": 2692.85,
+      "BTC": 18233.4
+    },
+    {
+      "day": "2025-08-22",
+      "all_weather_combo": 2791.75,
+      "dual_momentum_btc": 3497.1,
+      "dual_momentum_etf": 2151.46,
+      "multi_asset_tsmom": 1427.67,
+      "funding_carry_ls": 3471.79,
+      "SPY": 2700.67,
+      "BTC": 18151.97
+    },
+    {
+      "day": "2025-08-29",
+      "all_weather_combo": 2815.2,
+      "dual_momentum_btc": 3469.48,
+      "dual_momentum_etf": 2149.29,
+      "multi_asset_tsmom": 1417.19,
+      "funding_carry_ls": 3630.78,
+      "SPY": 2699.58,
+      "BTC": 16837.52
+    },
+    {
+      "day": "2025-09-05",
+      "all_weather_combo": 2829.51,
+      "dual_momentum_btc": 3553.92,
+      "dual_momentum_etf": 2192.74,
+      "multi_asset_tsmom": 1433.98,
+      "funding_carry_ls": 3532.89,
+      "SPY": 2708.75,
+      "BTC": 17185.45
+    },
+    {
+      "day": "2025-09-12",
+      "all_weather_combo": 2899.43,
+      "dual_momentum_btc": 3657.03,
+      "dual_momentum_etf": 2242.62,
+      "multi_asset_tsmom": 1460.99,
+      "funding_carry_ls": 3620.7,
+      "SPY": 2751.31,
+      "BTC": 18031.99
+    },
+    {
+      "day": "2025-09-19",
+      "all_weather_combo": 2902.56,
+      "dual_momentum_btc": 3694.36,
+      "dual_momentum_etf": 2278.32,
+      "multi_asset_tsmom": 1469.93,
+      "funding_carry_ls": 3562.66,
+      "SPY": 2785.34,
+      "BTC": 17967.89
+    },
+    {
+      "day": "2025-09-26",
+      "all_weather_combo": 2917.2,
+      "dual_momentum_btc": 3686.34,
+      "dual_momentum_etf": 2286.19,
+      "multi_asset_tsmom": 1471.01,
+      "funding_carry_ls": 3630.54,
+      "SPY": 2777.45,
+      "BTC": 17039.74
+    },
+    {
+      "day": "2025-10-03",
+      "all_weather_combo": 2975.11,
+      "dual_momentum_btc": 3826.8,
+      "dual_momentum_etf": 2341.22,
+      "multi_asset_tsmom": 1494.31,
+      "funding_carry_ls": 3629.83,
+      "SPY": 2808.46,
+      "BTC": 18989.48
+    },
+    {
+      "day": "2025-10-10",
+      "all_weather_combo": 2967.3,
+      "dual_momentum_btc": 3785.66,
+      "dual_momentum_etf": 2306.93,
+      "multi_asset_tsmom": 1469.73,
+      "funding_carry_ls": 3709.64,
+      "SPY": 2740.52,
+      "BTC": 17583.57
+    },
+    {
+      "day": "2025-10-17",
+      "all_weather_combo": 3016.18,
+      "dual_momentum_btc": 3866.89,
+      "dual_momentum_etf": 2398.41,
+      "multi_asset_tsmom": 1499.56,
+      "funding_carry_ls": 3731.73,
+      "SPY": 2788.23,
+      "BTC": 16535.75
+    },
+    {
+      "day": "2025-10-24",
+      "all_weather_combo": 3016.7,
+      "dual_momentum_btc": 3891.24,
+      "dual_momentum_etf": 2412.43,
+      "multi_asset_tsmom": 1512.2,
+      "funding_carry_ls": 3669.14,
+      "SPY": 2842.2,
+      "BTC": 17244.92
+    },
+    {
+      "day": "2025-10-31",
+      "all_weather_combo": 3001.89,
+      "dual_momentum_btc": 3883.25,
+      "dual_momentum_etf": 2415.66,
+      "multi_asset_tsmom": 1508.28,
+      "funding_carry_ls": 3628.45,
+      "SPY": 2862.39,
+      "BTC": 17015.41
+    },
+    {
+      "day": "2025-11-07",
+      "all_weather_combo": 2996.79,
+      "dual_momentum_btc": 3816.12,
+      "dual_momentum_etf": 2374.66,
+      "multi_asset_tsmom": 1492.81,
+      "funding_carry_ls": 3728.72,
+      "SPY": 2815.85,
+      "BTC": 16055.0
+    },
+    {
+      "day": "2025-11-14",
+      "all_weather_combo": 3001.7,
+      "dual_momentum_btc": 3843.81,
+      "dual_momentum_etf": 2391.9,
+      "multi_asset_tsmom": 1498.52,
+      "funding_carry_ls": 3693.8,
+      "SPY": 2819.88,
+      "BTC": 14661.13
+    },
+    {
+      "day": "2025-11-21",
+      "all_weather_combo": 2992.24,
+      "dual_momentum_btc": 3745.64,
+      "dual_momentum_etf": 2330.81,
+      "multi_asset_tsmom": 1474.92,
+      "funding_carry_ls": 3841.62,
+      "SPY": 2765.74,
+      "BTC": 13215.62
+    },
+    {
+      "day": "2025-11-28",
+      "all_weather_combo": 3018.23,
+      "dual_momentum_btc": 3882.71,
+      "dual_momentum_etf": 2416.1,
+      "multi_asset_tsmom": 1500.71,
+      "funding_carry_ls": 3701.82,
+      "SPY": 2867.97,
+      "BTC": 14120.87
+    },
+    {
+      "day": "2025-12-05",
+      "all_weather_combo": 2983.25,
+      "dual_momentum_btc": 3904.39,
+      "dual_momentum_etf": 2429.59,
+      "multi_asset_tsmom": 1501.49,
+      "funding_carry_ls": 3531.61,
+      "SPY": 2877.62,
+      "BTC": 13883.01
+    },
+    {
+      "day": "2025-12-12",
+      "all_weather_combo": 2984.23,
+      "dual_momentum_btc": 3887.51,
+      "dual_momentum_etf": 2419.09,
+      "multi_asset_tsmom": 1494.82,
+      "funding_carry_ls": 3570.39,
+      "SPY": 2861.13,
+      "BTC": 14020.1
+    },
+    {
+      "day": "2025-12-19",
+      "all_weather_combo": 2972.96,
+      "dual_momentum_btc": 3911.57,
+      "dual_momentum_etf": 2434.06,
+      "multi_asset_tsmom": 1500.43,
+      "funding_carry_ls": 3483.01,
+      "SPY": 2864.66,
+      "BTC": 13683.53
+    },
+    {
+      "day": "2025-12-26",
+      "all_weather_combo": 3015.64,
+      "dual_momentum_btc": 4003.91,
+      "dual_momentum_etf": 2491.52,
+      "multi_asset_tsmom": 1522.45,
+      "funding_carry_ls": 3488.83,
+      "SPY": 2905.57,
+      "BTC": 13558.98
+    },
+    {
+      "day": "2026-01-02",
+      "all_weather_combo": 3046.71,
+      "dual_momentum_btc": 3988.0,
+      "dual_momentum_etf": 2481.62,
+      "multi_asset_tsmom": 1515.48,
+      "funding_carry_ls": 3644.73,
+      "SPY": 2875.52,
+      "BTC": 13969.51
+    },
+    {
+      "day": "2026-01-09",
+      "all_weather_combo": 3099.06,
+      "dual_momentum_btc": 4068.95,
+      "dual_momentum_etf": 2531.99,
+      "multi_asset_tsmom": 1536.49,
+      "funding_carry_ls": 3704.2,
+      "SPY": 2921.4,
+      "BTC": 14057.79
+    },
+    {
+      "day": "2026-01-16",
+      "all_weather_combo": 3099.07,
+      "dual_momentum_btc": 4108.83,
+      "dual_momentum_etf": 2556.81,
+      "multi_asset_tsmom": 1541.72,
+      "funding_carry_ls": 3643.13,
+      "SPY": 2911.25,
+      "BTC": 14836.22
+    },
+    {
+      "day": "2026-01-23",
+      "all_weather_combo": 3147.78,
+      "dual_momentum_btc": 4226.92,
+      "dual_momentum_etf": 2630.29,
+      "multi_asset_tsmom": 1568.05,
+      "funding_carry_ls": 3632.9,
+      "SPY": 2901.02,
+      "BTC": 13901.04
+    },
+    {
+      "day": "2026-01-30",
+      "all_weather_combo": 3135.1,
+      "dual_momentum_btc": 4219.11,
+      "dual_momentum_etf": 2625.43,
+      "multi_asset_tsmom": 1568.84,
+      "funding_carry_ls": 3589.51,
+      "SPY": 2912.56,
+      "BTC": 13066.21
+    },
+    {
+      "day": "2026-02-06",
+      "all_weather_combo": 3180.88,
+      "dual_momentum_btc": 4286.14,
+      "dual_momentum_etf": 2667.14,
+      "multi_asset_tsmom": 1571.68,
+      "funding_carry_ls": 3680.04,
+      "SPY": 2906.88,
+      "BTC": 10958.11
+    },
+    {
+      "day": "2026-02-13",
+      "all_weather_combo": 3205.19,
+      "dual_momentum_btc": 4331.21,
+      "dual_momentum_etf": 2695.19,
+      "multi_asset_tsmom": 1578.87,
+      "funding_carry_ls": 3704.41,
+      "SPY": 2869.54,
+      "BTC": 10694.46
+    },
+    {
+      "day": "2026-02-20",
+      "all_weather_combo": 3237.97,
+      "dual_momentum_btc": 4402.75,
+      "dual_momentum_etf": 2739.71,
+      "multi_asset_tsmom": 1592.35,
+      "funding_carry_ls": 3716.7,
+      "SPY": 2901.87,
+      "BTC": 10562.07
+    },
+    {
+      "day": "2026-02-27",
+      "all_weather_combo": 3280.18,
+      "dual_momentum_btc": 4438.63,
+      "dual_momentum_etf": 2762.04,
+      "multi_asset_tsmom": 1603.24,
+      "funding_carry_ls": 3811.0,
+      "SPY": 2887.39,
+      "BTC": 10232.25
+    },
+    {
+      "day": "2026-03-06",
+      "all_weather_combo": 3143.75,
+      "dual_momentum_btc": 4147.2,
+      "dual_momentum_etf": 2580.69,
+      "multi_asset_tsmom": 1569.28,
+      "funding_carry_ls": 3695.43,
+      "SPY": 2830.1,
+      "BTC": 10582.43
+    },
+    {
+      "day": "2026-03-13",
+      "all_weather_combo": 3088.61,
+      "dual_momentum_btc": 4066.28,
+      "dual_momentum_etf": 2530.33,
+      "multi_asset_tsmom": 1558.31,
+      "funding_carry_ls": 3600.14,
+      "SPY": 2787.63,
+      "BTC": 11022.24
+    },
+    {
+      "day": "2026-03-20",
+      "all_weather_combo": 3027.37,
+      "dual_momentum_btc": 3909.48,
+      "dual_momentum_etf": 2432.76,
+      "multi_asset_tsmom": 1542.17,
+      "funding_carry_ls": 3583.74,
+      "SPY": 2737.34,
+      "BTC": 10953.02
+    },
+    {
+      "day": "2026-03-27",
+      "all_weather_combo": 3018.26,
+      "dual_momentum_btc": 3908.35,
+      "dual_momentum_etf": 2432.05,
+      "multi_asset_tsmom": 1543.87,
+      "funding_carry_ls": 3543.17,
+      "SPY": 2676.23,
+      "BTC": 10303.16
+    },
+    {
+      "day": "2026-04-03",
+      "all_weather_combo": 3054.27,
+      "dual_momentum_btc": 4055.52,
+      "dual_momentum_etf": 2523.63,
+      "multi_asset_tsmom": 1550.07,
+      "funding_carry_ls": 3492.89,
+      "SPY": 2767.98,
+      "BTC": 10388.61
+    },
+    {
+      "day": "2026-04-10",
+      "all_weather_combo": 3082.46,
+      "dual_momentum_btc": 4133.05,
+      "dual_momentum_etf": 2571.88,
+      "multi_asset_tsmom": 1552.63,
+      "funding_carry_ls": 3505.62,
+      "SPY": 2867.71,
+      "BTC": 11334.54
+    },
+    {
+      "day": "2026-04-17",
+      "all_weather_combo": 3116.47,
+      "dual_momentum_btc": 4219.36,
+      "dual_momentum_etf": 2625.59,
+      "multi_asset_tsmom": 1579.79,
+      "funding_carry_ls": 3475.49,
+      "SPY": 2997.2,
+      "BTC": 11978.74
+    },
+    {
+      "day": "2026-04-24",
+      "all_weather_combo": 3138.72,
+      "dual_momentum_btc": 4285.74,
+      "dual_momentum_etf": 2666.9,
+      "multi_asset_tsmom": 1584.63,
+      "funding_carry_ls": 3474.57,
+      "SPY": 3013.24,
+      "BTC": 12029.75
+    },
+    {
+      "day": "2026-05-01",
+      "all_weather_combo": 3133.82,
+      "dual_momentum_btc": 4343.99,
+      "dual_momentum_etf": 2703.14,
+      "multi_asset_tsmom": 1591.25,
+      "funding_carry_ls": 3380.2,
+      "SPY": 3041.56,
+      "BTC": 12142.15
+    },
+    {
+      "day": "2026-05-08",
+      "all_weather_combo": 3224.11,
+      "dual_momentum_btc": 4484.97,
+      "dual_momentum_etf": 2790.87,
+      "multi_asset_tsmom": 1610.75,
+      "funding_carry_ls": 3517.37,
+      "SPY": 3113.18,
+      "BTC": 12453.98
+    },
+    {
+      "day": "2026-05-15",
+      "all_weather_combo": 3226.44,
+      "dual_momentum_btc": 4471.74,
+      "dual_momentum_etf": 2782.64,
+      "multi_asset_tsmom": 1602.4,
+      "funding_carry_ls": 3557.66,
+      "SPY": 3119.72,
+      "BTC": 12279.86
+    },
+    {
+      "day": "2026-05-22",
+      "all_weather_combo": 3262.72,
+      "dual_momentum_btc": 4478.13,
+      "dual_momentum_etf": 2786.61,
+      "multi_asset_tsmom": 1605.14,
+      "funding_carry_ls": 3677.76,
+      "SPY": 3147.03,
+      "BTC": 11724.24
+    },
+    {
+      "day": "2026-05-29",
+      "all_weather_combo": 3250.19,
+      "dual_momentum_btc": 4527.23,
+      "dual_momentum_etf": 2817.17,
+      "multi_asset_tsmom": 1614.07,
+      "funding_carry_ls": 3556.13,
+      "SPY": 3192.78,
+      "BTC": 11395.65
+    },
+    {
+      "day": "2026-06-05",
+      "all_weather_combo": 3171.22,
+      "dual_momentum_btc": 4359.29,
+      "dual_momentum_etf": 2712.66,
+      "multi_asset_tsmom": 1589.48,
+      "funding_carry_ls": 3496.91,
+      "SPY": 3112.89,
+      "BTC": 9462.03
+    },
+    {
+      "day": "2026-06-12",
+      "all_weather_combo": 3203.86,
+      "dual_momentum_btc": 4428.39,
+      "dual_momentum_etf": 2755.66,
+      "multi_asset_tsmom": 1602.08,
+      "funding_carry_ls": 3514.65,
+      "SPY": 3130.61,
+      "BTC": 9869.03
+    },
+    {
+      "day": "2026-06-19",
+      "all_weather_combo": 3222.32,
+      "dual_momentum_btc": 4488.87,
+      "dual_momentum_etf": 2793.3,
+      "multi_asset_tsmom": 1608.65,
+      "funding_carry_ls": 3502.57,
+      "SPY": 3159.79,
+      "BTC": 9768.59
+    },
+    {
+      "day": "2026-06-26",
+      "all_weather_combo": 3182.59,
+      "dual_momentum_btc": 4290.27,
+      "dual_momentum_etf": 2669.72,
+      "multi_asset_tsmom": 1594.86,
+      "funding_carry_ls": 3598.3,
+      "SPY": 3084.68,
+      "BTC": 9321.28
+    },
+    {
+      "day": "2026-07-03",
+      "all_weather_combo": 3165.57,
+      "dual_momentum_btc": 4304.42,
+      "dual_momentum_etf": 2678.52,
+      "multi_asset_tsmom": 1594.78,
+      "funding_carry_ls": 3518.28,
+      "SPY": 3151.5,
+      "BTC": 9549.42
+    },
+    {
+      "day": "2026-07-10",
+      "all_weather_combo": 3194.86,
+      "dual_momentum_btc": 4373.41,
+      "dual_momentum_etf": 2721.45,
+      "multi_asset_tsmom": 1598.76,
+      "funding_carry_ls": 3542.28,
+      "SPY": 3194.53,
+      "BTC": 9959.73
+    },
+    {
+      "day": "2026-07-17",
+      "all_weather_combo": 3137.19,
+      "dual_momentum_btc": 4236.61,
+      "dual_momentum_etf": 2636.32,
+      "multi_asset_tsmom": 1589.51,
+      "funding_carry_ls": 3497.07,
+      "SPY": 3145.19,
+      "BTC": 9924.37
+    },
+    {
+      "day": "2026-07-24",
+      "all_weather_combo": 3122.66,
+      "dual_momentum_btc": 4205.18,
+      "dual_momentum_etf": 2616.76,
+      "multi_asset_tsmom": 1590.09,
+      "funding_carry_ls": 3475.84,
+      "SPY": 3126.74,
+      "BTC": 9955.28
+    },
+    {
+      "day": "2026-07-31",
+      "all_weather_combo": 3134.75,
+      "dual_momentum_btc": 4245.8,
+      "dual_momentum_etf": 2642.04,
+      "multi_asset_tsmom": 1595.4,
+      "funding_carry_ls": 3463.22,
+      "SPY": 3161.02,
+      "BTC": 9755.74
+    },
+    {
+      "day": "2026-08-07",
+      "all_weather_combo": 3154.85,
+      "dual_momentum_btc": 4280.23,
+      "dual_momentum_etf": 2663.47,
+      "multi_asset_tsmom": 1610.62,
+      "funding_carry_ls": 3466.34,
+      "SPY": 3272.01,
+      "BTC": 10076.68
+    },
+    {
+      "day": "2026-08-14",
+      "all_weather_combo": 3190.98,
+      "dual_momentum_btc": 4344.75,
+      "dual_momentum_etf": 2703.62,
+      "multi_asset_tsmom": 1616.56,
+      "funding_carry_ls": 3516.0,
+      "SPY": 3285.04,
+      "BTC": 9780.88
+    },
+    {
+      "day": "2026-08-21",
+      "all_weather_combo": 3206.04,
+      "dual_momentum_btc": 4421.34,
+      "dual_momentum_etf": 2751.28,
+      "multi_asset_tsmom": 1619.65,
+      "funding_carry_ls": 3482.03,
+      "SPY": 3240.11,
+      "BTC": 12166.41
+    },
+    {
+      "day": "2026-08-28",
+      "all_weather_combo": 3163.78,
+      "dual_momentum_btc": 4384.02,
+      "dual_momentum_etf": 2728.05,
+      "multi_asset_tsmom": 1612.52,
+      "funding_carry_ls": 3383.51,
+      "SPY": 3255.47,
+      "BTC": 12087.99
+    },
+    {
+      "day": "2026-09-04",
+      "all_weather_combo": 3181.64,
+      "dual_momentum_btc": 4466.46,
+      "dual_momentum_etf": 2779.35,
+      "multi_asset_tsmom": 1621.05,
+      "funding_carry_ls": 3344.13,
+      "SPY": 3259.02,
+      "BTC": 12374.03
+    },
+    {
+      "day": "2026-09-11",
+      "all_weather_combo": 3213.91,
+      "dual_momentum_btc": 4512.6,
+      "dual_momentum_etf": 2808.06,
+      "multi_asset_tsmom": 1612.03,
+      "funding_carry_ls": 3428.85,
+      "SPY": 3234.05,
+      "BTC": 11986.03
+    },
+    {
+      "day": "2026-09-18",
+      "all_weather_combo": 3203.21,
+      "dual_momentum_btc": 4500.36,
+      "dual_momentum_etf": 2800.45,
+      "multi_asset_tsmom": 1610.98,
+      "funding_carry_ls": 3404.98,
+      "SPY": 3231.06,
+      "BTC": 12564.98
+    },
+    {
+      "day": "2026-09-25",
+      "all_weather_combo": 3229.01,
+      "dual_momentum_btc": 4551.79,
+      "dual_momentum_etf": 2832.45,
+      "multi_asset_tsmom": 1620.69,
+      "funding_carry_ls": 3423.82,
+      "SPY": 3272.03,
+      "BTC": 13051.65
+    },
+    {
+      "day": "2026-10-02",
+      "all_weather_combo": 3220.91,
+      "dual_momentum_btc": 4554.41,
+      "dual_momentum_etf": 2834.08,
+      "multi_asset_tsmom": 1619.54,
+      "funding_carry_ls": 3394.76,
+      "SPY": 3264.78,
+      "BTC": 13123.45
+    },
+    {
+      "day": "2026-10-09",
+      "all_weather_combo": 3249.23,
+      "dual_momentum_btc": 4560.15,
+      "dual_momentum_etf": 2837.65,
+      "multi_asset_tsmom": 1622.92,
+      "funding_carry_ls": 3481.5,
+      "SPY": 3302.66,
+      "BTC": 12820.45
+    },
+    {
+      "day": "2026-10-16",
+      "all_weather_combo": 3189.96,
+      "dual_momentum_btc": 4417.33,
+      "dual_momentum_etf": 2748.78,
+      "multi_asset_tsmom": 1608.04,
+      "funding_carry_ls": 3446.86,
+      "SPY": 3237.67,
+      "BTC": 12658.07
+    },
+    {
+      "day": "2026-10-23",
+      "all_weather_combo": 3181.93,
+      "dual_momentum_btc": 4402.73,
+      "dual_momentum_etf": 2739.7,
+      "multi_asset_tsmom": 1608.77,
+      "funding_carry_ls": 3430.85,
+      "SPY": 3223.76,
+      "BTC": 12591.81
+    },
+    {
+      "day": "2026-10-30",
+      "all_weather_combo": 3156.62,
+      "dual_momentum_btc": 4329.73,
+      "dual_momentum_etf": 2694.27,
+      "multi_asset_tsmom": 1604.01,
+      "funding_carry_ls": 3424.2,
+      "SPY": 3205.73,
+      "BTC": 11989.82
+    },
+    {
+      "day": "2026-11-06",
+      "all_weather_combo": 3105.4,
+      "dual_momentum_btc": 4213.69,
+      "dual_momentum_etf": 2622.06,
+      "multi_asset_tsmom": 1590.81,
+      "funding_carry_ls": 3389.14,
+      "SPY": 3119.07,
+      "BTC": 11764.42
+    },
+    {
+      "day": "2026-11-13",
+      "all_weather_combo": 3127.08,
+      "dual_momentum_btc": 4264.17,
+      "dual_momentum_etf": 2653.47,
+      "multi_asset_tsmom": 1575.07,
+      "funding_carry_ls": 3447.47,
+      "SPY": 3200.0,
+      "BTC": 10599.94
+    },
+    {
+      "day": "2026-11-20",
+      "all_weather_combo": 3012.64,
+      "dual_momentum_btc": 3957.99,
+      "dual_momentum_etf": 2462.95,
+      "multi_asset_tsmom": 1560.43,
+      "funding_carry_ls": 3392.84,
+      "SPY": 2926.14,
+      "BTC": 9132.2
+    },
+    {
+      "day": "2026-11-27",
+      "all_weather_combo": 3043.3,
+      "dual_momentum_btc": 4059.43,
+      "dual_momentum_etf": 2526.07,
+      "multi_asset_tsmom": 1562.26,
+      "funding_carry_ls": 3388.15,
+      "SPY": 3040.21,
+      "BTC": 9377.47
+    }
+  ]
+}

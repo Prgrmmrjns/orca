@@ -3,464 +3,334 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Orca — multi-book earnings paper</title>
+  <title>Orca v3 — Multi-Asset &amp; Perps Paper</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
     :root {
       color-scheme: dark;
-      --bg: #06111c;
-      --card: rgba(12, 32, 52, 0.92);
-      --line: #1d4e73;
-      --text: #e7f4ff;
-      --muted: #8eb4cc;
+      --bg: #050f1a;
+      --card: rgba(11, 29, 48, 0.94);
+      --line: #1c4a6e;
+      --text: #e9f4ff;
+      --muted: #8ab0ca;
       --ice: #7fd4ff;
+      --up: #34d399;
       --down: #ff8d86;
+      --pill: rgba(127, 212, 255, 0.12);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
       color: var(--text);
-      font: 13px/1.4 "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+      font: 13px/1.45 "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
       background:
-        radial-gradient(720px 280px at 8% -20%, rgba(58, 160, 255, 0.28), transparent 60%),
-        radial-gradient(500px 240px at 100% 0%, rgba(20, 90, 120, 0.22), transparent 55%),
+        radial-gradient(760px 300px at 8% -15%, rgba(56, 189, 248, 0.22), transparent 60%),
+        radial-gradient(540px 260px at 95% 0%, rgba(16, 185, 129, 0.14), transparent 55%),
         var(--bg);
     }
-    main { max-width: 1100px; margin: 0 auto; padding: 18px 14px 40px; }
-    header { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+    main { max-width: 1140px; margin: 0 auto; padding: 20px 16px 48px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
     h1 {
       font-family: Palatino, "Palatino Linotype", Georgia, serif;
-      font-weight: 500; font-size: 30px; margin: 0; letter-spacing: 0.02em;
+      font-weight: 500; font-size: 32px; margin: 0; letter-spacing: 0.02em;
     }
-    .sub { color: var(--muted); margin: 4px 0 0; }
-    .strip, .panel {
-      background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-      padding: 12px 14px; margin-top: 12px;
+    .sub { color: var(--muted); margin: 3px 0 0; }
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .pill {
+      font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
+      padding: 4px 10px; border-radius: 999px;
+      border: 1px solid rgba(127, 212, 255, 0.35);
+      background: var(--pill); color: var(--ice);
     }
-    .strip b { font-size: 22px; color: var(--ice); font-family: Palatino, Georgia, serif; font-weight: 500; }
-    .strip .meta { color: var(--muted); margin-top: 4px; }
-    h2 { font-size: 12px; color: var(--ice); margin: 0 0 8px; letter-spacing: 0.04em; text-transform: uppercase; }
+    .pill.green { border-color: rgba(52, 211, 153, 0.4); color: var(--up); background: rgba(52, 211, 153, 0.1); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 14px; }
+    .kpi, .panel {
+      background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 13px 15px;
+    }
+    .panel { margin-top: 14px; }
+    .kpi .lbl { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+    .kpi .val { font-size: 24px; font-family: Palatino, Georgia, serif; color: var(--ice); margin-top: 4px; }
+    .kpi .subv { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    h2 { font-size: 12px; color: var(--ice); margin: 0 0 10px; letter-spacing: 0.05em; text-transform: uppercase; }
     table { width: 100%; border-collapse: collapse; }
-    th, td { text-align: left; padding: 5px 6px; border-bottom: 1px solid rgba(29,78,115,.55); vertical-align: top; }
+    th, td { text-align: left; padding: 7px 6px; border-bottom: 1px solid rgba(28, 74, 110, 0.5); vertical-align: top; }
     th { color: var(--muted); font-weight: 500; font-size: 11px; }
-    .up { color: var(--ice); } .down { color: var(--down); }
-    .muted { color: var(--muted); }
-    .tag {
-      display: inline-block; font-size: 10px; color: var(--ice);
-      border: 1px solid rgba(127,212,255,.35); padding: 1px 5px; margin: 1px 2px 1px 0;
-      border-radius: 3px;
-    }
-    canvas { max-height: 260px; }
-    ul.rules { margin: 6px 0 0; padding-left: 18px; color: var(--muted); }
-    .note {
-      margin-top: 14px; font-size: 12px; color: var(--muted);
-      border-top: 1px solid rgba(29,78,115,.55); padding-top: 10px;
-    }
-    .book-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
-    .book-tabs button {
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+    .up { color: var(--up); } .down { color: var(--down); } .muted { color: var(--muted); }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .tabs button {
       background: transparent; color: var(--muted); border: 1px solid var(--line);
-      border-radius: 6px; padding: 4px 10px; cursor: pointer; font: inherit;
+      border-radius: 6px; padding: 5px 11px; cursor: pointer; font: inherit;
     }
-    .book-tabs button.active { color: var(--ice); border-color: var(--ice); }
-    .legend-swatch {
-      display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px;
-    }
+    .tabs button.active { color: var(--ice); border-color: var(--ice); background: var(--pill); }
+    canvas { max-height: 290px; }
+    ul.rules { margin: 6px 0 12px; padding-left: 18px; color: var(--muted); }
+    .side-long { color: var(--up); font-weight: 600; }
+    .side-short { color: var(--down); font-weight: 600; }
   </style>
 </head>
 <body>
   <main>
     <header>
       <div>
-        <h1>Orca</h1>
-        <p class="sub" id="sub">Multi-book US earnings + news paper forward test</p>
+        <h1>Orca v3</h1>
+        <p class="sub">Multi-asset &amp; Kraken perps paper forward test — rule-based, fee-aware</p>
       </div>
-      <a href="/kraken" style="color:var(--ice);text-decoration:none;font-weight:600">Kraken agent (paper) →</a>
+      <div class="pills">
+        <span class="pill">PAPER ONLY</span>
+        <span class="pill green">€0 API COST · NO LLM</span>
+        <span class="pill" id="asOfPill">Loading…</span>
+      </div>
     </header>
 
-    <section class="strip" id="strip">Loading paper books…</section>
+    <section class="grid" id="kpiStrip"></section>
 
     <section class="panel">
-      <h2>Book comparison (since 2026-11-10)</h2>
+      <h2>Parallel Books (Live Forward Test vs 2024–2026 Holdout)</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Book</th>
+              <th class="num">Equity</th>
+              <th class="num">Return</th>
+              <th class="num">vs SPY</th>
+              <th class="num">Funding</th>
+              <th class="num">Fees</th>
+              <th class="num">Pos</th>
+              <th>Cadence</th>
+              <th class="num">Holdout CAGR</th>
+              <th class="num">Holdout Sharpe</th>
+              <th class="num">Holdout MaxDD</th>
+            </tr>
+          </thead>
+          <tbody id="booksTable"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+        <h2 style="margin:0">Equity Curves (€1,000 Normalized)</h2>
+        <div class="tabs" style="margin:0">
+          <button class="active" data-chart="backtest">Backtest 2020–2026 (Weekly)</button>
+          <button data-chart="live">Live Forward Paper (Daily)</button>
+        </div>
+      </div>
+      <canvas id="eqChart"></canvas>
+    </section>
+
+    <section class="panel">
+      <h2>Book Inspector</h2>
+      <div class="tabs" id="bookTabs"></div>
+      <div id="bookDetail"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Research Rigor &amp; Rejected Strategies</h2>
+      <p class="muted" style="margin-top:0">
+        Only rules that passed both 2018–2023 in-sample and 2024–2026 holdout tests net of realistic costs were deployed.
+      </p>
       <table>
         <thead>
-          <tr>
-            <th>Book</th><th>Equity</th><th>Return</th><th>Open</th><th>Closed</th>
-            <th>Win rate</th><th>vs SPY</th>
-          </tr>
+          <tr><th>Candidate Tested</th><th>Observed OOS Result</th><th>Why Excluded</th></tr>
         </thead>
-        <tbody id="cmp"></tbody>
+        <tbody id="rejectedTable"></tbody>
       </table>
     </section>
-
-    <section class="panel">
-      <h2>Equity curves (€) vs SPY</h2>
-      <canvas id="curve" height="140"></canvas>
-    </section>
-
-    <section class="panel">
-      <h2>Trades by book</h2>
-      <div class="book-tabs" id="tabs"></div>
-      <table>
-        <thead>
-          <tr>
-            <th>Status</th><th>Ticker</th><th>Side</th><th>Session</th><th>Size</th>
-            <th>Entry</th><th>Exit / mark</th><th>P&amp;L</th><th>Why</th>
-          </tr>
-        </thead>
-        <tbody id="trades"></tbody>
-      </table>
-    </section>
-
-    <section class="panel">
-      <h2>Alerts (mega-cap shocks — alert only)</h2>
-      <p class="muted" id="alertsMeta" style="margin:0 0 8px"></p>
-      <table>
-        <thead>
-          <tr>
-            <th>When</th><th>Ticker</th><th>Gap%</th><th>Session</th><th>Trigger</th>
-          </tr>
-        </thead>
-        <tbody id="alerts"></tbody>
-      </table>
-    </section>
-
-    <section class="panel">
-      <h2>News feed (24/7)</h2>
-      <p class="muted" id="newsMeta" style="margin:0 0 8px"></p>
-      <table>
-        <thead>
-          <tr>
-            <th>When</th><th>Tickers</th><th>Event</th><th>Dir</th><th>Headline</th>
-          </tr>
-        </thead>
-        <tbody id="news"></tbody>
-      </table>
-    </section>
-
-    <section class="panel">
-      <h2>Today's candidates (shared) &amp; agent decisions</h2>
-      <table>
-        <thead><tr><th>Ticker</th><th>Surp%</th><th>Gap%</th><th>Guidance</th><th>Tags</th><th>Agent</th><th>Reason</th></tr></thead>
-        <tbody id="cands"></tbody>
-      </table>
-    </section>
-
-    <section class="panel">
-      <h2>Book rules</h2>
-      <ul class="rules" id="rules"></ul>
-    </section>
-
-    <p class="note">Paper only — independent €1,000 books (12 since 2026-11-10 + <code>bigmove_unified_v1</code> + <code>bigmove_eu_v1</code> from 2026-11-13). No broker API, no real orders. Cost 0.5%/fill (+0.5% ext/outside-primary slippage where configured). EUR via EURUSD=X (EU quotes converted when needed). News from EDGAR + EQS/DGAP aggregators + wire RSS. Paper shorts have no borrow model. Rule books auto-trade; only <code>agent</code> is discretionary. US bigmove: pre/regular/after (04:00–20:00 ET). EU bigmove: primary only (09:00–17:30 Berlin; no free Tradegate/L&amp;S data).</p>
   </main>
-  <script>
-    const COLORS = ["#7fd4ff", "#9ae6b4", "#f6ad55", "#d6bcfa", "#fc8181", "#8eb4cc", "#fbd38d", "#90cdf4", "#c6f6d5", "#feb2b2", "#e9d8fd", "#b2f5ea", "#faf089", "#81e6d9"];
-    function pct(n) {
-      if (n == null || Number.isNaN(n)) return "—";
-      const v = Number(n);
-      return (v >= 0 ? "+" : "−") + Math.abs(v).toFixed(1) + "%";
-    }
-    function num(n, d=1) {
-      if (n == null || Number.isNaN(n)) return "—";
-      return Number(n).toFixed(d);
-    }
-    function cls(n) {
-      if (n == null || Number.isNaN(n)) return "muted";
-      return Number(n) >= 0 ? "up" : "down";
-    }
-    let chart;
-    let selectedBook = "agent";
-    let lastData = null;
 
-    function drawCurves(books) {
-      const daySet = new Set();
-      for (const b of books) {
-        for (const h of b.equity_history || []) daySet.add(h.day);
-      }
-      const labels = Array.from(daySet).sort();
-      const datasets = books.map((b, i) => {
-        const byDay = {};
-        for (const h of b.equity_history || []) byDay[h.day] = h.equity_eur;
-        return {
-          label: b.id,
-          data: labels.map(d => byDay[d] ?? null),
-          borderColor: COLORS[i % COLORS.length],
-          tension: 0.2,
+  <script>
+    const ORDER = ["all_weather_combo", "dual_momentum_btc", "dual_momentum_etf", "multi_asset_tsmom", "funding_carry_ls"];
+    const COLORS = {
+      all_weather_combo: "#7fd4ff",
+      dual_momentum_btc: "#34d399",
+      dual_momentum_etf: "#fbbf24",
+      multi_asset_tsmom: "#a78bfa",
+      funding_carry_ls: "#f472b6",
+      SPY: "#94a3b8",
+      BTC: "#fb923c",
+    };
+
+    const fmtEur = (v) => v == null ? "—" : "€" + Number(v).toFixed(2);
+    const fmtPct = (v) => v == null ? "—" : (v >= 0 ? "+" : "") + Number(v).toFixed(2) + "%";
+    const cls = (v) => (v || 0) >= 0 ? "up" : "down";
+
+    let STATE = null, BT = null, CHART = null, ACTIVE_CHART = "backtest", ACTIVE_BOOK = ORDER[0];
+
+    function renderKpis() {
+      const b = STATE.books?.all_weather_combo;
+      const h = BT.holdout?.all_weather_combo;
+      const f = BT.full?.all_weather_combo;
+      const spyRet = ((STATE.spy_equity_eur / 1000) - 1) * 100;
+      const btcRet = ((STATE.btc_equity_eur / 1000) - 1) * 100;
+      document.getElementById("asOfPill").textContent = "Updated " + (STATE.updated_at || "—").replace("T", " ").replace("Z", " UTC");
+      document.getElementById("kpiStrip").innerHTML = [
+        { lbl: "Flagship: All-Weather Combo", val: fmtEur(b?.equity_eur), sub: `${fmtPct(b?.return_pct)} since ${STATE.start_date}` },
+        { lbl: "Benchmarks Since Start", val: `SPY ${fmtPct(spyRet)}`, sub: `BTC ${fmtPct(btcRet)} · EUR/USD ${STATE.eur_usd?.toFixed(4)}` },
+        { lbl: "Holdout 2024–2026 (Flagship)", val: `Sharpe ${h?.sharpe?.toFixed(2)}`, sub: `CAGR ${fmtPct(h?.cagr_pct)} · MaxDD ${h?.max_dd_pct?.toFixed(1)}%` },
+        { lbl: "Full 2020–2026 (Flagship)", val: `Sharpe ${f?.sharpe?.toFixed(2)}`, sub: `CAGR ${fmtPct(f?.cagr_pct)} · MaxDD ${f?.max_dd_pct?.toFixed(1)}%` },
+      ].map(k => `<div class="kpi"><div class="lbl">${k.lbl}</div><div class="val">${k.val}</div><div class="subv">${k.sub}</div></div>`).join("");
+    }
+
+    function renderTable() {
+      document.getElementById("booksTable").innerHTML = ORDER.map(id => {
+        const b = STATE.books[id];
+        const h = BT.holdout[id];
+        return `<tr>
+          <td><b>${b.title}</b><div class="muted" style="font-size:11px">${b.asset_class}</div></td>
+          <td class="num">${fmtEur(b.equity_eur)}</td>
+          <td class="num ${cls(b.return_pct)}">${fmtPct(b.return_pct)}</td>
+          <td class="num ${cls(b.vs_spy_pct)}">${fmtPct(b.vs_spy_pct)}</td>
+          <td class="num ${cls(b.funding_total_eur)}">${fmtEur(b.funding_total_eur)}</td>
+          <td class="num muted">${fmtEur(b.fees_paid_eur)}</td>
+          <td class="num">${Object.keys(b.positions || {}).length}</td>
+          <td>${b.cadence}</td>
+          <td class="num ${cls(h.cagr_pct)}">${fmtPct(h.cagr_pct)}</td>
+          <td class="num">${h.sharpe.toFixed(2)}</td>
+          <td class="num down">${h.max_dd_pct.toFixed(1)}%</td>
+        </tr>`;
+      }).join("");
+    }
+
+    function renderChart() {
+      const ctx = document.getElementById("eqChart").getContext("2d");
+      if (CHART) CHART.destroy();
+      let labels = [], datasets = [];
+
+      if (ACTIVE_CHART === "backtest") {
+        const rows = BT.curves_weekly || [];
+        labels = rows.map(r => r.day);
+        datasets = [...ORDER, "SPY", "BTC"].map(id => ({
+          label: id === "SPY" || id === "BTC" ? id : STATE.books[id].title,
+          data: rows.map(r => r[id]),
+          borderColor: COLORS[id],
+          borderWidth: id === "all_weather_combo" ? 2.6 : 1.5,
+          borderDash: (id === "SPY" || id === "BTC") ? [5, 4] : [],
           pointRadius: 0,
-          borderWidth: 2,
-          spanGaps: true,
-        };
-      });
-      // SPY from first book that has it
-      let spyBy = {};
-      for (const b of books) {
-        for (const h of b.equity_history || []) {
-          if (h.spy_eur != null) spyBy[h.day] = h.spy_eur;
-        }
-        for (const h of b.spy_history || []) {
-          if (h.spy_eur != null) spyBy[h.day] = h.spy_eur;
-        }
-      }
-      if (Object.keys(spyBy).length) {
+          tension: 0.15,
+        }));
+      } else {
+        const ref = STATE.books[ORDER[0]].equity_history || [];
+        labels = ref.map(r => r.day);
+        datasets = ORDER.map(id => ({
+          label: STATE.books[id].title,
+          data: (STATE.books[id].equity_history || []).map(r => r.equity_eur),
+          borderColor: COLORS[id],
+          borderWidth: id === "all_weather_combo" ? 2.6 : 1.7,
+          pointRadius: 3,
+        }));
         datasets.push({
-          label: "SPY €",
-          data: labels.map(d => spyBy[d] ?? null),
-          borderColor: "#8eb4cc",
-          tension: 0.2,
-          pointRadius: 0,
-          borderWidth: 1.5,
-          borderDash: [4, 3],
-          spanGaps: true,
+          label: "SPY (€1k)",
+          data: ref.map(r => r.spy_eur),
+          borderColor: COLORS.SPY, borderDash: [5, 4], borderWidth: 1.5, pointRadius: 2,
+        });
+        datasets.push({
+          label: "BTC (€1k)",
+          data: ref.map(r => r.btc_eur),
+          borderColor: COLORS.BTC, borderDash: [5, 4], borderWidth: 1.5, pointRadius: 2,
         });
       }
-      const ctx = document.getElementById("curve");
-      if (chart) chart.destroy();
-      chart = new Chart(ctx, {
+
+      CHART = new Chart(ctx, {
         type: "line",
         data: { labels, datasets },
         options: {
           responsive: true,
-          plugins: { legend: { labels: { color: "#8eb4cc", boxWidth: 12 } } },
+          interaction: { mode: "index", intersect: false },
+          plugins: { legend: { labels: { color: "#cfe5f7", boxWidth: 12 } } },
           scales: {
-            x: { ticks: { color: "#8eb4cc", maxTicksLimit: 8 }, grid: { color: "rgba(29,78,115,.35)" } },
-            y: { ticks: { color: "#8eb4cc" }, grid: { color: "rgba(29,78,115,.35)" } },
+            x: { ticks: { color: "#8ab0ca", maxTicksLimit: 10 }, grid: { color: "rgba(28,74,110,0.25)" } },
+            y: { ticks: { color: "#8ab0ca", callback: v => "€" + v }, grid: { color: "rgba(28,74,110,0.35)" } },
           },
         },
       });
     }
 
-    function renderTrades(book) {
-      const tbody = document.getElementById("trades");
-      tbody.replaceChildren();
-      const rows = [];
-      for (const p of book.positions || []) {
-        rows.push({
-          status: "open",
-          ticker: p.ticker,
-          side: p.side,
-          session: p.entry_session || p.session || "",
-          size: p.size,
-          entry: p.entry_usd,
-          exit: p.mark_usd,
-          pl: p.unrealized_pnl_pct,
-          why: (p.reason || "") + (p.exit_day ? " · exit " + p.exit_day : ""),
-        });
-      }
-      for (const t of book.closed_trades || []) {
-        const sess = [t.entry_session, t.exit_session || t.session].filter(Boolean).join("→") || t.session || "";
-        rows.push({
-          status: "closed",
-          ticker: t.ticker,
-          side: t.side,
-          session: sess,
-          size: null,
-          entry: t.entry_usd,
-          exit: t.exit_usd,
-          pl: t.pnl_pct_net,
-          why: (t.exit_reason || "") + (t.reason ? " — " + t.reason : ""),
-          pnl_eur: t.pnl_eur,
-        });
-      }
-      if (!rows.length) {
-        tbody.innerHTML = "<tr><td colspan='9' class='muted'>No trades yet on this book.</td></tr>";
-        return;
-      }
-      for (const r of rows) {
-        const tr = document.createElement("tr");
-        tr.innerHTML =
-          "<td>" + r.status + "</td>" +
-          "<td><b>" + r.ticker + "</b></td>" +
-          "<td>" + (r.side || "") + "</td>" +
-          "<td class='muted'>" + (r.session || "—") + "</td>" +
-          "<td>" + (r.size != null ? Math.round(r.size * 100) + "%" : "—") + "</td>" +
-          "<td>$" + num(r.entry, 2) + "</td>" +
-          "<td>$" + num(r.exit, 2) + "</td>" +
-          "<td class='" + cls(r.pl) + "'>" + pct(r.pl) +
-          (r.pnl_eur != null ? " · €" + num(r.pnl_eur, 2) : "") + "</td>" +
-          "<td class='muted'>" + (r.why || "").slice(0, 140) + "</td>";
-        tbody.appendChild(tr);
-      }
-    }
-
-    function renderAlerts(data) {
-      const tbody = document.getElementById("alerts");
-      const meta = document.getElementById("alertsMeta");
-      if (!tbody) return;
-      tbody.replaceChildren();
-      const alerts = data.alerts || [];
-      if (meta) {
-        meta.textContent = alerts.length
-          ? (alerts.length + " recent mega-cap alerts · alert_only (no trade) · " + (data.alerts_as_of || ""))
-          : "No mega-cap shock alerts yet.";
-      }
-      if (!alerts.length) {
-        tbody.innerHTML = "<tr><td colspan='5' class='muted'>No alerts.</td></tr>";
-        return;
-      }
-      for (const a of alerts.slice().reverse()) {
-        const tr = document.createElement("tr");
-        tr.innerHTML =
-          "<td class='muted'>" + (a.as_of || "").replace("T", " ").slice(0, 16) + "</td>" +
-          "<td><b>" + (a.ticker || "") + "</b></td>" +
-          "<td class='" + cls(a.gap_pct) + "'>" + pct(a.gap_pct) + "</td>" +
-          "<td>" + (a.session || "—") + "</td>" +
-          "<td class='muted'>" + (a.note || a.type || "mega_cap_shock").slice(0, 120) + "</td>";
-        tbody.appendChild(tr);
-      }
-    }
-
-    function selectBook(id) {
-      selectedBook = id;
-      if (!lastData) return;
-      const books = lastData.books || [];
-      document.querySelectorAll(".book-tabs button").forEach(btn => {
-        btn.classList.toggle("active", btn.dataset.id === id);
+    function renderBookDetail() {
+      const b = STATE.books[ACTIVE_BOOK];
+      document.getElementById("bookTabs").innerHTML = ORDER.map(id =>
+        `<button class="${id === ACTIVE_BOOK ? "active" : ""}" data-book="${id}">${STATE.books[id].title}</button>`
+      ).join("");
+      document.querySelectorAll("#bookTabs button").forEach(btn => {
+        btn.onclick = () => { ACTIVE_BOOK = btn.dataset.book; renderBookDetail(); };
       });
-      const book = books.find(b => b.id === id) || books[0];
-      if (book) renderTrades(book);
+
+      const posList = Object.values(b.positions || {}).sort((x, y) => Math.abs(y.target_weight) - Math.abs(x.target_weight));
+      const posRows = posList.length ? posList.map(p => `<tr>
+        <td><b>${p.symbol}</b></td>
+        <td class="muted">${p.market.toUpperCase()}</td>
+        <td class="${p.side === "long" ? "side-long" : "side-short"}">${p.side.toUpperCase()}</td>
+        <td class="num">${(p.target_weight * 100).toFixed(1)}%</td>
+        <td class="num">$${Number(p.entry_px_usd).toFixed(4)}</td>
+        <td class="num">$${Number(p.mark_px_usd).toFixed(4)}</td>
+        <td class="num">${fmtEur(p.notional_eur)}</td>
+        <td class="num ${cls(p.unrealized_pnl_eur)}">${fmtEur(p.unrealized_pnl_eur)}</td>
+        <td class="num ${cls(p.funding_accrued_eur)}">${fmtEur(p.funding_accrued_eur)}</td>
+      </tr>`).join("") : `<tr><td colspan="9" class="muted">No open positions</td></tr>`;
+
+      const tradesRows = (b.trades || []).slice(0, 15).map(t => `<tr>
+        <td class="muted">${t.ts.replace("T", " ").slice(0, 16)}</td>
+        <td><b>${t.symbol}</b></td>
+        <td class="muted">${t.market.toUpperCase()}</td>
+        <td>${t.action} (${t.side})</td>
+        <td class="num">${fmtEur(t.notional_eur)}</td>
+        <td class="num">$${Number(t.px_usd).toFixed(4)}</td>
+        <td class="num muted">${fmtEur(t.fee_eur)}</td>
+      </tr>`).join("") || `<tr><td colspan="7" class="muted">No fills yet</td></tr>`;
+
+      document.getElementById("bookDetail").innerHTML = `
+        <p class="muted" style="margin:4px 0 6px">${b.tagline} · <b>Cost model:</b> ${b.cost_model}</p>
+        <ul class="rules">${(b.rules || []).map(r => `<li>${r}</li>`).join("")}</ul>
+        <div style="overflow-x:auto">
+          <table>
+            <thead>
+              <tr>
+                <th>Symbol</th><th>Market</th><th>Side</th><th class="num">Target Wt</th>
+                <th class="num">Entry ($)</th><th class="num">Mark ($)</th>
+                <th class="num">Notional</th><th class="num">Unr. PnL</th><th class="num">Funding</th>
+              </tr>
+            </thead>
+            <tbody>${posRows}</tbody>
+          </table>
+        </div>
+        <h2 style="margin-top:16px">Recent Paper Fills</h2>
+        <div style="overflow-x:auto">
+          <table>
+            <thead>
+              <tr><th>Time (UTC)</th><th>Symbol</th><th>Market</th><th>Action</th><th class="num">Notional</th><th class="num">Price ($)</th><th class="num">Fee</th></tr>
+            </thead>
+            <tbody>${tradesRows}</tbody>
+          </table>
+        </div>`;
     }
 
-    async function load() {
-      const data = await (await fetch("/api/stocks", { cache: "no-store" })).json();
-      lastData = data;
-      const books = data.books || [];
-      document.getElementById("sub").textContent =
-        "Paper only · " + books.length + "× €1,000 since " + (data.since || "2026-11-10") +
-        " · " + (data.as_of || "") +
-        (data.spy_above_ma50 == null ? "" : (data.spy_above_ma50 ? " · SPY above MA50" : " · SPY below MA50"));
-
-      const best = books.slice().sort((a, b) => (b.return_pct || 0) - (a.return_pct || 0))[0];
-      document.getElementById("strip").innerHTML =
-        "<b>" + books.length + " books · leader " +
-        (best ? best.id + " " + pct(best.return_pct) : "—") + "</b>" +
-        "<div class='meta'>earnings + 24/7 news + bigmove ext-hours · 0.5%/fill · EURUSD · rule books auto · agent discretionary</div>";
-      renderAlerts(data);
-
-      const cmp = document.getElementById("cmp");
-      cmp.replaceChildren();
-      books.forEach((b, i) => {
-        const tr = document.createElement("tr");
-        tr.innerHTML =
-          "<td><span class='legend-swatch' style='background:" + COLORS[i % COLORS.length] +
-          "'></span><b>" + b.id + "</b><div class='muted'>" + (b.title || "") + "</div></td>" +
-          "<td>€" + num(b.equity_eur, 0) + "</td>" +
-          "<td class='" + cls(b.return_pct) + "'>" + pct(b.return_pct) + "</td>" +
-          "<td>" + (b.n_open || 0) + "</td>" +
-          "<td>" + (b.n_closed || 0) + "</td>" +
-          "<td>" + (b.win_rate_pct != null ? b.win_rate_pct.toFixed(0) + "%" : "—") + "</td>" +
-          "<td class='" + cls(b.vs_spy_pct) + "'>" + pct(b.vs_spy_pct) + "</td>";
-        cmp.appendChild(tr);
-      });
-      if (!books.length) {
-        cmp.innerHTML = "<tr><td colspan='7' class='muted'>No books initialized yet.</td></tr>";
-      }
-
-      drawCurves(books);
-
-      const tabs = document.getElementById("tabs");
-      tabs.replaceChildren();
-      for (const b of books) {
-        const btn = document.createElement("button");
-        btn.textContent = b.id;
-        btn.dataset.id = b.id;
-        btn.onclick = () => selectBook(b.id);
-        tabs.appendChild(btn);
-      }
-      if (!books.find(b => b.id === selectedBook) && books[0]) selectedBook = books[0].id;
-      selectBook(selectedBook);
-
-      const newsMeta = data.news_meta || {};
-      document.getElementById("newsMeta").textContent =
-        (data.news_as_of ? ("as of " + data.news_as_of + " · ") : "") +
-        (newsMeta.n_items != null ? (newsMeta.n_items + " items") : "") +
-        (newsMeta.n_actionable != null ? (", " + newsMeta.n_actionable + " actionable") : "") +
-        (newsMeta.sources && newsMeta.sources.length ? (" · " + newsMeta.sources.join(", ")) : "");
-      const newsBody = document.getElementById("news");
-      newsBody.replaceChildren();
-      const newsRows = data.news || [];
-      for (const n of newsRows.slice(0, 25)) {
-        const tr = document.createElement("tr");
-        const tickers = (n.tickers || []).join(" ") || "—";
-        const dir = n.direction || "—";
-        const dirCls = dir === "bullish" ? "up" : (dir === "bearish" ? "down" : "muted");
-        const title = n.url
-          ? ("<a href=\"" + n.url + "\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit\">" +
-             (n.title || "").slice(0, 110) + "</a>")
-          : (n.title || "").slice(0, 110);
-        tr.innerHTML =
-          "<td class='muted'>" + ((n.published_at || "").replace("T", " ").replace("Z", "")) + "</td>" +
-          "<td><b>" + tickers + "</b></td>" +
-          "<td><span class='tag'>" + (n.event_type || "other") + "</span></td>" +
-          "<td class='" + dirCls + "'>" + dir + (n.news_side ? (" → " + n.news_side) : "") + "</td>" +
-          "<td>" + title + "</td>";
-        newsBody.appendChild(tr);
-      }
-      if (!newsRows.length) {
-        newsBody.innerHTML = "<tr><td colspan='5' class='muted'>No news items yet — stocks-news workflow fills this every ~15 min.</td></tr>";
-      }
-
-      const cands = document.getElementById("cands");
-      cands.replaceChildren();
-      const rows = (data.candidates || []).filter(c => (c.rule_tags || []).length).slice(0, 40);
-      const fallback = rows.length ? rows : (data.candidates || []).slice(0, 20);
-      for (const c of fallback) {
-        const tr = document.createElement("tr");
-        const tags = (c.rule_tags || []).map(t => "<span class='tag'>" + t + "</span>").join("") || "—";
-        const d = c.decision;
-        const dec = d
-          ? (d.side + (d.size ? " " + Math.round(d.size * 100) + "%" : "") + " · " + (d.status || ""))
-          : "<span class='muted'>—</span>";
-        tr.innerHTML =
-          "<td><b>" + c.ticker + "</b></td>" +
-          "<td>" + num(c.surprise_pct, 1) + "</td>" +
-          "<td>" + num(c.gap_pct, 1) + "</td>" +
-          "<td>" + (c.guidance || "—") + "</td>" +
-          "<td>" + tags + "</td>" +
-          "<td>" + dec + "</td>" +
-          "<td class='muted'>" + ((d && d.reason) || c.headline || "").slice(0, 120) + "</td>";
-        cands.appendChild(tr);
-      }
-      if (!fallback.length) {
-        cands.innerHTML = "<tr><td colspan='7' class='muted'>No candidates yet — scanner will populate on weekdays.</td></tr>";
-      }
-
-      const rules = document.getElementById("rules");
-      rules.replaceChildren();
-      const rmap = data.rules || {};
-      for (const [k, v] of Object.entries(rmap)) {
-        const li = document.createElement("li");
-        li.innerHTML = "<b>" + k + "</b> — " + v;
-        rules.appendChild(li);
-      }
-      if (!Object.keys(rmap).length) {
-        for (const b of books) {
-          const li = document.createElement("li");
-          li.innerHTML = "<b>" + b.id + "</b> — " + (b.rules || "");
-          rules.appendChild(li);
-        }
-      }
-      const cfgs = data.strategy_configs || {};
-      const cfgIds = Object.keys(cfgs).length
-        ? Object.keys(cfgs)
-        : books.filter(b => b.strategy_config).map(b => b.id);
-      for (const id of cfgIds) {
-        const nec = cfgs[id] || (books.find(b => b.id === id) || {}).strategy_config;
-        if (!nec) continue;
-        const li = document.createElement("li");
-        const enabled = (nec.rules || []).filter(r => r.enabled).map(r =>
-          r.name + " [" + r.side + ": " + (r.categories || []).join(", ") + "]"
-        );
-        li.innerHTML =
-          "<b>" + id + " config</b> — <code>" + (nec.path || ("config/strategies/" + id + ".yaml")) +
-          "</code> · max " + nec.max_positions +
-          (nec.sizing ? (" · sizing " + nec.sizing) : "") +
-          " · cost " + ((nec.cost_per_fill_pct || 0) * 100).toFixed(1) + "%/fill · " +
-          enabled.join("; ");
-        rules.appendChild(li);
-      }
+    function renderRejected() {
+      document.getElementById("rejectedTable").innerHTML = (BT.rejected || []).map(r => `
+        <tr><td><b>${r.name}</b></td><td>${r.result}</td><td class="muted">${r.why}</td></tr>
+      `).join("");
     }
-    load().catch(e => {
-      document.getElementById("strip").textContent = "Failed to load: " + e;
+
+    document.querySelectorAll("[data-chart]").forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll("[data-chart]").forEach(x => x.classList.remove("active"));
+        btn.classList.add("active");
+        ACTIVE_CHART = btn.dataset.chart;
+        renderChart();
+      };
     });
+
+    async function boot() {
+      const [sRes, bRes] = await Promise.all([fetch("/api/v3/state"), fetch("/api/v3/backtest")]);
+      STATE = await sRes.json();
+      BT = await bRes.json();
+      renderKpis();
+      renderTable();
+      renderChart();
+      renderBookDetail();
+      renderRejected();
+    }
+    boot();
   </script>
 </body>
 </html>
