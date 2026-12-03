@@ -1,0 +1,714 @@
+{
+  "mode": "paper",
+  "version": "v3-events",
+  "book_id": "event_catalyst_hedged",
+  "title": "Event Catalysts (SEC 8-K \u00b7 FDA \u00b7 Tariffs)",
+  "started_at": "2026-12-03T13:26:40Z",
+  "start_date": "2026-12-03",
+  "updated_at": "2026-12-03T13:26:48Z",
+  "eur_usd": 1.082251,
+  "spy_start_eur": 682.706633,
+  "spy_equity_eur": 1000.0,
+  "starting_capital_eur": 1000.0,
+  "cash_eur": 999.7,
+  "equity_eur": 999.7,
+  "return_pct": -0.03,
+  "vs_spy_pct": -0.03,
+  "fees_paid_eur": 0.3,
+  "realized_pnl_eur": 0.0,
+  "n_open": 2,
+  "n_closed": 0,
+  "win_rate_pct": null,
+  "funnel": {
+    "total_scanned": 98,
+    "dropped_stage1_filter": 92,
+    "passed_stage1": 6,
+    "skipped_price_or_liquidity": 3,
+    "skipped_llm": 0,
+    "traded_count": 2,
+    "llm_day": "2026-12-03",
+    "llm_calls_today": 0,
+    "reasoner_mode": "deterministic (0 LLM cost; set GEMINI_API_KEY for Flash verifier)"
+  },
+  "source_status": {
+    "sec_tickers": "ok (7934)",
+    "sec_8k": "ok (40)",
+    "fda_rss": "ok (20)",
+    "tariff_news": "ok (25)",
+    "exec_scandal_news": "ok (9)",
+    "short_report_news": "ok (4)"
+  },
+  "seen_ids": [
+    "0977760decd3b95d",
+    "12d977a4f492b85f",
+    "7ab96caecd62913b",
+    "dad5e2d6478cd6f6",
+    "03e601d57b7b48b3",
+    "a53e13a9d3e3a6e1",
+    "0efeb140cb77bef9",
+    "994b4b04fad7d193",
+    "714211ce142fe715",
+    "66d33a10d69f60c3",
+    "17defc6adcbea0d7",
+    "651e3e46067d8f4f",
+    "a0ace4f2a9b5d47d",
+    "2309d725efee83a0",
+    "9c7ffee203acb1ce",
+    "6116ac6d672029cf",
+    "70e3f4abca6ac692",
+    "6cf5800b5fcf3f16",
+    "f0ca24d5d4902a3d",
+    "8cf77fd65911bc70",
+    "8b1710d02c63dd5d",
+    "1e782b3e70f8a07e",
+    "cfac0a32d00d33b7",
+    "52cd10634c4ced3a",
+    "d63af6fe1d4c4223",
+    "28cc458daad80877",
+    "de89afb602678e13",
+    "0ab32966715b4915",
+    "3084290bf5b86e0f",
+    "ddaa53d50e4d707f",
+    "ab57f3d3e177d5ab",
+    "8fdbbb1ea851622a",
+    "cce44552168a8415",
+    "216f0cd63707112f",
+    "b33082e33b2432f6",
+    "a5bbdc51c0072080",
+    "ec848fc0441de16a",
+    "2f54b48473fcbd2f",
+    "b18a3c52c012cb13",
+    "04ebd4149bb20386",
+    "2286f9e2bf6e1681",
+    "1f690722bb3fef43",
+    "313808cdf101f95e",
+    "52336391a3315d3e",
+    "836eb7c00afae3d5",
+    "f29efa470b8b9fb9",
+    "37ed97b7c8604e3e",
+    "420c7cd630d55cb3",
+    "a74a120309459063",
+    "d9c109e7f09879df",
+    "7fba709aa60724a0",
+    "b035faa5423bd586",
+    "d023b25756862d6a",
+    "64f6c2bc10b6375b",
+    "003b49027d047ecc",
+    "67fd95d4ea850a74",
+    "7cd6493b9eb92bc2",
+    "61459f42b1e1f138",
+    "b795b5afa8ab219e",
+    "b36726948a9a5b47",
+    "964d3e5687a64dca",
+    "0a665c79cd9c9223",
+    "0f27a9ba974e0c61",
+    "0d65cd9809851f76",
+    "976ae62ec30ce346",
+    "c07a4f327d3bf4a8",
+    "2b0de8abf04185b5",
+    "b05ad008a2b885de",
+    "c0703206e603c358",
+    "30d8910e75da5ac9",
+    "5cfbf66368f968e2",
+    "ecfe7ec3a1e5dd76",
+    "9e71686c71cec495",
+    "17a2697b09fe0656",
+    "e336de4bd3bbde12",
+    "1e4196dfe0b4287a",
+    "0385df85bf7c5819",
+    "02636ffc0b76e21d",
+    "30a6d313256cbedd",
+    "0fc77e8517b45d90",
+    "8410c527e0fb89a3",
+    "c226c84a8e8a0c37",
+    "aa0e4624294f781e",
+    "ef7ca88fa5c154c6",
+    "359ed8d1e6cde3e8",
+    "3afe0691202a2a61",
+    "d84c729d3ec4ded9",
+    "ddfba4f1c737611b",
+    "42273f755e6ccf63",
+    "6132d488d0e6071b",
+    "2f42fa6a9264b728",
+    "15fff543ce731a6c",
+    "4ba329b3e160517b",
+    "49ffd43b09a570f7",
+    "8014acb78a54eb0a",
+    "d2ad1957a49c8bb1",
+    "ebb230c5954a3bbc",
+    "6fde05bc27bd864d"
+  ],
+  "positions": [
+    {
+      "id": "714211ce142fe715",
+      "catalyst": "tariff_escalation",
+      "primary_ticker": "TARIFF_PAIR",
+      "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
+      "source": "tariff_news",
+      "opened_at": "2026-12-03T13:26:40Z",
+      "hold_days": 5,
+      "stop_pct": 0.06,
+      "allocated_eur": 100.0,
+      "unrealized_pnl_eur": -0.0,
+      "pnl_pct_on_allocated": -0.0,
+      "confidence": 0.76,
+      "reasoner": "deterministic",
+      "thesis": "tariff_escalation on TARIFF_PAIR passed Stage-1 filter & liquidity/anti-chase checks (1d move +0.0%).",
+      "legs": [
+        {
+          "symbol": "GLD",
+          "side": "long",
+          "weight": 0.5,
+          "qty": 0.16133256,
+          "entry_px_usd": 335.410004,
+          "mark_px_usd": 335.410004,
+          "unrealized_pnl_eur": -0.0
+        },
+        {
+          "symbol": "EWG",
+          "side": "short",
+          "weight": 0.25,
+          "qty": -0.66739704,
+          "entry_px_usd": 40.540001,
+          "mark_px_usd": 40.540001,
+          "unrealized_pnl_eur": 0.0
+        },
+        {
+          "symbol": "EWW",
+          "side": "short",
+          "weight": 0.25,
+          "qty": -0.36454158,
+          "entry_px_usd": 74.220001,
+          "mark_px_usd": 74.220001,
+          "unrealized_pnl_eur": -0.0
+        }
+      ]
+    },
+    {
+      "id": "64f6c2bc10b6375b",
+      "catalyst": "short_seller_report",
+      "primary_ticker": "NSIT",
+      "title": "Spruce Point Is Short Insight Enterprises, Inc. (NASDAQ:NSIT) - Hedge Fund Alpha",
+      "source": "short_report_news",
+      "opened_at": "2026-12-03T13:26:40Z",
+      "hold_days": 10,
+      "stop_pct": 0.1,
+      "allocated_eur": 100.0,
+      "unrealized_pnl_eur": 0.0,
+      "pnl_pct_on_allocated": 0.0,
+      "confidence": 0.68,
+      "reasoner": "deterministic",
+      "thesis": "short_seller_report on NSIT passed Stage-1 filter & liquidity/anti-chase checks (1d move +3.7%).",
+      "legs": [
+        {
+          "symbol": "NSIT",
+          "side": "short",
+          "weight": 1.0,
+          "qty": -0.67746546,
+          "entry_px_usd": 159.75,
+          "mark_px_usd": 159.75,
+          "unrealized_pnl_eur": -0.0
+        },
+        {
+          "symbol": "SPY",
+          "side": "long",
+          "weight": 1.0,
+          "qty": 0.1464758,
+          "entry_px_usd": 738.859985,
+          "mark_px_usd": 738.859985,
+          "unrealized_pnl_eur": 0.0
+        }
+      ]
+    }
+  ],
+  "closed_trades": [],
+  "recent_events": [
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "short_report_news",
+      "ticker": "BLLN",
+      "catalyst": "spam_or_recap",
+      "title": "Pomerantz is investigating whether BillionToOne... - Pluang",
+      "verdict": "DROPPED (spam_or_recap)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "short_report_news",
+      "ticker": "ILMN",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Approves Illumina Genomic Profiling Kit as Companion Diagnostic for Thyroid Cancer - Benzinga",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "short_report_news",
+      "ticker": "NSIT",
+      "catalyst": "short_seller_report",
+      "title": "Spruce Point Capital Management Announces Investment Opinion: Releases Report and Strong Sell Research Opinion on Insight Enterpri",
+      "verdict": "SKIPPED (cooldown_14d)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "short_report_news",
+      "ticker": "NSIT",
+      "catalyst": "short_seller_report",
+      "title": "Spruce Point Is Short Insight Enterprises, Inc. (NASDAQ:NSIT) - Hedge Fund Alpha",
+      "verdict": "TRADED (deterministic, conf=0.68)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "Crompton Greaves shares fall 9% after CFO Kaleeswaran Arunachalam resigns - The Economic Times",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "COPL",
+      "catalyst": "sec_502_shock_exit",
+      "title": "Copley Acquisition CFO Resigns; Co-CEO Francis Ng Named CFO - Minichart",
+      "verdict": "SKIPPED (adv_below_5m)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "Crompton Greaves CFO Kaleeswaran Arunachalam resigns effective Dec 13 - scanx.trade",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "Crompton Share Price Falls 9% as Group CFO Resigns - Univest",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "Bitcoin Falls to Lowest Since Aug. 20 as NVIDIA CEO Resigns - CoinMarketCap",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "NBTM New Materials CFO Resigns - www.marketscreener.com",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "Crompton Greaves shares fall 8% as firm's CFO resigns - Moneycontrol.com",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "WW",
+      "catalyst": "sec_502_shock_exit",
+      "title": "WW International CFO resigns to join Horizon Media Holdings - StreetInsider",
+      "verdict": "SKIPPED (adv_below_5m)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "exec_scandal_news",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "Chenqi Technology CEO resigns - Bamboo Works",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump\u2019s auto tariffs put his \u2018renaissance\u2019 promise to the test - USA Today",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "\u2018Less change\u2019 in Canada-U.S. relations under Trump than many think: envoy - Global News",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump auto tariffs on pace to crack $100B in charges by year\u2019s end - Jefferson City News Tribune",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - Yahoo Finan",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Canada's Top Trade Negotiator: We're Taking Trump's 50 Percent Auto Tariff Threat Seriously - G20 Is The Obvious Shot At A Deal - ",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "The Bill for Trump\u2019s Tariffs Will Be Delayed This Time - Bloomberg.com",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Mexico wants lower US autos, metals tariffs, exemptions from future duties, envoy says - Reuters",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Canada Expects Trump to Lift Sweeping Tariffs Under Trade Deal - Newsweek",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "TARIFF_PAIR",
+      "catalyst": "tariff_escalation",
+      "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
+      "verdict": "TRADED (deterministic, conf=0.76)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks. - 24/7 Wall S",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500. - The Motley",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump's Late-Night Tariff Victory Lap Meets the Window Sticker: Average New Car Now $52,144 - Auto Spies",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "More Trump tariffs, Warren Buffett, and Grand Theft Auto VI - SWI swissinfo.ch",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "\u2018It\u2019s Really Hard to See How Trump\u2019s Tariff Regime Survives\u2019 - Talking Points Memo",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump: US \u2018respected again\u2019 because of tariffs - The Hill",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "China and other partners hit back at Trump\u2019s new tariff plans - \u671d\u65e5\u65b0\u805e",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Interim trade deal with U.S. could be announced at G20, but nothing finalized yet: sources - CBC",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Canada Eyes Trade Deal With Trump Within Two Weeks - Newsweek",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump\u2019s Threat to Double Canadian Auto Tariffs to 50% From January 1 Has Ottawa Scrambling: \u2018We Have to T - Benzinga",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Trump promised an auto industry 'renaissance.' Did he deliver? - USA Today",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant - The New York Times",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "tariff_news",
+      "ticker": "\u2014",
+      "catalyst": "tariff_commentary_non_actionable",
+      "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News - Breaking News, Latest News and Videos",
+      "verdict": "DROPPED (tariff_commentary_non_actionable)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Investigation Leads to Charges Against Two Indian Nationals Involved in Transnational Counterfeit Drug Distribution Scheme",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Launches Nationwide Effort to Expand Scientific Expertise and Consumer Voices to Advisory Committees",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Heart Valve Designed to Grow with Children",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Seeks Public Input to Support Ibogaine Research",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Treatment for Certain People With BCG-Unresponsive Bladder Cancer",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Launches the Rare Disease Framework Initiative to Develop a Holistic, Fit-For-Purpose Framework for Rare Disease Drug Developm",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves Immunotherapy That May Allow Certain Patients with Rectal Cancer to Avoid Chemotherapy, Radiation and Surgery",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Issues Final Guidance on Prescription Drug Apps and Software",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves Once-Weekly Generic Hormone Therapy Patch for Women",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First-of-Its-Kind Chronic Hepatitis B Treatment",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Launches New Program to Advance Neuroscience Medical Product Development",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Plasmid DNA-based Immunotherapy for Adults with Recurrent Respiratory Papillomatosis",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "FDA Provides Clarity to Support Cell and Gene Therapy Development and Quality",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Grants Accelerated Approval to a New Treatment for Head and Neck Squamous Cell Carcinoma",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "RS",
+      "catalyst": "fda_approval_fade",
+      "title": "FDA Launches the Global Reliance Disclosure Program to Expand Patient Access to Medicines Worldwide",
+      "verdict": "SKIPPED (fda_no_pop_to_fade)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First New Hormone Therapy for Early-Stage Breast Cancer in More Than 20 Years",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "fda_rss",
+      "ticker": "\u2014",
+      "catalyst": "missing_ticker",
+      "title": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "verdict": "DROPPED (missing_ticker)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "sec_8k",
+      "ticker": "\u2014",
+      "catalyst": "no_matching_catalyst",
+      "title": "8-K - Cibatella Corp. (0002079546) (Filer)",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    },
+    {
+      "ts": "2026-12-03T13:26:40Z",
+      "source": "sec_8k",
+      "ticker": "DG",
+      "catalyst": "no_matching_catalyst",
+      "title": "8-K - DOLLAR GENERAL CORP (0000029534) (Filer)",
+      "verdict": "DROPPED (no_matching_catalyst)"
+    }
+  ],
+  "equity_history": [
+    {
+      "day": "2026-12-03",
+      "equity_eur": 999.7,
+      "spy_eur": 1000.0
+    }
+  ]
+}

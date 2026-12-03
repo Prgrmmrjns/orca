@@ -126,6 +126,44 @@
       <div id="bookDetail"></div>
     </section>
 
+    <section class="panel" id="eventsSection">
+      <h2>Event Catalysts (SEC 8-K · FDA · Tariffs — 3-Stage Zero-Claude Funnel)</h2>
+      <div class="grid" id="eventsKpis" style="margin-top:0;margin-bottom:12px"></div>
+      <h2 style="margin-top:12px">Historical Event Backtest (2022–2026, Entry t+1 Open, Hedged vs SPY, 10% Stop)</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr>
+              <th>Catalyst</th><th class="num">Hold</th>
+              <th class="num">All N</th><th class="num">All Avg</th><th class="num">Win%</th>
+              <th class="num">IS (22–23) Avg</th>
+              <th class="num">OOS (24–26) N</th><th class="num">OOS Avg</th><th class="num">OOS Win%</th>
+            </tr>
+          </thead>
+          <tbody id="eventsBtTable"></tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:16px">2025 Tariff Escalation 2nd-Order Basket (Long GLD vs Short EWG + EWW, 5d Hold)</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Shock Event</th><th class="num">GLD 5d</th><th class="num">EWG 5d</th><th class="num">EWW 5d</th><th class="num">Pair Net</th></tr>
+          </thead>
+          <tbody id="tariffBtTable"></tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:16px">Live Event Positions &amp; Catalyst Tape</h2>
+      <div id="eventsOpenPos" style="margin-bottom:12px"></div>
+      <div style="overflow-x:auto">
+        <table>
+          <thead>
+            <tr><th>Time (UTC)</th><th>Source</th><th>Ticker</th><th>Catalyst</th><th>Headline</th><th>Verdict</th></tr>
+          </thead>
+          <tbody id="eventsTape"></tbody>
+        </table>
+      </div>
+    </section>
+
     <section class="panel">
       <h2>Research Rigor &amp; Rejected Strategies</h2>
       <p class="muted" style="margin-top:0">
@@ -156,7 +194,7 @@
     const fmtPct = (v) => v == null ? "—" : (v >= 0 ? "+" : "") + Number(v).toFixed(2) + "%";
     const cls = (v) => (v || 0) >= 0 ? "up" : "down";
 
-    let STATE = null, BT = null, CHART = null, ACTIVE_CHART = "backtest", ACTIVE_BOOK = ORDER[0];
+    let STATE = null, BT = null, EV = null, EV_BT = null, CHART = null, ACTIVE_CHART = "backtest", ACTIVE_BOOK = ORDER[0];
 
     function renderKpis() {
       const b = STATE.books?.all_weather_combo;
@@ -311,6 +349,62 @@
       `).join("");
     }
 
+    function renderEvents() {
+      if (!EV || !EV_BT) return;
+      const fn = EV.funnel || {};
+      const dropPct = fn.total_scanned ? ((fn.dropped_stage1_filter / fn.total_scanned) * 100).toFixed(1) : "0.0";
+      const combAll = EV_BT.combined?.all || {};
+      const combOos = EV_BT.combined?.oos_24_26 || {};
+      document.getElementById("eventsKpis").innerHTML = [
+        { lbl: "Live Event Book", val: fmtEur(EV.equity_eur), sub: `${fmtPct(EV.return_pct)} · Open ${EV.n_open} · Closed ${EV.n_closed}` },
+        { lbl: "3-Stage Noise Funnel", val: `${dropPct}% dropped`, sub: `${fn.total_scanned || 0} scanned -> ${fn.passed_stage1 || 0} Stage-1 -> ${fn.traded_count || 0} traded` },
+        { lbl: "Backtest All (2022–26)", val: `${fmtPct(combAll.cum_ret_pct)}`, sub: `N=${combAll.n} · Avg ${fmtPct(combAll.avg_pct)} · Win ${combAll.win_pct}%` },
+        { lbl: "Backtest OOS (2024–26)", val: `${fmtPct(combOos.cum_ret_pct)}`, sub: `N=${combOos.n} · MaxDD ${combOos.max_dd_pct}% · ${fn.reasoner_mode?.split(" ")[0] || "deterministic"}` },
+      ].map(k => `<div class="kpi"><div class="lbl">${k.lbl}</div><div class="val" style="font-size:20px">${k.val}</div><div class="subv">${k.sub}</div></div>`).join("");
+
+      document.getElementById("eventsBtTable").innerHTML = (EV_BT.rules || []).map(r => `<tr>
+        <td><b>${r.label}</b></td>
+        <td class="num">${r.hold_days}d</td>
+        <td class="num">${r.all.n}</td>
+        <td class="num ${cls(r.all.avg_pct)}">${fmtPct(r.all.avg_pct)}</td>
+        <td class="num">${r.all.win_pct}%</td>
+        <td class="num ${cls(r.is_22_23.avg_pct)}">${r.is_22_23.n ? fmtPct(r.is_22_23.avg_pct) : "—"}</td>
+        <td class="num">${r.oos_24_26.n}</td>
+        <td class="num ${cls(r.oos_24_26.avg_pct)}">${fmtPct(r.oos_24_26.avg_pct)}</td>
+        <td class="num">${r.oos_24_26.win_pct}%</td>
+      </tr>`).join("");
+
+      document.getElementById("tariffBtTable").innerHTML = (EV_BT.tariff_events || []).map(t => `<tr>
+        <td class="muted">${t.date}</td>
+        <td>${t.event}</td>
+        <td class="num ${cls(t.gld_pct)}">${fmtPct(t.gld_pct)}</td>
+        <td class="num ${cls(t.ewg_pct)}">${fmtPct(t.ewg_pct)}</td>
+        <td class="num ${cls(t.eww_pct)}">${fmtPct(t.eww_pct)}</td>
+        <td class="num ${cls(t.pair_net_pct)}"><b>${fmtPct(t.pair_net_pct)}</b></td>
+      </tr>`).join("");
+
+      const openList = EV.positions || [];
+      document.getElementById("eventsOpenPos").innerHTML = openList.length ? `<table>
+        <thead><tr><th>Ticker</th><th>Catalyst</th><th>Legs</th><th class="num">Alloc</th><th class="num">Unr. PnL</th><th>Thesis</th></tr></thead>
+        <tbody>${openList.map(p => `<tr>
+          <td><b>${p.primary_ticker}</b></td>
+          <td class="muted">${p.catalyst}</td>
+          <td>${p.legs.map(l => `${l.side.toUpperCase()} ${l.symbol}`).join(" / ")}</td>
+          <td class="num">${fmtEur(p.allocated_eur)}</td>
+          <td class="num ${cls(p.unrealized_pnl_eur)}">${fmtEur(p.unrealized_pnl_eur)} (${fmtPct(p.pnl_pct_on_allocated)})</td>
+          <td class="muted">${p.thesis}</td>
+        </tr>`).join("")}</tbody></table>` : `<p class="muted" style="margin:0">No open event positions right now — waiting for next qualified SEC 8-K, FDA, or Tariff shock.</p>`;
+
+      document.getElementById("eventsTape").innerHTML = (EV.recent_events || []).slice(0, 20).map(e => `<tr>
+        <td class="muted">${(e.ts || "").replace("T", " ").slice(0, 16)}</td>
+        <td class="muted">${e.source}</td>
+        <td><b>${e.ticker}</b></td>
+        <td class="muted">${e.catalyst || "—"}</td>
+        <td>${e.title}</td>
+        <td class="${String(e.verdict).startsWith("TRADED") ? "up" : "muted"}">${e.verdict}</td>
+      </tr>`).join("") || `<tr><td colspan="6" class="muted">No items scanned yet.</td></tr>`;
+    }
+
     document.querySelectorAll("[data-chart]").forEach(btn => {
       btn.onclick = () => {
         document.querySelectorAll("[data-chart]").forEach(x => x.classList.remove("active"));
@@ -321,14 +415,22 @@
     });
 
     async function boot() {
-      const [sRes, bRes] = await Promise.all([fetch("/api/v3/state"), fetch("/api/v3/backtest")]);
+      const [sRes, bRes, evRes, evBtRes] = await Promise.all([
+        fetch("/api/v3/state"),
+        fetch("/api/v3/backtest"),
+        fetch("/api/v3/events"),
+        fetch("/api/v3/events/backtest"),
+      ]);
       STATE = await sRes.json();
       BT = await bRes.json();
+      EV = await evRes.json();
+      EV_BT = await evBtRes.json();
       renderKpis();
       renderTable();
       renderChart();
       renderBookDetail();
       renderRejected();
+      renderEvents();
     }
     boot();
   </script>

@@ -1,0 +1,1071 @@
+{
+  "version": "v3-events",
+  "window": "2022-01-01 -> 2026-11-25",
+  "assumptions": "Entry strictly at t+1 OPEN after filing/headline; price >= $5; 20d ADV >= $5M; anti-chase >15% skip; 10% hard stop; 20bps RT + 10bps SPY hedge + 3%/yr borrow.",
+  "rules": [
+    {
+      "id": "sec_402_restatement",
+      "label": "4.02 Accounting Restatement (Short vs SPY)",
+      "hold_days": 5,
+      "all": {
+        "n": 21,
+        "avg_pct": 3.01,
+        "win_pct": 66.7,
+        "t_stat": 1.08
+      },
+      "is_22_23": {
+        "n": 13,
+        "avg_pct": 2.12,
+        "win_pct": 61.5,
+        "t_stat": 0.55
+      },
+      "oos_24_26": {
+        "n": 8,
+        "avg_pct": 4.46,
+        "win_pct": 75.0,
+        "t_stat": 1.1
+      }
+    },
+    {
+      "id": "sec_502_ceo_exit",
+      "label": "5.02 CEO Resignation (Short vs SPY)",
+      "hold_days": 20,
+      "all": {
+        "n": 45,
+        "avg_pct": 2.9,
+        "win_pct": 55.6,
+        "t_stat": 1.1
+      },
+      "is_22_23": {
+        "n": 13,
+        "avg_pct": 9.55,
+        "win_pct": 61.5,
+        "t_stat": 1.75
+      },
+      "oos_24_26": {
+        "n": 32,
+        "avg_pct": 0.2,
+        "win_pct": 53.1,
+        "t_stat": 0.07
+      }
+    },
+    {
+      "id": "sec_502_cfo_exit",
+      "label": "5.02 CFO Resignation (Short vs SPY)",
+      "hold_days": 20,
+      "all": {
+        "n": 45,
+        "avg_pct": -1.32,
+        "win_pct": 46.7,
+        "t_stat": -0.51
+      },
+      "is_22_23": {
+        "n": 15,
+        "avg_pct": 0.76,
+        "win_pct": 60.0,
+        "t_stat": 0.2
+      },
+      "oos_24_26": {
+        "n": 30,
+        "avg_pct": -2.37,
+        "win_pct": 40.0,
+        "t_stat": -0.69
+      }
+    },
+    {
+      "id": "fda_approval_fade",
+      "label": "FDA Approval Fade (Short vs SPY)",
+      "hold_days": 20,
+      "all": {
+        "n": 95,
+        "avg_pct": 0.58,
+        "win_pct": 47.4,
+        "t_stat": 0.32
+      },
+      "is_22_23": {
+        "n": 26,
+        "avg_pct": -4.78,
+        "win_pct": 34.6,
+        "t_stat": -1.27
+      },
+      "oos_24_26": {
+        "n": 69,
+        "avg_pct": 2.61,
+        "win_pct": 52.2,
+        "t_stat": 1.27
+      }
+    },
+    {
+      "id": "tariff_escalation",
+      "label": "2025 Tariff Escalation (Long GLD vs Short EWG/EWW)",
+      "hold_days": 5,
+      "all": {
+        "n": 7,
+        "avg_pct": 5.12,
+        "win_pct": 100.0,
+        "t_stat": 3.56
+      },
+      "is_22_23": {
+        "n": 0,
+        "avg_pct": 0.0,
+        "win_pct": 0.0,
+        "t_stat": 0.0
+      },
+      "oos_24_26": {
+        "n": 7,
+        "avg_pct": 5.12,
+        "win_pct": 100.0,
+        "t_stat": 3.56
+      }
+    }
+  ],
+  "tariff_events": [
+    {
+      "date": "2025-02-03",
+      "event": "25% CA/MX + 10% CN signed (Sat Feb 1)",
+      "gld_pct": 3.32,
+      "ewg_pct": -0.28,
+      "eww_pct": 1.58,
+      "spy_pct": 0.09,
+      "pair_net_pct": 2.41
+    },
+    {
+      "date": "2025-02-11",
+      "event": "25% Steel/Aluminum (Feb 10)",
+      "gld_pct": 1.18,
+      "ewg_pct": -0.82,
+      "eww_pct": -2.46,
+      "spy_pct": -0.24,
+      "pair_net_pct": 2.56
+    },
+    {
+      "date": "2025-03-04",
+      "event": "CA/MX/CN tariffs take effect",
+      "gld_pct": 0.06,
+      "ewg_pct": -0.21,
+      "eww_pct": -3.39,
+      "spy_pct": -5.95,
+      "pair_net_pct": 1.6
+    },
+    {
+      "date": "2025-03-27",
+      "event": "25% Auto tariffs (Mar 26 AMC)",
+      "gld_pct": 2.09,
+      "ewg_pct": -5.17,
+      "eww_pct": 0.11,
+      "spy_pct": -6.92,
+      "pair_net_pct": 4.36
+    },
+    {
+      "date": "2025-04-03",
+      "event": "Liberation Day reciprocal (Apr 2 AMC)",
+      "gld_pct": 3.38,
+      "ewg_pct": -7.5,
+      "eww_pct": -10.53,
+      "spy_pct": -5.34,
+      "pair_net_pct": 12.14
+    },
+    {
+      "date": "2025-07-08",
+      "event": "Tariff letters JP/KR (Jul 7)",
+      "gld_pct": 0.14,
+      "ewg_pct": -3.26,
+      "eww_pct": -5.9,
+      "spy_pct": -1.22,
+      "pair_net_pct": 4.46
+    },
+    {
+      "date": "2025-10-13",
+      "event": "100% China rare-earth threat (Oct 10)",
+      "gld_pct": 7.08,
+      "ewg_pct": -1.26,
+      "eww_pct": -1.76,
+      "spy_pct": 0.53,
+      "pair_net_pct": 8.33
+    }
+  ],
+  "combined": {
+    "all": {
+      "n": 213,
+      "avg_pct": 1.06,
+      "win_pct": 52.6,
+      "t_stat": 0.91,
+      "cum_ret_pct": 21.5,
+      "max_dd_pct": -13.4
+    },
+    "is_22_23": {
+      "n": 67,
+      "avg_pct": 0.58,
+      "win_pct": 50.7,
+      "t_stat": 0.27,
+      "cum_ret_pct": 2.9,
+      "max_dd_pct": -8.6
+    },
+    "oos_24_26": {
+      "n": 146,
+      "avg_pct": 1.28,
+      "win_pct": 53.4,
+      "t_stat": 0.93,
+      "cum_ret_pct": 18.1,
+      "max_dd_pct": -13.4
+    }
+  },
+  "curve": [
+    {
+      "day": "2022-01-03",
+      "equity_eur": 1000.0
+    },
+    {
+      "day": "2022-02-08",
+      "equity_eur": 994.25
+    },
+    {
+      "day": "2022-02-09",
+      "equity_eur": 972.81
+    },
+    {
+      "day": "2022-02-24",
+      "equity_eur": 977.33
+    },
+    {
+      "day": "2022-03-09",
+      "equity_eur": 986.42
+    },
+    {
+      "day": "2022-03-18",
+      "equity_eur": 997.95
+    },
+    {
+      "day": "2022-03-23",
+      "equity_eur": 1007.25
+    },
+    {
+      "day": "2022-03-30",
+      "equity_eur": 1006.32
+    },
+    {
+      "day": "2022-03-30",
+      "equity_eur": 991.34
+    },
+    {
+      "day": "2022-03-30",
+      "equity_eur": 990.43
+    },
+    {
+      "day": "2022-04-01",
+      "equity_eur": 971.11
+    },
+    {
+      "day": "2022-04-05",
+      "equity_eur": 964.48
+    },
+    {
+      "day": "2022-04-06",
+      "equity_eur": 965.16
+    },
+    {
+      "day": "2022-05-09",
+      "equity_eur": 982.79
+    },
+    {
+      "day": "2022-05-09",
+      "equity_eur": 1015.15
+    },
+    {
+      "day": "2022-06-15",
+      "equity_eur": 1001.69
+    },
+    {
+      "day": "2022-06-22",
+      "equity_eur": 1020.19
+    },
+    {
+      "day": "2022-06-22",
+      "equity_eur": 1039.03
+    },
+    {
+      "day": "2022-06-27",
+      "equity_eur": 1022.51
+    },
+    {
+      "day": "2022-07-07",
+      "equity_eur": 997.56
+    },
+    {
+      "day": "2022-08-04",
+      "equity_eur": 980.11
+    },
+    {
+      "day": "2022-08-10",
+      "equity_eur": 965.47
+    },
+    {
+      "day": "2022-09-08",
+      "equity_eur": 997.23
+    },
+    {
+      "day": "2022-09-09",
+      "equity_eur": 1001.41
+    },
+    {
+      "day": "2022-09-13",
+      "equity_eur": 1012.54
+    },
+    {
+      "day": "2022-10-04",
+      "equity_eur": 1011.7
+    },
+    {
+      "day": "2022-11-07",
+      "equity_eur": 1012.7
+    },
+    {
+      "day": "2022-11-07",
+      "equity_eur": 982.32
+    },
+    {
+      "day": "2022-11-11",
+      "equity_eur": 989.88
+    },
+    {
+      "day": "2022-11-11",
+      "equity_eur": 994.93
+    },
+    {
+      "day": "2022-12-07",
+      "equity_eur": 1007.33
+    },
+    {
+      "day": "2022-12-12",
+      "equity_eur": 988.57
+    },
+    {
+      "day": "2022-12-20",
+      "equity_eur": 989.16
+    },
+    {
+      "day": "2022-12-30",
+      "equity_eur": 956.42
+    },
+    {
+      "day": "2023-01-12",
+      "equity_eur": 983.57
+    },
+    {
+      "day": "2023-01-13",
+      "equity_eur": 990.13
+    },
+    {
+      "day": "2023-01-18",
+      "equity_eur": 997.0
+    },
+    {
+      "day": "2023-02-02",
+      "equity_eur": 981.24
+    },
+    {
+      "day": "2023-02-02",
+      "equity_eur": 963.27
+    },
+    {
+      "day": "2023-02-07",
+      "equity_eur": 976.88
+    },
+    {
+      "day": "2023-02-07",
+      "equity_eur": 990.67
+    },
+    {
+      "day": "2023-02-13",
+      "equity_eur": 988.03
+    },
+    {
+      "day": "2023-02-22",
+      "equity_eur": 970.63
+    },
+    {
+      "day": "2023-02-28",
+      "equity_eur": 965.8
+    },
+    {
+      "day": "2023-03-02",
+      "equity_eur": 983.17
+    },
+    {
+      "day": "2023-03-06",
+      "equity_eur": 963.38
+    },
+    {
+      "day": "2023-03-24",
+      "equity_eur": 983.0
+    },
+    {
+      "day": "2023-03-24",
+      "equity_eur": 978.17
+    },
+    {
+      "day": "2023-04-04",
+      "equity_eur": 981.11
+    },
+    {
+      "day": "2023-04-13",
+      "equity_eur": 1029.72
+    },
+    {
+      "day": "2023-04-27",
+      "equity_eur": 1033.82
+    },
+    {
+      "day": "2023-05-24",
+      "equity_eur": 1042.77
+    },
+    {
+      "day": "2023-06-30",
+      "equity_eur": 1029.49
+    },
+    {
+      "day": "2023-07-10",
+      "equity_eur": 1014.07
+    },
+    {
+      "day": "2023-08-02",
+      "equity_eur": 1005.42
+    },
+    {
+      "day": "2023-08-04",
+      "equity_eur": 988.67
+    },
+    {
+      "day": "2023-08-04",
+      "equity_eur": 982.77
+    },
+    {
+      "day": "2023-08-16",
+      "equity_eur": 984.16
+    },
+    {
+      "day": "2023-08-18",
+      "equity_eur": 971.11
+    },
+    {
+      "day": "2023-09-27",
+      "equity_eur": 953.49
+    },
+    {
+      "day": "2023-10-20",
+      "equity_eur": 1013.71
+    },
+    {
+      "day": "2023-10-25",
+      "equity_eur": 1020.0
+    },
+    {
+      "day": "2023-10-31",
+      "equity_eur": 1028.16
+    },
+    {
+      "day": "2023-11-02",
+      "equity_eur": 1048.9
+    },
+    {
+      "day": "2023-12-07",
+      "equity_eur": 1026.93
+    },
+    {
+      "day": "2023-12-20",
+      "equity_eur": 1026.85
+    },
+    {
+      "day": "2024-01-10",
+      "equity_eur": 1026.05
+    },
+    {
+      "day": "2024-01-23",
+      "equity_eur": 1028.79
+    },
+    {
+      "day": "2024-02-05",
+      "equity_eur": 1001.21
+    },
+    {
+      "day": "2024-02-07",
+      "equity_eur": 1001.23
+    },
+    {
+      "day": "2024-03-07",
+      "equity_eur": 1003.2
+    },
+    {
+      "day": "2024-03-11",
+      "equity_eur": 990.67
+    },
+    {
+      "day": "2024-03-12",
+      "equity_eur": 993.71
+    },
+    {
+      "day": "2024-03-12",
+      "equity_eur": 1002.78
+    },
+    {
+      "day": "2024-03-18",
+      "equity_eur": 985.19
+    },
+    {
+      "day": "2024-03-18",
+      "equity_eur": 967.92
+    },
+    {
+      "day": "2024-03-20",
+      "equity_eur": 981.5
+    },
+    {
+      "day": "2024-04-16",
+      "equity_eur": 996.2
+    },
+    {
+      "day": "2024-05-30",
+      "equity_eur": 968.69
+    },
+    {
+      "day": "2024-06-05",
+      "equity_eur": 968.37
+    },
+    {
+      "day": "2024-07-05",
+      "equity_eur": 992.73
+    },
+    {
+      "day": "2024-07-09",
+      "equity_eur": 976.21
+    },
+    {
+      "day": "2024-07-11",
+      "equity_eur": 964.54
+    },
+    {
+      "day": "2024-08-14",
+      "equity_eur": 950.28
+    },
+    {
+      "day": "2024-08-15",
+      "equity_eur": 978.12
+    },
+    {
+      "day": "2024-08-15",
+      "equity_eur": 965.69
+    },
+    {
+      "day": "2024-09-10",
+      "equity_eur": 952.57
+    },
+    {
+      "day": "2024-09-13",
+      "equity_eur": 940.52
+    },
+    {
+      "day": "2024-09-13",
+      "equity_eur": 928.63
+    },
+    {
+      "day": "2024-10-07",
+      "equity_eur": 913.79
+    },
+    {
+      "day": "2024-10-08",
+      "equity_eur": 929.02
+    },
+    {
+      "day": "2024-10-11",
+      "equity_eur": 946.21
+    },
+    {
+      "day": "2024-11-20",
+      "equity_eur": 968.46
+    },
+    {
+      "day": "2024-11-22",
+      "equity_eur": 985.46
+    },
+    {
+      "day": "2024-11-26",
+      "equity_eur": 1008.32
+    },
+    {
+      "day": "2024-12-16",
+      "equity_eur": 1025.8
+    },
+    {
+      "day": "2024-12-23",
+      "equity_eur": 1019.41
+    },
+    {
+      "day": "2024-12-23",
+      "equity_eur": 1018.3
+    },
+    {
+      "day": "2024-12-26",
+      "equity_eur": 1010.69
+    },
+    {
+      "day": "2025-01-14",
+      "equity_eur": 1023.78
+    },
+    {
+      "day": "2025-01-17",
+      "equity_eur": 1010.95
+    },
+    {
+      "day": "2025-02-10",
+      "equity_eur": 1013.38
+    },
+    {
+      "day": "2025-02-19",
+      "equity_eur": 1015.98
+    },
+    {
+      "day": "2025-02-24",
+      "equity_eur": 1019.93
+    },
+    {
+      "day": "2025-03-11",
+      "equity_eur": 1021.56
+    },
+    {
+      "day": "2025-03-12",
+      "equity_eur": 1002.28
+    },
+    {
+      "day": "2025-03-13",
+      "equity_eur": 1010.71
+    },
+    {
+      "day": "2025-03-25",
+      "equity_eur": 1009.34
+    },
+    {
+      "day": "2025-04-01",
+      "equity_eur": 999.76
+    },
+    {
+      "day": "2025-04-03",
+      "equity_eur": 1004.12
+    },
+    {
+      "day": "2025-04-09",
+      "equity_eur": 1029.03
+    },
+    {
+      "day": "2025-04-09",
+      "equity_eur": 1014.1
+    },
+    {
+      "day": "2025-04-09",
+      "equity_eur": 1021.16
+    },
+    {
+      "day": "2025-04-10",
+      "equity_eur": 1033.56
+    },
+    {
+      "day": "2025-04-15",
+      "equity_eur": 1055.41
+    },
+    {
+      "day": "2025-04-15",
+      "equity_eur": 1059.73
+    },
+    {
+      "day": "2025-04-15",
+      "equity_eur": 1064.06
+    },
+    {
+      "day": "2025-04-24",
+      "equity_eur": 1054.37
+    },
+    {
+      "day": "2025-05-09",
+      "equity_eur": 1032.46
+    },
+    {
+      "day": "2025-05-12",
+      "equity_eur": 1029.38
+    },
+    {
+      "day": "2025-05-14",
+      "equity_eur": 1010.07
+    },
+    {
+      "day": "2025-05-15",
+      "equity_eur": 1001.26
+    },
+    {
+      "day": "2025-05-21",
+      "equity_eur": 1004.52
+    },
+    {
+      "day": "2025-06-02",
+      "equity_eur": 1024.46
+    },
+    {
+      "day": "2025-06-06",
+      "equity_eur": 1037.87
+    },
+    {
+      "day": "2025-06-13",
+      "equity_eur": 1018.78
+    },
+    {
+      "day": "2025-06-16",
+      "equity_eur": 1037.34
+    },
+    {
+      "day": "2025-06-17",
+      "equity_eur": 1049.04
+    },
+    {
+      "day": "2025-06-18",
+      "equity_eur": 1031.02
+    },
+    {
+      "day": "2025-06-18",
+      "equity_eur": 1047.28
+    },
+    {
+      "day": "2025-07-01",
+      "equity_eur": 1013.47
+    },
+    {
+      "day": "2025-07-01",
+      "equity_eur": 980.75
+    },
+    {
+      "day": "2025-07-02",
+      "equity_eur": 1012.2
+    },
+    {
+      "day": "2025-07-02",
+      "equity_eur": 1043.72
+    },
+    {
+      "day": "2025-07-08",
+      "equity_eur": 1042.57
+    },
+    {
+      "day": "2025-07-08",
+      "equity_eur": 1041.41
+    },
+    {
+      "day": "2025-07-11",
+      "equity_eur": 1027.05
+    },
+    {
+      "day": "2025-07-15",
+      "equity_eur": 1031.63
+    },
+    {
+      "day": "2025-07-17",
+      "equity_eur": 1036.62
+    },
+    {
+      "day": "2025-07-24",
+      "equity_eur": 1026.71
+    },
+    {
+      "day": "2025-08-18",
+      "equity_eur": 1038.1
+    },
+    {
+      "day": "2025-08-18",
+      "equity_eur": 1049.62
+    },
+    {
+      "day": "2025-08-18",
+      "equity_eur": 1055.02
+    },
+    {
+      "day": "2025-08-21",
+      "equity_eur": 1014.33
+    },
+    {
+      "day": "2025-08-21",
+      "equity_eur": 975.21
+    },
+    {
+      "day": "2025-08-27",
+      "equity_eur": 962.99
+    },
+    {
+      "day": "2025-09-02",
+      "equity_eur": 931.27
+    },
+    {
+      "day": "2025-09-16",
+      "equity_eur": 921.69
+    },
+    {
+      "day": "2025-09-18",
+      "equity_eur": 928.98
+    },
+    {
+      "day": "2025-09-29",
+      "equity_eur": 951.59
+    },
+    {
+      "day": "2025-09-30",
+      "equity_eur": 940.99
+    },
+    {
+      "day": "2025-10-06",
+      "equity_eur": 938.54
+    },
+    {
+      "day": "2025-10-06",
+      "equity_eur": 935.04
+    },
+    {
+      "day": "2025-10-09",
+      "equity_eur": 941.47
+    },
+    {
+      "day": "2025-10-20",
+      "equity_eur": 949.31
+    },
+    {
+      "day": "2025-10-21",
+      "equity_eur": 956.69
+    },
+    {
+      "day": "2025-10-29",
+      "equity_eur": 992.24
+    },
+    {
+      "day": "2025-11-13",
+      "equity_eur": 1013.33
+    },
+    {
+      "day": "2025-11-17",
+      "equity_eur": 1013.9
+    },
+    {
+      "day": "2025-11-18",
+      "equity_eur": 987.09
+    },
+    {
+      "day": "2025-12-12",
+      "equity_eur": 1039.55
+    },
+    {
+      "day": "2025-12-29",
+      "equity_eur": 1054.4
+    },
+    {
+      "day": "2026-01-02",
+      "equity_eur": 1042.0
+    },
+    {
+      "day": "2026-01-06",
+      "equity_eur": 1047.59
+    },
+    {
+      "day": "2026-01-07",
+      "equity_eur": 1068.8
+    },
+    {
+      "day": "2026-01-22",
+      "equity_eur": 1055.75
+    },
+    {
+      "day": "2026-01-29",
+      "equity_eur": 1044.26
+    },
+    {
+      "day": "2026-02-09",
+      "equity_eur": 1032.67
+    },
+    {
+      "day": "2026-03-03",
+      "equity_eur": 1036.48
+    },
+    {
+      "day": "2026-03-05",
+      "equity_eur": 1037.62
+    },
+    {
+      "day": "2026-03-06",
+      "equity_eur": 1045.85
+    },
+    {
+      "day": "2026-03-09",
+      "equity_eur": 1030.98
+    },
+    {
+      "day": "2026-03-09",
+      "equity_eur": 1016.32
+    },
+    {
+      "day": "2026-03-11",
+      "equity_eur": 1009.7
+    },
+    {
+      "day": "2026-03-26",
+      "equity_eur": 1026.88
+    },
+    {
+      "day": "2026-04-01",
+      "equity_eur": 1006.74
+    },
+    {
+      "day": "2026-04-06",
+      "equity_eur": 1018.6
+    },
+    {
+      "day": "2026-04-21",
+      "equity_eur": 1030.82
+    },
+    {
+      "day": "2026-05-20",
+      "equity_eur": 1060.58
+    },
+    {
+      "day": "2026-05-20",
+      "equity_eur": 1051.07
+    },
+    {
+      "day": "2026-05-21",
+      "equity_eur": 1042.03
+    },
+    {
+      "day": "2026-05-21",
+      "equity_eur": 1033.07
+    },
+    {
+      "day": "2026-06-02",
+      "equity_eur": 1058.46
+    },
+    {
+      "day": "2026-06-09",
+      "equity_eur": 1082.22
+    },
+    {
+      "day": "2026-06-11",
+      "equity_eur": 1067.34
+    },
+    {
+      "day": "2026-06-15",
+      "equity_eur": 1053.22
+    },
+    {
+      "day": "2026-06-16",
+      "equity_eur": 1064.21
+    },
+    {
+      "day": "2026-06-17",
+      "equity_eur": 1069.35
+    },
+    {
+      "day": "2026-06-17",
+      "equity_eur": 1054.56
+    },
+    {
+      "day": "2026-07-07",
+      "equity_eur": 1041.89
+    },
+    {
+      "day": "2026-07-09",
+      "equity_eur": 1051.5
+    },
+    {
+      "day": "2026-07-14",
+      "equity_eur": 1067.81
+    },
+    {
+      "day": "2026-07-14",
+      "equity_eur": 1084.37
+    },
+    {
+      "day": "2026-07-29",
+      "equity_eur": 1076.65
+    },
+    {
+      "day": "2026-08-05",
+      "equity_eur": 1072.84
+    },
+    {
+      "day": "2026-08-28",
+      "equity_eur": 1081.17
+    },
+    {
+      "day": "2026-09-01",
+      "equity_eur": 1080.93
+    },
+    {
+      "day": "2026-09-17",
+      "equity_eur": 1085.54
+    },
+    {
+      "day": "2026-09-18",
+      "equity_eur": 1087.29
+    },
+    {
+      "day": "2026-09-25",
+      "equity_eur": 1094.3
+    },
+    {
+      "day": "2026-10-06",
+      "equity_eur": 1112.23
+    },
+    {
+      "day": "2026-10-07",
+      "equity_eur": 1120.58
+    },
+    {
+      "day": "2026-10-13",
+      "equity_eur": 1145.24
+    },
+    {
+      "day": "2026-10-16",
+      "equity_eur": 1146.86
+    },
+    {
+      "day": "2026-10-16",
+      "equity_eur": 1186.55
+    },
+    {
+      "day": "2026-10-16",
+      "equity_eur": 1227.62
+    },
+    {
+      "day": "2026-10-20",
+      "equity_eur": 1226.04
+    },
+    {
+      "day": "2026-11-04",
+      "equity_eur": 1211.42
+    },
+    {
+      "day": "2026-11-04",
+      "equity_eur": 1196.97
+    },
+    {
+      "day": "2026-11-05",
+      "equity_eur": 1208.69
+    },
+    {
+      "day": "2026-11-18",
+      "equity_eur": 1202.45
+    },
+    {
+      "day": "2026-11-19",
+      "equity_eur": 1241.42
+    },
+    {
+      "day": "2026-11-25",
+      "equity_eur": 1224.35
+    },
+    {
+      "day": "2026-12-02",
+      "equity_eur": 1215.39
+    }
+  ]
+}
